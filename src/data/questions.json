@@ -1,0 +1,4825 @@
+[
+  {
+    "id": "q_001",
+    "type": "numeric_group",
+    "topic": "BVP ir nacionalinės sąskaitos",
+    "prompt": "Lentelėje pateikiami A šalies duomenys\nApskaičiuokite A šalies rodiklius 2025 metais",
+    "sourceFile": "Screenshot 2026-12-05 at 01.01.00.png",
+    "table": {
+      "headers": [
+        "Rodikliai",
+        "2023 m.",
+        "2024 m.",
+        "2025 m."
+      ],
+      "rows": [
+        [
+          "Namų ūkių ilgalaikio vartojimo prekių pirkimai",
+          "1323",
+          "1333",
+          "1343"
+        ],
+        [
+          "Namų ūkių trumpalaikio vartojimo prekių pirkimai",
+          "1717",
+          "1717",
+          "1717"
+        ],
+        [
+          "Namų ūkių paslaugų pirkimai",
+          "301",
+          "301",
+          "301"
+        ],
+        [
+          "Namų ūkių naujų būstų pirkimai",
+          "704",
+          "704",
+          "704"
+        ],
+        [
+          "Kapitalo įrangos pirkimai",
+          "310",
+          "310",
+          "310"
+        ],
+        [
+          "Atsargų pokyčiai",
+          "374",
+          "374",
+          "374"
+        ],
+        [
+          "Naujų statinių pirkimai",
+          "641",
+          "651",
+          "661"
+        ],
+        [
+          "Nusidėvėjimas",
+          "117",
+          "117",
+          "117"
+        ],
+        [
+          "Valstybės tarnautojų atlyginimai",
+          "1422",
+          "1422",
+          "1422"
+        ],
+        [
+          "Vyriausybės išlaidos viešiesiems darbams",
+          "583",
+          "593",
+          "603"
+        ],
+        [
+          "Pervedimai",
+          "777",
+          "777",
+          "777"
+        ],
+        [
+          "Užsienio pirkimai A šalyje pagamintų prekių",
+          "94",
+          "96",
+          "98"
+        ],
+        [
+          "Šalies A prekių pirkimai užsienyje",
+          "120",
+          "120",
+          "120"
+        ]
+      ]
+    },
+    "subQuestions": [
+      {
+        "label": "a) BVP",
+        "answer": "7413"
+      },
+      {
+        "label": "b) Vartojimas",
+        "answer": "3361"
+      },
+      {
+        "label": "c) Investicijos",
+        "answer": "2049"
+      },
+      {
+        "label": "d) Vyriausybės pirkimai",
+        "answer": "2025"
+      },
+      {
+        "label": "e) Grynasis eksportas",
+        "answer": "-22"
+      }
+    ]
+  },
+  {
+    "id": "q_002",
+    "type": "mcq",
+    "topic": "BVP ir nacionalinės sąskaitos",
+    "prompt": "Kurios iš šių išlaidų būtų laikomos vartojimo išlaidomis?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.01.10.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "Federalinė vyriausybė moka ginkluotųjų pajėgų kapitonui atlyginimą."
+      },
+      {
+        "label": "b",
+        "text": "Vyriausybė perka maistą savo ginkluotosioms pajėgoms."
+      },
+      {
+        "label": "c",
+        "text": "Jonkai nusiperka naują Vokietijoje pagamintą automobilį."
+      },
+      {
+        "label": "d",
+        "text": "Smithai nusiperka 1990 m. pastatytą namą."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_003",
+    "type": "mcq",
+    "topic": "BVP ir nacionalinės sąskaitos",
+    "prompt": "Tarkime, kad padangų įmonė parduoda automobilių įmonei 4 padangas už 400 USD, kita įmonė parduoda kompaktinių diskų grotuvą už 500 USD, o automobilių įmonė visus šiuos daiktus įdeda į automobilį, kurį parduoda už 20 000 USD. Šiuo atveju šių sandorių suma, kuri turėtų būti įskaičiuota į BVP, yra:\n\nAssume that a tire company sells 4 tires to an automobile company for $400, another company sells a compact disc player for $500, and the automobile company puts all of these items in or on a car that it sells for $20,000. In this case, the amount from these transactions that should be counted in GDP is:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.01.10.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "$20,000 atėmus automobilių bendrovės pelną už automobilį."
+      },
+      {
+        "label": "b",
+        "text": "$20,900."
+      },
+      {
+        "label": "c",
+        "text": "$20,000."
+      },
+      {
+        "label": "d",
+        "text": "$20,900 atėmus visų trijų bendrovių pelną už parduotas prekes."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_004",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Tarkime, kad įmonė už 10 000 JAV dolerių nuperka visas į automobilį įmontuojamas dalis, už automobilio pagaminimą savo darbuotojams sumoka 10 000 JAV dolerių ir parduoda automobilį už 22 000 JAV dolerių. Šiuo atveju automobilių įmonės sukuriama pridėtinė vertė yra:\n\nAssume that a firm buys all the parts that it puts into an automobile for $10,000, pays its workers $10,000 to fabricate the automobile, and sells the automobile for $22,000. In this case, the value added by the automobile company is:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.01.22.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "$20,000."
+      },
+      {
+        "label": "b",
+        "text": "$22,000."
+      },
+      {
+        "label": "c",
+        "text": "$12,000."
+      },
+      {
+        "label": "d",
+        "text": "$10,000."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_005",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Kai duona yra iškepta, bet padedama į sandėlį vėlesniam pardavimui, tai vadinama:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.01.22.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "fiksuotos investicijos"
+      },
+      {
+        "label": "b",
+        "text": "ilgalaikės investicijos"
+      },
+      {
+        "label": "c",
+        "text": "atliekos."
+      },
+      {
+        "label": "d",
+        "text": "taupymas."
+      },
+      {
+        "label": "e",
+        "text": "investicijos į atsargas."
+      }
+    ],
+    "correctIndex": 4
+  },
+  {
+    "id": "q_006",
+    "type": "fill_in",
+    "topic": "BVP ir nacionalinės sąskaitos",
+    "prompt": "Apskaičiuokite 2010 m. realųjį BVP, baziniais metais laikydami 2010 m.",
+    "sourceFile": "Screenshot 2026-12-05 at 01.01.32.png",
+    "table": {
+      "headers": [
+        "",
+        "2010 P($)",
+        "2010 Q",
+        "2011 P($)",
+        "2011 Q",
+        "2012 P($)",
+        "2012 Q"
+      ],
+      "rows": [
+        [
+          "good A",
+          "20",
+          "500",
+          "25",
+          "600",
+          "30",
+          "700"
+        ],
+        [
+          "good B",
+          "50",
+          "200",
+          "50",
+          "200",
+          "60",
+          "210"
+        ]
+      ]
+    },
+    "answer": "20000"
+  },
+  {
+    "id": "q_007",
+    "type": "mcq",
+    "topic": "BVP ir nacionalinės sąskaitos",
+    "prompt": "Realusis BVP matuojamas _____ doleriais _____ datą/laikotarpį.\nReal GDP is measured in _____ dollars _____ time.",
+    "sourceFile": "Screenshot 2026-12-05 at 01.01.32.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "dabartinio laikotarpio; tam tikrą\ncurrent; at a point in"
+      },
+      {
+        "label": "b",
+        "text": "dabartinio laikotarpio; per tam tikrą laikotarpį\ncurrent; per unit of"
+      },
+      {
+        "label": "c",
+        "text": "bazinio laikotarpio; tam tikrą datą\nconstant; at a point in"
+      },
+      {
+        "label": "d",
+        "text": "bazinio laikotarpio; per tam tikrą laikotarpį\nconstant; per unit of"
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_008",
+    "type": "mcq",
+    "topic": "BVP ir nacionalinės sąskaitos",
+    "prompt": "Norint apskaičiuoti BVP vertę:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.01.39.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "prekės ir paslaugos vertinamos rinkos kainomis."
+      },
+      {
+        "label": "b",
+        "text": "naudotų prekių pardavimas yra įtrauktas."
+      },
+      {
+        "label": "c",
+        "text": "prekės ir paslaugos vertinamos pagal svorį."
+      },
+      {
+        "label": "d",
+        "text": "neįtraukiama atsargų gamyba.."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_009",
+    "type": "mcq",
+    "topic": "BVP ir nacionalinės sąskaitos",
+    "prompt": "Kadangi BVP apima tik pajamų padidėjimą, o ne turto perdavimą, _____ į BVP skaičiavimą neįtraukiamas.\nSince GDP includes only the additions to income, not transfers of assets, _____ are not included in the computation of GDP.",
+    "sourceFile": "Screenshot 2026-12-05 at 01.01.39.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "naudotos prekės"
+      },
+      {
+        "label": "b",
+        "text": "atsargoms pagamintos prekės"
+      },
+      {
+        "label": "c",
+        "text": "vartojimo prekės"
+      },
+      {
+        "label": "d",
+        "text": "galutinės prekės"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_010",
+    "type": "fill_in",
+    "topic": "BVP ir nacionalinės sąskaitos",
+    "prompt": "Apskaičiuokite 2014 m. realųjį BVP, naudodami 2014 m. kaip bazinius metus.",
+    "sourceFile": "Screenshot 2026-12-05 at 01.01.57.png",
+    "table": {
+      "headers": [
+        "",
+        "2012 P($)",
+        "2012 Q",
+        "2013 P($)",
+        "2013 Q",
+        "2014 P($)",
+        "2014 Q"
+      ],
+      "rows": [
+        [
+          "good A",
+          "30",
+          "500",
+          "31",
+          "600",
+          "35",
+          "700"
+        ],
+        [
+          "good B",
+          "100",
+          "200",
+          "110",
+          "200",
+          "100",
+          "220"
+        ]
+      ]
+    },
+    "answer": "46500"
+  },
+  {
+    "id": "q_011",
+    "type": "numeric_group",
+    "topic": "BVP ir nacionalinės sąskaitos",
+    "prompt": "Lentelėje pateikiami A šalies duomenys\nApskaičiuokite A šalies rodiklius 2020 metais.",
+    "sourceFile": "Screenshot 2026-12-05 at 01.02.02.png",
+    "table": {
+      "headers": [
+        "Rodikliai",
+        "2020 m.",
+        "2021 m.",
+        "2022 m."
+      ],
+      "rows": [
+        [
+          "Namų ūkių ilgalaikio vartojimo prekių pirkimai",
+          "1293",
+          "1303",
+          "1313"
+        ],
+        [
+          "Namų ūkių trumpalaikio vartojimo prekių pirkimai",
+          "1717",
+          "1717",
+          "1717"
+        ],
+        [
+          "Namų ūkių paslaugų pirkimai",
+          "301",
+          "301",
+          "301"
+        ],
+        [
+          "Namų ūkių naujų būstų pirkimai",
+          "704",
+          "704",
+          "704"
+        ],
+        [
+          "Kapitalo įrangos pirkimai",
+          "310",
+          "310",
+          "310"
+        ],
+        [
+          "Atsargų pokyčiai",
+          "374",
+          "374",
+          "374"
+        ],
+        [
+          "Naujų statinių pirkimai",
+          "611",
+          "621",
+          "631"
+        ],
+        [
+          "Nusidėvėjimas",
+          "117",
+          "117",
+          "117"
+        ],
+        [
+          "Valstybės tarnautojų atlyginimai",
+          "1422",
+          "1422",
+          "1422"
+        ],
+        [
+          "Vyriausybės išlaidos viešiesiems darbams",
+          "553",
+          "563",
+          "573"
+        ],
+        [
+          "Pervedimai",
+          "777",
+          "777",
+          "777"
+        ],
+        [
+          "Užsienio pirkimai A šalyje pagamintų prekių",
+          "88",
+          "90",
+          "92"
+        ],
+        [
+          "Šalies A prekių pirkimai užsienyje",
+          "120",
+          "120",
+          "120"
+        ]
+      ]
+    },
+    "subQuestions": [
+      {
+        "label": "a) BVP",
+        "answer": "7253"
+      },
+      {
+        "label": "b) Vartojimas",
+        "answer": "3311"
+      },
+      {
+        "label": "c) Investicijos",
+        "answer": "1999"
+      },
+      {
+        "label": "d) Vyriausybės pirkimai",
+        "answer": "1975"
+      },
+      {
+        "label": "e) Grynasis eksportas",
+        "answer": "-32"
+      }
+    ]
+  },
+  {
+    "id": "q_012",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Tarkime, kad Jungtinėse Valstijose dirbantis italas atsisako Italijos pilietybės ir gauna JAV pilietybę. Kas pasikeis?\nSuppose that an Italian working in the United States renounces his Italian citizenship and is granted U.S. citizenship. Which of the following will happen?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.02.14.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "Italijos BNP sumažės, o JAV BVP padidės."
+      },
+      {
+        "label": "b",
+        "text": "Italijos BVP sumažės, o JAV BVP padidės."
+      },
+      {
+        "label": "c",
+        "text": "Italijos BNP sumažės, o JAV BNP padidės."
+      },
+      {
+        "label": "d",
+        "text": "Italijos BVP mažės, o JAV BVP didės."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_013",
+    "type": "fill_in",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Tarkime, kad vienam darbuotojui tenkanti produkcija yra 20, gamybos funkcija yra y = k^0.5, o visos kapitalo atsargos yra 800. Kiokio dydžio yra darbo jėga?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.03.12.png",
+    "answer": "2",
+    "subQuestions": [
+      {
+        "label": "darbo jėga",
+        "answer": "2"
+      }
+    ]
+  },
+  {
+    "id": "q_014",
+    "type": "fill_in",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Kuri iš toliau išvardytų aplinkybių sumažintų tikimybę, kad užsienio verslo įmonės investuos šalyje?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.03.12.png",
+    "answer": "Politinis nestabilumas."
+  },
+  {
+    "id": "q_015",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Kiekvieno gamybos veiksnio gaunamą kainą už jo paslaugas lemia:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.04.05.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "produkcijos paklausa ir pasiūla"
+      },
+      {
+        "label": "b",
+        "text": "produkcijos paklausa ir veiksnių pasiūla."
+      },
+      {
+        "label": "c",
+        "text": "veiksnių paklausa ir pasiūla"
+      },
+      {
+        "label": "d",
+        "text": "veiksnių paklausa ir produkcijos pasiūla"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_016",
+    "type": "mcq",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Solow augimo modelyje kapitalo didėjimas _____ produkciją ir _____ produkcijos kiekį, naudojamą nusidėvėjusiam kapitalui pakeisti.",
+    "sourceFile": "Screenshot 2026-12-05 at 01.04.05.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "mažina; didina"
+      },
+      {
+        "label": "b",
+        "text": "mažina; mažina"
+      },
+      {
+        "label": "c",
+        "text": "didina; mažina"
+      },
+      {
+        "label": "d",
+        "text": "didina; didina"
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_017",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Pagal Cobb-Douglaso gamybos funkciją kapitalo ribinis produktas padidės, jei:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.04.13.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "didėja darbo jėgos kiekis."
+      },
+      {
+        "label": "b",
+        "text": "didėja darbo jėgos dalis gamyboje."
+      },
+      {
+        "label": "c",
+        "text": "mažėja vidutinis kapitalo našumas."
+      },
+      {
+        "label": "d",
+        "text": "didėja kapitalo kiekis."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_018",
+    "type": "fill_in",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Tarkime, kad vienam darbuotojui tenkanti produkcija yra 2,5, gamybos funkcija yra y = k^0.5, o visos kapitalo atsargos yra 1000. Kiokio dydžio yra darbo jėga?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.04.13.png",
+    "answer": "160"
+  },
+  {
+    "id": "q_019",
+    "type": "mcq",
+    "topic": "BVP ir nacionalinės sąskaitos",
+    "prompt": "Kai tautos BVP vienam gyventojui yra labai mažas,",
+    "sourceFile": "Screenshot 2026-12-05 at 01.04.13.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "kapitalo didinimas greičiausiai turės nedidelį poveikį gamybos apimčiai."
+      },
+      {
+        "label": "b",
+        "text": "ji gali palyginti greitai augti dėl konvergencijos/pasivijimo efekto\""
+      },
+      {
+        "label": "c",
+        "text": "nė vienas iš šių atsakymų."
+      },
+      {
+        "label": "d",
+        "text": "ji pasmerkta amžinai būti palyginti neturtinga."
+      },
+      {
+        "label": "e",
+        "text": "ji turi būti maža valstybė."
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_020",
+    "type": "fill_in",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Tarkime, gamybos funkcija yra y = k^0.5, s = 0.15, ir nusidėvėjimo norma δ = 0.10. Koks yra stabilios būklės kapitalo lygis?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.04.38.png",
+    "answer": "2.25"
+  },
+  {
+    "id": "q_021",
+    "type": "mcq",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Solow augimo modelyje taupymo norma lemia produkcijos paskirstymą tarp:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.04.38.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "taupymo ir investavimo."
+      },
+      {
+        "label": "b",
+        "text": "suvartojimo ir produkcijos."
+      },
+      {
+        "label": "c",
+        "text": "investicijų ir vartojimo."
+      },
+      {
+        "label": "d",
+        "text": "produkcijos ir kapitalo."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_022",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Produkcijos paklausa uždaroje ekonomikoje yra šių komponentų suma:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.04.38.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "the quantity of capital and labor and production technology."
+      },
+      {
+        "label": "b",
+        "text": "consumption, investment, and government spending."
+      },
+      {
+        "label": "c",
+        "text": "government purchases and transfer payments minus tax receipts."
+      },
+      {
+        "label": "d",
+        "text": "public saving and private saving."
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_023",
+    "type": "mcq",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Stabilios būsenos ekonomikoje, kurioje nevyksta gyventojų skaičiaus augimas ir technologiniai pokyčiai, ten:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.04.46.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "nėra nusidėvėjimo."
+      },
+      {
+        "label": "b",
+        "text": "kapitalo lygis nesikeičia."
+      },
+      {
+        "label": "c",
+        "text": "taupymas lygus vartojimui."
+      },
+      {
+        "label": "d",
+        "text": "investicijos viršija nusidėvėjimą."
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_024",
+    "type": "fill_in",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Tarkime, kad vienam darbuotojui tenkanti produkcija yra 10, gamybos funkcija yra y = k^0.5, o visos kapitalo atsargos yra 1 000. Kokio dydžio yra darbo jėga?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.04.46.png",
+    "answer": "10"
+  },
+  {
+    "id": "q_025",
+    "type": "mcq",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Tarkime, kad abiejose šalyse vienam darbuotojui tenka tokia gamybos funkcija y = k^(1/2), nei gyventojų skaičiaus augimas, nei technologinė pažanga, nusidėvėjimas abiejose šalyse sudaro 5 proc. kapitalo, šalis A sutaupo 10 proc. produkcijos, o šalis B - 20 proc. Jei A pradžioje kapitalo ir darbo santykis yra 4, o B pradžioje kapitalo ir darbo santykis yra 2, ilguoju laikotarpiu:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.04.46.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "A kapitalo ir darbo santykis bus 16, o B - 4."
+      },
+      {
+        "label": "b",
+        "text": "tiek A, tiek B kapitalo ir darbo santykis bus lygus 16."
+      },
+      {
+        "label": "c",
+        "text": "tiek A, tiek B kapitalo ir darbo santykis bus lygus 4."
+      },
+      {
+        "label": "d",
+        "text": "A kapitalo ir darbo santykis bus 4, o B - 16."
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_026",
+    "type": "mcq",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Solow augimo modelyje daroma prielaida, kad gamybos funkcija pasižymi:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.05.01.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "didėjančia masto grąža."
+      },
+      {
+        "label": "b",
+        "text": "pastovia masto grąža."
+      },
+      {
+        "label": "c",
+        "text": "didėjančiu ribiniu produktu."
+      },
+      {
+        "label": "d",
+        "text": "mažėjančia masto grąža."
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_027",
+    "type": "fill_in",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Naudodami 70 taisyklę, apskaičiuokite per kiek laiko BVP padvigubės, jei vidutinis ekonomikos augimas bus 14% ?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.05.01.png",
+    "answer": "5",
+    "subQuestions": [
+      {
+        "label": "Ats.: (metus)",
+        "answer": "5"
+      }
+    ]
+  },
+  {
+    "id": "q_028",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Kai f(k) braižomas grafikas, kuriame išilgai horizontalios ašies pažymėtas k didėjimas, tiesės nuolydis reiškia:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.05.01.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "ribinis kapitalo produktas (MPK)."
+      },
+      {
+        "label": "b",
+        "text": "ribinis darbo produktas (MPL)."
+      },
+      {
+        "label": "c",
+        "text": "gamybos apimtis vienam kapitalo vienetui."
+      },
+      {
+        "label": "d",
+        "text": "vienam darbuotojui tenkanti produkcija."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_029",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Jei duona gaminama taikant pastoviosios masto grąžos gamybos funkciją, tai jei:\nIf bread is produced by using a constant returns to scale production function, then if the:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.05.20.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "padvigubinus įrangos ir darbuotojų skaičių, bus pagaminta keturis kartus daugiau duonos."
+      },
+      {
+        "label": "b",
+        "text": "padvigubinus įrangos kiekį, bus pagaminta dvigubai daugiau duonos."
+      },
+      {
+        "label": "c",
+        "text": "darbuotojų skaičius padvigubėtų, būtų pagaminta dvigubai daugiau duonos."
+      },
+      {
+        "label": "d",
+        "text": "padvigubėjus įrangos ir darbuotojų skaičiui, bus pagaminta dvigubai daugiau duonos."
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_030",
+    "type": "mcq",
+    "topic": "Bendroji paklausa ir politika",
+    "prompt": "Kas ilguoju laikotarpiu lemia bendrą prekių ir paslaugų gamybos lygį ekonomikoje?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.05.20.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "the interest rate and the amount of national saving"
+      },
+      {
+        "label": "b",
+        "text": "the marginal products of capital and labor, constant returns to scale, and competition"
+      },
+      {
+        "label": "c",
+        "text": "consumption, investment, and government spending"
+      },
+      {
+        "label": "d",
+        "text": "the quantity of capital, quantity of labor, and production technology"
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_031",
+    "type": "mcq",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Karas sugriovė Balonijos ekonomiką: ir kapitalas, ir darbo jėga sumažėjo 50 proc. Jei ekonomikos gamybos funkcija turi pastovią masto grąžą, koks bus pokario gamybos apimties vienam darbuotojui lygis, palyginti su prieškario lygiu?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.05.20.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "Jis gali būti didesnis arba mažesnis."
+      },
+      {
+        "label": "b",
+        "text": "Jis bus toks pat."
+      },
+      {
+        "label": "c",
+        "text": "Jis bus mažesnis."
+      },
+      {
+        "label": "d",
+        "text": "Jis bus didesnis."
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_032",
+    "type": "fill_in",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Tarkime, gamybos funkcija yra y = k^0.5, s = 0.20, ir nusidėvėjimo norma δ = 0.10. Koks yra stabilios būklės kapitalo lygis?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.05.29.png",
+    "answer": "4"
+  },
+  {
+    "id": "q_033",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Stabilios būsenos kapitalo lygis pasiekiamas, kai kapitalo atsargų pokytis (Δk) yra lygus:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.05.29.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "nusidėvėjimo normai."
+      },
+      {
+        "label": "b",
+        "text": "populiacijos augimo tempui."
+      },
+      {
+        "label": "c",
+        "text": "0"
+      },
+      {
+        "label": "d",
+        "text": "taupymo normai."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_034",
+    "type": "mcq",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Solow augimo modelis apibūdina:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.05.29.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "kaip taupymas, gyventojų skaičiaus augimas ir technologiniai pokyčiai veikia gamybos apimtis per tam tikrą laiką."
+      },
+      {
+        "label": "b",
+        "text": "kaip produkcija nustatoma tam tikru laiko momentu."
+      },
+      {
+        "label": "c",
+        "text": "kaip gamybos apimtis nustatoma esant fiksuotam kapitalo ir darbo jėgos kiekiui."
+      },
+      {
+        "label": "d",
+        "text": "statinį paskirstymą, gamybą, ekonomikos produkcijos paskirstymą."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_035",
+    "type": "fill_in",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Gamybos funkcija yra  Y=K^(1/3)*L^(2/3). Apskaičiuokite produktą Y, kai K=125 ir L=216.",
+    "sourceFile": "Screenshot 2026-12-05 at 01.05.38.png",
+    "answer": "180",
+    "subQuestions": [
+      {
+        "label": "Ats.:",
+        "answer": "180"
+      }
+    ]
+  },
+  {
+    "id": "q_036",
+    "type": "mcq",
+    "topic": "BVP ir nacionalinės sąskaitos",
+    "prompt": "Uždaroje ekonomikoje BVP sudedamosios dalys yra šios:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.30.47.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "consumption and investment."
+      },
+      {
+        "label": "b",
+        "text": "consumption, investment, government purchases, and exports."
+      },
+      {
+        "label": "c",
+        "text": "consumption, investment, and government purchases."
+      },
+      {
+        "label": "d",
+        "text": "consumption, investment, government purchases, and net exports."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_037",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Skurdžios šalys yra skurdžios dėl visų šių priežasčių, išskyrus",
+    "sourceFile": "Screenshot 2026-12-05 at 01.29.53.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "jų darbo jėga yra per maža."
+      },
+      {
+        "label": "b",
+        "text": "sunku pritraukti užsienio investicines lėšas."
+      },
+      {
+        "label": "c",
+        "text": "jų darbo našumas yra mažas."
+      },
+      {
+        "label": "d",
+        "text": "jų technologijos yra ne tokios modernios."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_038",
+    "type": "mcq",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Jei vienam darbuotojui tenkanti gamybos funkcija yra tokia y = k^(1/2), taupymo norma (s) yra 0.3, ir nusidėvėjimo norma yra 0.1, tada stabilios būsenos kapitalo ir darbo jėgos santykis yra toks:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.30.00.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "2"
+      },
+      {
+        "label": "b",
+        "text": "9"
+      },
+      {
+        "label": "c",
+        "text": "1"
+      },
+      {
+        "label": "d",
+        "text": "4"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_039",
+    "type": "mcq",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Pagal Solow modelį nusidėvėjimo norma rodo:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.30.06.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "kapitalo atsargų dalį, kuri kasmet nusidėvi."
+      },
+      {
+        "label": "b",
+        "text": "pajamų dalį, kurią sudaro mokesčiai."
+      },
+      {
+        "label": "c",
+        "text": "infliacijos lygį."
+      },
+      {
+        "label": "d",
+        "text": "nominaliųjų ir realiųjų palūkanų normų skirtumą."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_040",
+    "type": "mcq",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Esant stabiliai ekonomikos būsenai, kai gyventojų skaičius neauga ir nevyksta technologiniai pokyčiai, kapitalo atsargos nesikeičia, nes investicijos yra lygios:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.30.06.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "ribiniam kapitalo produktui."
+      },
+      {
+        "label": "b",
+        "text": "vartojimui."
+      },
+      {
+        "label": "c",
+        "text": "nusidėvėjimui."
+      },
+      {
+        "label": "d",
+        "text": "vienam darbuotojui tenkančiai produkcijai."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_041",
+    "type": "mcq",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Pagal Solow ekonomikos augimo modelį, kai gyventojų skaičius auga, bet nėra technologinių pokyčių, jei gyventojų skaičius auga n tempu, bendroji gamybos apimtis auga_______ ,o gamybos apimtis vienam darbuotojui auga tokiu tempu ________",
+    "sourceFile": "Screenshot 2026-12-05 at 01.30.12.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "n;n"
+      },
+      {
+        "label": "b",
+        "text": "n;0"
+      },
+      {
+        "label": "c",
+        "text": "0;0"
+      },
+      {
+        "label": "d",
+        "text": "0;n"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_042",
+    "type": "fill_in",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Tarkime, gamybos funkcija yra y = k^0.5, s = 0.60, ir nusidėvėjimo norma δ = 0.10. Koks yra stabilios būklės kapitalo lygis?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.30.12.png",
+    "answer": "36"
+  },
+  {
+    "id": "q_043",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Dvi ekonomikos yra identiškos, išskyrus tai, kad vienam darbuotojui tenkantis kapitalo lygis Aukštumų regione yra didesnis nei Žemumų regione. Abiejų ekonomikų gamybos funkcijoms būdingas mažėjantis ribinis kapitalo produktas.\n\nPapildomas kapitalo vienetas, tenkantis vienam darbuotojui, didina produkciją vienam darbuotojui:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.30.26.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "labiau Aukštumų regione."
+      },
+      {
+        "label": "b",
+        "text": "Aukštumų regione, bet ne Žemumų regione."
+      },
+      {
+        "label": "c",
+        "text": "vienodu dydžiu abiejuose regionuose."
+      },
+      {
+        "label": "d",
+        "text": "labiau Žemumų regione."
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_044",
+    "type": "fill_in",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Tarkime, kad vienam darbuotojui tenkanti produkcija yra 5, gamybos funkcija yra y = k^0.5, o visos kapitalo atsargos yra 1000. Kiokio dydžio yra darbo jėga?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.30.26.png",
+    "answer": "40"
+  },
+  {
+    "id": "q_045",
+    "type": "fill_in",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Kiek % išaugs ekonomika per 100 metų, jei vidutinė metinė augimo norma 3 %",
+    "sourceFile": "Screenshot 2026-12-05 at 01.30.26.png",
+    "answer": "1821.86",
+    "subQuestions": [
+      {
+        "label": "Ats. (%)",
+        "answer": "1821.86"
+      }
+    ]
+  },
+  {
+    "id": "q_046",
+    "type": "mcq",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Jei vienam darbuotojui tenkanti gamybos funkcija yra tokia y = k^(1/2), taupymo norma (s) yra 0.2, ir nusidėvėjimo norma yra 0.1, tada stabilios būsenos kapitalo ir darbo jėgos santykis yra toks:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.30.36.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "4"
+      },
+      {
+        "label": "b",
+        "text": "2"
+      },
+      {
+        "label": "c",
+        "text": "1"
+      },
+      {
+        "label": "d",
+        "text": "9"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_047",
+    "type": "fill_in",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Tarkime, kad visi, dirbantys žemę Exlande, žino, kaip naudinga investuoti į žemės drėkinimo sistemas. Žemę dirbantys asmenys gali nuspręsti neinvestuoti į šias pelningas drėkinimo sistemas tol, kol [___]",
+    "sourceFile": "Screenshot 2026-12-05 at 01.30.36.png",
+    "answer": "jų žemės nuosavybės teisės nėra pilnai apsaugotos nuo ekspropriacijos"
+  },
+  {
+    "id": "q_048",
+    "type": "fill_in",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Gamybos funkcija yra Y=K^(0,5)*L^(0,5). Apskaičiuokite produktą Y, kai K=49 ir L=81.",
+    "sourceFile": "Screenshot 2026-12-05 at 01.30.47.png",
+    "answer": "63",
+    "subQuestions": [
+      {
+        "label": "Ats.",
+        "answer": "63"
+      }
+    ]
+  },
+  {
+    "id": "q_049",
+    "type": "mcq",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "8 skyriuje aprašytame Solow augimo modelyje ekonomika nusistovi stabilios būsenos kapitalo lygiu:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.30.56.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "tik tuo atveju, jei ji pradeda nuo kapitalo lygio, kuris yra aukštesnis už nusistovėjusį lygį."
+      },
+      {
+        "label": "b",
+        "text": "tik tuo atveju, jei pradedama nuo žemesnio kapitalo lygio nei stabilus lygis."
+      },
+      {
+        "label": "c",
+        "text": "tik tuo atveju, jei pradedama nuo stabilios būsenos kapitalo lygio."
+      },
+      {
+        "label": "d",
+        "text": "nepriklausomai nuo pradinio kapitalo lygio."
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_050",
+    "type": "mcq",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Ekonomikos gamybos veiksniai ir jos gamybos funkcija lemia ekonomikos:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.30.56.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "gyventojų skaičiaus augimo tempą"
+      },
+      {
+        "label": "b",
+        "text": "prekių ir paslaugų gamybą"
+      },
+      {
+        "label": "c",
+        "text": "biudžeto perteklių arba deficitą"
+      },
+      {
+        "label": "d",
+        "text": "darbo jėgos aktyvumo lygį"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_051",
+    "type": "mcq",
+    "topic": "Ekonomikos augimas (Solow)",
+    "prompt": "Remiantis neoklasikine paskirstymo teorija ekonomikoje, kurią apibūdina Cobb-Douglaso gamybos funkcija, kai vidutinis darbo našumas sparčiai auga:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.31.03.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "darbo jėgos dalis pajamose mažės."
+      },
+      {
+        "label": "b",
+        "text": "darbuotojų realusis darbo užmokestis augs sparčiai."
+      },
+      {
+        "label": "c",
+        "text": "darbo jėgos dalis bendrose pajamose didės."
+      },
+      {
+        "label": "d",
+        "text": "ekonominis pelnas bus teigiamas."
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_052",
+    "type": "fill_in",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Tarkime, kad kiekvieną mėnesį darbo netenka 3 proc. dirbančiųjų (s = 0,03), o 38 proc. bedarbių kiekvieną mėnesį randa darbą (f = 0,38). Tada nedarbo lygis nusistovėjusioje būsenoje (t.y. natūralus nedarbo lygis) yra: [___] %",
+    "sourceFile": "Screenshot 2026-12-05 at 01.32.22.png",
+    "answer": "7.32"
+  },
+  {
+    "id": "q_053",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Nusivylę darbuotojai, kurie nori įsidarbinti, bet nustojo ieškoti darbo, yra:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.32.22.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "nedirba dėl minimalaus darbo užmokesčio teisės aktų."
+      },
+      {
+        "label": "b",
+        "text": "nebėra darbo jėgos dalimi."
+      },
+      {
+        "label": "c",
+        "text": "bedarbiai dėl struktūrinio nedarbo."
+      },
+      {
+        "label": "d",
+        "text": "frikcinio (tekamojo) nedarbo dalis."
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_054",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Esant pastoviai būsenai:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.32.22.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "žmonių, prarandančių darbą, skaičius viršija darbą randančių žmonių skaičių."
+      },
+      {
+        "label": "b",
+        "text": "įsidarbinančių žmonių skaičius viršija darbo netekusių žmonių skaičių."
+      },
+      {
+        "label": "c",
+        "text": "joks įdarbinimas ar atleidimas iš darbo nevyksta."
+      },
+      {
+        "label": "d",
+        "text": "žmonių, kurie randa darbą, skaičius yra lygus žmonių, kurie praranda darbą, skaičiui."
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_055",
+    "type": "fill_in",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Tarkime, kad 2 proc. dirbančiųjų kiekvieną mėnesį netenka darbo (s = 0,02), o 38 proc. bedarbių kiekvieną mėnesį randa darbą (f = 0,38). Tada nedarbo lygis nusistovėjusioje būsenoje (t.y. natūralus nedarbo lygis) yra [___] %",
+    "sourceFile": "Screenshot 2026-12-05 at 01.32.31.png",
+    "answer": "5"
+  },
+  {
+    "id": "q_056",
+    "type": "fill_in",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Apskaičiuokite nedarbo lygį (%)",
+    "sourceFile": "Screenshot 2026-12-05 at 01.32.31.png",
+    "table": {
+      "headers": [
+        "",
+        "mln."
+      ],
+      "rows": [
+        [
+          "Suaugusiųjų populiacija",
+          "2.5"
+        ],
+        [
+          "Dirbančiųjų skaičius",
+          "1.5"
+        ],
+        [
+          "Bedarbių skaičius",
+          "0.1"
+        ]
+      ]
+    },
+    "answer": "6.25"
+  },
+  {
+    "id": "q_057",
+    "type": "mcq",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Frikcinis (tekamasis) nedarbas - tai nedarbas, kurį sukelia:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.32.31.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "darbo užmokesčio nelankstumas."
+      },
+      {
+        "label": "b",
+        "text": "laikas, per kurį darbuotojai ieško darbo."
+      },
+      {
+        "label": "c",
+        "text": "minimalaus darbo užmokesčio teisės aktai."
+      },
+      {
+        "label": "d",
+        "text": "vidinių ir išorinių asmenų motyvų susidūrimai."
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_058",
+    "type": "mcq",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Nedarbo draudimas pagrinde didina:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.32.41.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "sezoninį nedarbą."
+      },
+      {
+        "label": "b",
+        "text": "Frikcinį (tekamąjį) nedarbą."
+      },
+      {
+        "label": "c",
+        "text": "ciklinį nedarbą."
+      },
+      {
+        "label": "d",
+        "text": "paauglių nedarbą."
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_059",
+    "type": "fill_in",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Apskaičiuokite žmonių skaičių, nepriklausančių darbo jėgai.\nAtsakymą pateikite mln.",
+    "sourceFile": "Screenshot 2026-12-05 at 01.32.41.png",
+    "table": {
+      "headers": [
+        "",
+        "mln."
+      ],
+      "rows": [
+        [
+          "Suaugusiųjų populiacija",
+          "2.5"
+        ],
+        [
+          "Dirbančiųjų skaičius",
+          "1.5"
+        ],
+        [
+          "Bedarbių skaičius",
+          "0.1"
+        ]
+      ]
+    },
+    "answer": "0.9"
+  },
+  {
+    "id": "q_060",
+    "type": "mcq",
+    "topic": "Bendroji paklausa ir politika",
+    "prompt": "Efektyvaus darbo užmokesčio mokėjimas padeda įmonėms sumažinti moralinės rizikos problemą, nes:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.32.41.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "skatinti geriausios kvalifikacijos darbuotojus likti dirbti įmonėje."
+      },
+      {
+        "label": "b",
+        "text": "galima gauti papildomo pelno, kuris gali būti panaudotas darbo sąlygoms gerinti."
+      },
+      {
+        "label": "c",
+        "text": "skatinti mažiau prižiūrimus darbuotojus išlaikyti aukštą produktyvumo lygį."
+      },
+      {
+        "label": "d",
+        "text": "galimas darbo užmokesčio, mokamo kiekvienam darbuotojui, ir kiekvieno darbuotojo pagamintos produkcijos vienetų skaičiaus atitikimas."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_061",
+    "type": "mcq",
+    "topic": "Bendroji paklausa ir politika",
+    "prompt": "Efektyvaus darbo užmokesčio teorijos teigia, kad įmonė gali mokėti darbuotojams didesnį nei rinkos pusiausvyros darbo užmokestį dėl visų toliau išvardytų priežasčių, išskyrus:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.33.12.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "padidinti darbuotojų pastangas."
+      },
+      {
+        "label": "b",
+        "text": "sumažinti darbuotojų kaitą."
+      },
+      {
+        "label": "c",
+        "text": "sumažinti įmonės darbo užmokesčio sąnaudas."
+      },
+      {
+        "label": "d",
+        "text": "pagerinti įmonės darbo jėgos kokybę."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_062",
+    "type": "mcq",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Išmatuotas nedarbas gali būti mažesnis už faktinį nedarbą, nes:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.33.12.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "išmatuotas nedarbas neapima frikcinio (tekamojo) nedarbo."
+      },
+      {
+        "label": "b",
+        "text": "kai kurie asmenys gali norėti darbo, bet nusivylė ir nustojo jo ieškoti."
+      },
+      {
+        "label": "c",
+        "text": "išmatuotas nedarbas neapima paauglių nedarbo."
+      },
+      {
+        "label": "d",
+        "text": "kai kurie asmenys teigia esantys bedarbiai, nors darbo rimtai neieško."
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_063",
+    "type": "mcq",
+    "topic": "Bendroji paklausa ir politika",
+    "prompt": "Efektyvaus darbo užmokesčio teorijos teigia, kad įmonės gali mokėti didelį realųjį darbo užmokestį, siekiant:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.33.12.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "atgrasyti nekvalifikuotus darbuotojus nuo paraiškų įsidarbinimui teikimo."
+      },
+      {
+        "label": "b",
+        "text": "sumažinti frikcinio (tekamojo) nedarbo lygį."
+      },
+      {
+        "label": "c",
+        "text": "padidinti darbuotojų produktyvumą."
+      },
+      {
+        "label": "d",
+        "text": "išvengti profsąjungos grėsmės."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_064",
+    "type": "mcq",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Kuris iš šių įvykių lems nedarbo lygio padidėjimą?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.33.26.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "proporcingai vienodas darbo jėgos ir bedarbių skaičiaus padidėjimas."
+      },
+      {
+        "label": "b",
+        "text": "gyventojų skaičiaus didėjimas, nesikeičiant darbo jėgos dydžiui."
+      },
+      {
+        "label": "c",
+        "text": "darbo jėgos padidėjimas, nesikeičiant dirbančiųjų skaičiui."
+      },
+      {
+        "label": "d",
+        "text": "padidėjęs dirbančių darbuotojų skaičius ir nepasikeitęs bedarbių skaičius."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_065",
+    "type": "fill_in",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Nedarbo lygis yra 10 proc. Atleidimų iš darbo lygis - 6 proc.\nKokio dydžio turi būti darbo susiradimo lygis, kad nedarbo lygis išliktų pastovus?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.33.26.png",
+    "answer": "54",
+    "subQuestions": [
+      {
+        "label": "Kokio dydžio turi būti darbo susiradimo lygis, kad nedarbo lygis išliktų pastovus? (%)",
+        "answer": "54"
+      }
+    ]
+  },
+  {
+    "id": "q_066",
+    "type": "mcq",
+    "topic": "Bendroji paklausa ir politika",
+    "prompt": "Kuri iš šių priežasčių NĖRA realaus darbo užmokesčio nelankstumo priežastis?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.33.26.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "profsąjungų galia"
+      },
+      {
+        "label": "b",
+        "text": "efektyvus darbo užmokestis"
+      },
+      {
+        "label": "c",
+        "text": "nedarbo draudimas"
+      },
+      {
+        "label": "d",
+        "text": "minimalaus darbo užmokesčio įstatymai"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_067",
+    "type": "mcq",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Jei vyriausybė padidintų nedarbo draudimo sumą, kurią bedarbiai gali gauti, tikėtina, kad frikcinio nedarbo lygis:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.33.40.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "pirmiausia didėtų, po to mažėtų."
+      },
+      {
+        "label": "b",
+        "text": "išliktų pastovus."
+      },
+      {
+        "label": "c",
+        "text": "didėtų."
+      },
+      {
+        "label": "d",
+        "text": "sumažėtų."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_068",
+    "type": "fill_in",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Tarkime, kad dalį metų 130 žmonių yra bedarbiai; 80 žmonių yra bedarbiai 1 mėnesį, o 50 žmonių yra bedarbiai visus metus.\nKokią procentinę visų nedarbo mėnesių dalį sudaro ilgalaikiai bedarbiai?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.33.40.png",
+    "answer": "88.24",
+    "subQuestions": [
+      {
+        "label": "Kokią procentinę visų nedarbo mėnesių dalį sudaro ilgalaikiai bedarbiai? (%)",
+        "answer": "88.24"
+      }
+    ]
+  },
+  {
+    "id": "q_069",
+    "type": "mcq",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Nedarbas, atsirandantis dėl laiko, kurio prireikia naujo darbo suradimui ir norint suderinti darbuotojus ir darbo vietas, vadinamas:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.33.40.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "nusivylusių darbuotojų efektu."
+      },
+      {
+        "label": "b",
+        "text": "frikciniu (tekamuoju) nedarbu."
+      },
+      {
+        "label": "c",
+        "text": "struktūriniu nedarbu."
+      },
+      {
+        "label": "d",
+        "text": "darbo užmokesčio nelankstumu."
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_070",
+    "type": "mcq",
+    "topic": "Bendroji paklausa ir politika",
+    "prompt": "Efektyvus darbo užmokestis nelemia:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.33.40.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "struktūrinio nedarbo."
+      },
+      {
+        "label": "b",
+        "text": "darbo užmokesčio viršijimo virš pusiausvyros lygio."
+      },
+      {
+        "label": "c",
+        "text": "didesnio darbuotojų produktyvumo."
+      },
+      {
+        "label": "d",
+        "text": "mažesnio įmonės pelno."
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_071",
+    "type": "mcq",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Jei darbo suradimo ir įsidarbinimo lygis (f - rate of job finding) didėja, natūralus nedarbo lygis:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.33.48.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "didėja."
+      },
+      {
+        "label": "b",
+        "text": "didėja arba mažėja, priklausomai nuo atleidžiamų darbuotojų lygio (s - rate of job separation)."
+      },
+      {
+        "label": "c",
+        "text": "išlieka nepakitęs."
+      },
+      {
+        "label": "d",
+        "text": "mažėja."
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_072",
+    "type": "mcq",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Nedarbo laikotarpis baigiasi, kai bedarbis susiranda darbą arba:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.33.48.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "baigiasi nedarbo draudimo kompensacija."
+      },
+      {
+        "label": "b",
+        "text": "atsisako atsakyti į nedarbo tyrimo klausimus."
+      },
+      {
+        "label": "c",
+        "text": "pasitraukia iš darbo jėgos."
+      },
+      {
+        "label": "d",
+        "text": "įsitraukia į darbo rinką."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_073",
+    "type": "mcq",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Tarkime, kad darbo jėgos skaičius yra 100 mln., o nedarbo lygis - 5 proc. Kuris iš toliau nurodytų veiksmų labiausiai sumažintų nedarbo lygį?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.57.40.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "10 milijonų žmonių įsitraukia į darbo rinką ir pusė iš jų gauna darbą."
+      },
+      {
+        "label": "b",
+        "text": "3 milijonai žmonių įsitraukia į darbo rinką ir visi jie gauna darbą."
+      },
+      {
+        "label": "c",
+        "text": "1 mln. bedarbių gauna darbą"
+      },
+      {
+        "label": "d",
+        "text": "2 mln. bedarbių palieka darbo jėgą"
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_074",
+    "type": "fill_in",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Tarkime, kad 2 proc. dirbančiųjų kiekvieną mėnesį netenka darbo (s = 0,02), o 45 proc. bedarbių kiekvieną mėnesį randa darbą (f = 0,45).\nTada nedarbo lygis nusistovėjusioje būsenoje (t.y. natūralus nedarbo lygis) yra:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.57.49.png",
+    "answer": "4.26",
+    "subQuestions": [
+      {
+        "label": "Tada nedarbo lygis nusistovėjusioje būsenoje (t.y. natūralus nedarbo lygis) yra: (%)",
+        "answer": "4.26"
+      }
+    ]
+  },
+  {
+    "id": "q_075",
+    "type": "mcq",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Jei s yra darbo netekimo lygis, f - darbo suradimo lygis, o abu rodikliai yra pastovūs, nedarbo lygis yra apytiksliai lygus:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.57.49.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "(f + s)/f."
+      },
+      {
+        "label": "b",
+        "text": "f/(f + s)."
+      },
+      {
+        "label": "c",
+        "text": "s/(s + f)."
+      },
+      {
+        "label": "d",
+        "text": "(s + f)/s."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_076",
+    "type": "mcq",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Kuri iš šių politikos priemonių sumažintų frikcinį (tekamąjį) nedarbą?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.58.02.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "minimalaus darbo užmokesčio padidinimas"
+      },
+      {
+        "label": "b",
+        "text": "valstybinės perkvalifikavimo programos"
+      },
+      {
+        "label": "c",
+        "text": "nedarbo draudimo padidinimas"
+      },
+      {
+        "label": "d",
+        "text": "pelno mokesčių sumažinimas"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_077",
+    "type": "mcq",
+    "topic": "Bendroji paklausa ir politika",
+    "prompt": "Efektyvaus darbo užmokesčio mokėjimas padeda įmonėms sumažinti nepalankios atrankos, turint nepakankamai informacijos, problemą, nes:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.58.02.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "skatina neprižiūrimus darbuotojus išlaikyti aukštą produktyvumo lygį."
+      },
+      {
+        "label": "b",
+        "text": "padeda gauti papildomo pelno, kuris gali būti panaudotas kvalifikuotesniems įdarbinimo vadybininkams pasamdyti."
+      },
+      {
+        "label": "c",
+        "text": "neleidžia profesinėms sąjungoms organizuoti darbuotojų įmonėje."
+      },
+      {
+        "label": "d",
+        "text": "skatina geriausios kvalifikacijos darbuotojus likti dirbti įmonėje."
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_078",
+    "type": "mcq",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Bet kokia politika, kuria siekiama sumažinti natūralų nedarbo lygį, turi arba _____ atleidimo iš darbo lygį, arba _____ darbo suradimo lygį.",
+    "sourceFile": "Screenshot 2026-12-05 at 01.58.12.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "sumažinti; padidinti"
+      },
+      {
+        "label": "b",
+        "text": "padidinti; padidinti"
+      },
+      {
+        "label": "c",
+        "text": "padidinti; sumažinti"
+      },
+      {
+        "label": "d",
+        "text": "sumažinti; sumažinti"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_079",
+    "type": "fill_in",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Nedarbo lygis yra 10 proc. Atleidimų iš darbo lygis - 5 proc.\nKokio dydžio turi būti darbo susiradimo lygis, kad nedarbo lygis išliktų pastovus?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.58.12.png",
+    "answer": "45",
+    "subQuestions": [
+      {
+        "label": "Kokio dydžio turi būti darbo susiradimo lygis, kad nedarbo lygis išliktų pastovus? (%)",
+        "answer": "45"
+      }
+    ]
+  },
+  {
+    "id": "q_080",
+    "type": "mcq",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Nedarbas, kurį lemia laikas, per kurį darbuotojai ieško darbo, vadinamas _____ nedarbu.",
+    "sourceFile": "Screenshot 2026-12-05 at 01.58.12.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "efektyvus"
+      },
+      {
+        "label": "b",
+        "text": "struktūrinis"
+      },
+      {
+        "label": "c",
+        "text": "vidinis"
+      },
+      {
+        "label": "d",
+        "text": "frikcinis (tekamasis)"
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_081",
+    "type": "mcq",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Viena iš nedarbo priežasčių yra ta, kad:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.58.23.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "darbo rinka visada yra subalansuota."
+      },
+      {
+        "label": "b",
+        "text": "atleistas darbuotojas gali iš karto susirasti naują darbą už rinkos darbo užmokestį."
+      },
+      {
+        "label": "c",
+        "text": "darbuotojų ir darbo vietų suderinimas užtrunka."
+      },
+      {
+        "label": "d",
+        "text": "visi darbai yra vienodi."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_082",
+    "type": "mcq",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Daugelis ekonomistų mano, kad nedarbo augimą Europoje 1960-2010 m. lėmė:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.58.23.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "sumažėjusį profsąjungų atstovų įtaka."
+      },
+      {
+        "label": "b",
+        "text": "dosnios bedarbio pašalpos."
+      },
+      {
+        "label": "c",
+        "text": "jaunesnių darbuotojų, kurių nedarbo lygis yra aukštesnis, skaičiaus didėjimas."
+      },
+      {
+        "label": "d",
+        "text": "ekonominė nelygybė."
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_083",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Tarkime, kad fabriko darbuotojai sukanka 62 metai ir ji išeina į pensiją. Kuriam statistiniam rodikliui tai neturi įtakos?\nSuppose that a factory worker turns 62 years old and retires from her job. Which statistic is not affected?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.58.38.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "darbo jėgos aktyvumo lygis"
+      },
+      {
+        "label": "b",
+        "text": "nedarbo lygis"
+      },
+      {
+        "label": "c",
+        "text": "darbo jėga"
+      },
+      {
+        "label": "d",
+        "text": "bedarbių skaičius"
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_084",
+    "type": "mcq",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Struktūrinis nedarbas atsiranda, kai:",
+    "sourceFile": "Screenshot 2026-12-05 at 01.58.55.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "yra dosnus nedarbo draudimas."
+      },
+      {
+        "label": "b",
+        "text": "dėl oro sąlygų laikinai atleidžiami darbuotojai."
+      },
+      {
+        "label": "c",
+        "text": "realusis darbo užmokestis viršija rinkos pusiausvyros lygį."
+      },
+      {
+        "label": "d",
+        "text": "minimalus darbo užmokestis artimiausiu metu bus padidintas."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_085",
+    "type": "numeric_group",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Apskaičiuokite darbo jėgos aktyvumo lygį (%)",
+    "sourceFile": "Screenshot 2026-12-05 at 01.58.55.png",
+    "table": {
+      "headers": [
+        "",
+        "mln."
+      ],
+      "rows": [
+        [
+          "Suaugusiųjų populiacija",
+          "2.5"
+        ],
+        [
+          "Dirbančiųjų skaičius",
+          "1.5"
+        ],
+        [
+          "Bedarbių skaičius",
+          "0.1"
+        ]
+      ]
+    },
+    "subQuestions": [
+      {
+        "label": "Atsakymas",
+        "answer": "64"
+      }
+    ]
+  },
+  {
+    "id": "q_086",
+    "type": "mcq",
+    "topic": "Nedarbas ir darbo rinka",
+    "prompt": "Kuris iš šių teiginių apie nedarbą yra teisingas?",
+    "sourceFile": "Screenshot 2026-12-05 at 01.59.01.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "Dauguma bedarbiais tapusių žmonių ilgą laiką lieka bedarbiais."
+      },
+      {
+        "label": "b",
+        "text": "Didžiąją dalį nedarbo laiko sudaro ilgalaikiai bedarbiai."
+      },
+      {
+        "label": "c",
+        "text": "Ilgalaikiai bedarbiai sudaro tik nedidelę bedarbių dalį."
+      },
+      {
+        "label": "d",
+        "text": "Dauguma nedarbo laikotarpių yra ilgi."
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_087",
+    "type": "numeric_group",
+    "topic": "Finansai ir palūkanos",
+    "prompt": "Mokesčiai už gautas pajamas už indėlių palūkanas padidėjo.",
+    "sourceFile": "Screenshot 2026-12-05 at 02.00.17.png",
+    "subQuestions": [
+      {
+        "label": "Kaip tai paveiks taupymą",
+        "answer": "sumažės",
+        "options": [
+          "sumažės",
+          "padidės",
+          "nepasikeis",
+          "neturės įtakos"
+        ]
+      },
+      {
+        "label": "ir pusiausvyros palūkanų normą ?",
+        "answer": "padidės",
+        "options": [
+          "sumažės",
+          "padidės",
+          "nepasikeis",
+          "neturės įtakos"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q_088",
+    "type": "numeric_group",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Obligacijų rinkos leidžia įmonėms vykdyti tokias veiklas: ___ Pažymėkite teisingą",
+    "sourceFile": "Screenshot 2026-12-05 at 02.00.17.png",
+    "subQuestions": [
+      {
+        "label": "Obligacijų rinkos leidžia įmonėms vykdyti tokias veiklas:",
+        "answer": "skolinto kapitalo finansavimas."
+      }
+    ]
+  },
+  {
+    "id": "q_089",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Kredito rizika - tai obligacijos",
+    "sourceFile": "Screenshot 2026-12-05 at 02.00.17.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "mokesčių tvarka/traktavimas"
+      },
+      {
+        "label": "b",
+        "text": "įsipareigojimų nevykdymo tikimybė"
+      },
+      {
+        "label": "c",
+        "text": "palūkanų norma"
+      },
+      {
+        "label": "d",
+        "text": "terminas iki išpirkimo."
+      },
+      {
+        "label": "e",
+        "text": "dividendai"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_090",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Kuris atsakymas neteisingas?",
+    "sourceFile": "Screenshot 2026-12-05 at 02.00.27.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "Diversifikacija negali pašalinti idiosinkrazinės (nesisteminės ) rizikos, kuri yra susijusi su konkrečiomis įmonėmis."
+      },
+      {
+        "label": "b",
+        "text": "Biudžeto deficito sumažėjimas turėtų perkelti skolinamų lėšų pasiūlą į dešinę, sumažinti realią palūkanų normą ir padidinti skolinamų lėšų paklausą"
+      },
+      {
+        "label": "c",
+        "text": "Būsimos sumos dabartinė vertė yra pinigų suma, kurią šiandien paskolinus/padėjus į indėlį, esant vyraujančioms palūkanų normoms, būtų gauta ta būsima suma."
+      },
+      {
+        "label": "d",
+        "text": "Draudimo rinka demonstruoja atvirkštinio pasirinkimo (the problem of adverse selection) problemą, kai sveikatos draudimo ieško labiau nei vidutiniškai sergantys asmenys."
+      },
+      {
+        "label": "e",
+        "text": "Asmuo, kuris didesnę dalį savo santaupų skiria akcijoms, o mažesnę – vyriausybės obligacijoms, gaus didesnį pelną, bet turės prisiimti papildomą riziką."
+      },
+      {
+        "label": "f",
+        "text": "Akcijos vertė grindžiama būsimų dividendų mokėjimų dabartine verte ir galutine pardavimo kaina."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_091",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Biudžeto deficito padidėjimas uždaroje ekonomikoje yra",
+    "sourceFile": "Screenshot 2026-12-05 at 02.00.27.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "privačių santaupų padidėjimas."
+      },
+      {
+        "label": "b",
+        "text": "valstybės taupymas padidėjimas"
+      },
+      {
+        "label": "c",
+        "text": "privačių santaupų sumažėjimas."
+      },
+      {
+        "label": "d",
+        "text": "valstybės santaupų mažėjimas."
+      },
+      {
+        "label": "e",
+        "text": "rodo, kad vyriausybė išlaidauja taupiai."
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_092",
+    "type": "numeric_group",
+    "topic": "Finansai ir palūkanos",
+    "prompt": "Jūs padėjte į banką 7000 Eur terminuotą indėlį 6 metams už 4% metinių palūkanų, skaičiuojamų kartą per metus.",
+    "sourceFile": "Screenshot 2026-12-05 at 02.00.27.png",
+    "subQuestions": [
+      {
+        "label": "1. Kiek pinigų gausite po 6 metų ?",
+        "answer": "8857.23"
+      },
+      {
+        "label": "2. Kiek pinigų gausite po 6 metų jei palūkanos bus skaičiuojamos kas pusę metų ?",
+        "answer": "8877.69"
+      },
+      {
+        "label": "6. Kiek pinigų gausite po 6 metų jei palūkanos bus skaičiuojamos kas dieną ?",
+        "answer": "8898.63"
+      }
+    ]
+  },
+  {
+    "id": "q_093",
+    "type": "numeric_group",
+    "topic": "Bendroji paklausa ir politika",
+    "prompt": "JCB (gaminanti žemės ūkio ir statybos įrangą) šiandien turi galimybę įsigyti naują gamyklą, iš kurios po ketverių metų gaus 5 mln. eurų grąžą. Jei vyraujančios palūkanų normos yra 6 proc., kiek daugiausiai gali kainuoti projektas, kad JCB norėtų jo imtis?\nAtsakymą pateikite €, apvalinkite iki sveikų skaičių pagal apvalinimo taisykles.",
+    "sourceFile": "Screenshot 2026-12-05 at 02.00.37.png",
+    "subQuestions": [
+      {
+        "label": "Ats. (€)",
+        "answer": "3960468"
+      }
+    ]
+  },
+  {
+    "id": "q_094",
+    "type": "numeric_group",
+    "topic": "Finansai ir palūkanos",
+    "prompt": "Jūs padėjote į banką 6000 Eur terminuotą indėlį 5 metams už 3% metinių palūkanų, skaičiuojamų kartą per metus.",
+    "sourceFile": "Screenshot 2026-12-05 at 02.00.37.png",
+    "subQuestions": [
+      {
+        "label": "1. Kiek pinigų gausite po 5 metų ?",
+        "answer": "6955.64"
+      }
+    ]
+  },
+  {
+    "id": "q_095",
+    "type": "numeric_group",
+    "topic": "Finansai ir palūkanos",
+    "prompt": "Jūs padėjte į banką 6000 Eur terminuotą indėlį 7 metams už 4% metinių palūkanų, skaičiuojamų kartą per metus.",
+    "sourceFile": "Screenshot 2026-12-05 at 02.00.37.png",
+    "subQuestions": [
+      {
+        "label": "1. Kiek pinigų gausite po 7 metų ?",
+        "answer": "7895.59"
+      },
+      {
+        "label": "2. Kiek pinigų gausite po 7 metų jei palūkanos bus skaičiuojamos kas pusę metų ?",
+        "answer": "7916.87"
+      },
+      {
+        "label": "4. Kiek pinigų gausite po 7 metų jei palūkanos bus skaičiuojamos kas mėnesį ?",
+        "answer": "7935.08"
+      },
+      {
+        "label": "6. Kiek pinigų gausite po 7 metų jei palūkanos bus skaičiuojamos kas dieną ?",
+        "answer": "7938.66"
+      }
+    ]
+  },
+  {
+    "id": "q_096",
+    "type": "numeric_group",
+    "topic": "Bendroji paklausa ir politika",
+    "prompt": "Vyraujančios palūkanų normos padidėjimas ___\nAngliškai: An increase in the prevailing interest rate\nincreases the present value of future returns from investment and increases investment.\ndecreases the present value of future returns from investment and decreases investment.\ndecreases the present value of future returns from investment and increases investment.\nincreases the present value of future returns from investment and decreases investment.",
+    "sourceFile": "Screenshot 2026-12-05 at 02.00.50.png",
+    "subQuestions": [
+      {
+        "label": "Vyraujančios palūkanų normos padidėjimas",
+        "answer": "sumažina būsimų investicijų grąžos dabartinę vertę ir sumažina investicijas."
+      }
+    ]
+  },
+  {
+    "id": "q_097",
+    "type": "numeric_group",
+    "topic": "Finansai ir palūkanos",
+    "prompt": "Jūs padėjte į banką  terminuotą indėlį 7 metams už 2.5% metinių palūkanų, skaičiuojamų kartą per metus ir po 7 m. gavote 20000 Eur.",
+    "sourceFile": "Screenshot 2026-12-05 at 02.00.58.png",
+    "subQuestions": [
+      {
+        "label": "1. Kiek pinigų padėjte į banką ?",
+        "answer": "16825.30"
+      },
+      {
+        "label": "2. Kiek pinigų padėjte į banką, jei palūkanos buvo skaičiuojamos kas pusę metų ?",
+        "answer": "16807.36"
+      },
+      {
+        "label": "3. Kiek pinigų padėjte į banką, jei palūkanos bus skaičiuojamos kas mėnesį ?",
+        "answer": "16792.20"
+      },
+      {
+        "label": "4.Kiek pinigų padėjte į banką, jei palūkanos bus skaičiuojamos kas dieną ?",
+        "answer": "16789.24"
+      }
+    ]
+  },
+  {
+    "id": "q_098",
+    "type": "numeric_group",
+    "topic": "Finansai ir palūkanos",
+    "prompt": "Jūs padėjte į banką 9000 Eur terminuotą indėlį 35 metams už 2% metinių palūkanų, skaičiuojamų kartą per metus.\nPo to kiekvienais metais dar įnešate po 1000 Eur metų pabaigoje",
+    "sourceFile": "Screenshot 2026-12-05 at 02.00.58.png",
+    "subQuestions": [
+      {
+        "label": "Kiek pinigų gausite po 35 metų ?",
+        "answer": "67993.48"
+      }
+    ]
+  },
+  {
+    "id": "q_099",
+    "type": "numeric_group",
+    "topic": "Finansai ir palūkanos",
+    "prompt": "Jūs padėjte į banką  terminuotą indėlį 8 metams už 2.5% metinių palūkanų, skaičiuojamų kartą per metus ir po 8 m. gavote  300 000 Eur.",
+    "sourceFile": "Screenshot 2026-12-05 at 02.01.10.png",
+    "subQuestions": [
+      {
+        "label": "1. Kiek pinigų padėjte į banką ?",
+        "answer": "246223.97"
+      }
+    ]
+  },
+  {
+    "id": "q_100",
+    "type": "numeric_group",
+    "topic": "Bendroji paklausa ir politika",
+    "prompt": "Vyriausybė sumažino mokesčius už investuojamas lėšas.\nKaip tai paveiks investicijas ___ ir pusiausvyros palūkanų normą ___ ?",
+    "sourceFile": "Screenshot 2026-12-05 at 02.01.10.png",
+    "subQuestions": [
+      {
+        "label": "Kaip tai paveiks investicijas",
+        "answer": "padidės"
+      },
+      {
+        "label": "ir pusiausvyros palūkanų normą",
+        "answer": "padidės"
+      }
+    ]
+  },
+  {
+    "id": "q_101",
+    "type": "mcq",
+    "topic": "Bendroji paklausa ir politika",
+    "prompt": "Nagrinėjame uždarą ekonomiką.\nJei biudžeto deficito didėjimas mažina nacionalines santaupas ir investicijas, tai rodo, kad tai yra",
+    "sourceFile": "Screenshot 2026-12-05 at 02.01.10.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "investicinio fondo efektas."
+      },
+      {
+        "label": "b",
+        "text": "tarpininkavimas"
+      },
+      {
+        "label": "c",
+        "text": "išstūmimo efektas"
+      },
+      {
+        "label": "d",
+        "text": "nuosavo kapitalo finansavimas."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_102",
+    "type": "numeric_group",
+    "topic": "Finansai ir palūkanos",
+    "prompt": "Pajamų mokestis už indėlių palūkanas padidėjo.",
+    "sourceFile": "Screenshot 2026-12-05 at 02.01.21.png",
+    "subQuestions": [
+      {
+        "label": "Kaip tai paveiks investicijas",
+        "answer": "sumažės",
+        "options": [
+          "sumažės",
+          "padidės",
+          "nepasikeis",
+          "neturės įtakos"
+        ]
+      },
+      {
+        "label": "ir pusiausvyros palūkanų normą ?",
+        "answer": "padidės",
+        "options": [
+          "padidės",
+          "sumažės",
+          "nepasikeis",
+          "neturės įtakos"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q_103",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Nacionalinės santaupos (arba tiesiog santaupos) yra lygios",
+    "sourceFile": "Screenshot 2026-12-05 at 02.01.21.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "nė vienas iš šių atsakymų."
+      },
+      {
+        "label": "b",
+        "text": "privačios santaupos + valstybės santaupos."
+      },
+      {
+        "label": "c",
+        "text": "BVP + vartojimo išlaidos + valstybės pirkimai."
+      },
+      {
+        "label": "d",
+        "text": "BVP - valdžios sektoriaus pirkimai."
+      },
+      {
+        "label": "e",
+        "text": "investicijos + vartojimo išlaidos."
+      },
+      {
+        "label": "f",
+        "text": "BVP - vartojimo išlaidos + valstybės pirkimai."
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_104",
+    "type": "numeric_group",
+    "topic": "Finansai ir palūkanos",
+    "prompt": "Jūs padėjote į banką 5000 Eur terminuotą indėlį 25 metams už 4.5% metinių palūkanų, skaičiuojamų kartą per metus.",
+    "sourceFile": "Screenshot 2026-12-05 at 02.01.31.png",
+    "subQuestions": [
+      {
+        "label": "1. Kiek pinigų gausite po 25 metų ?",
+        "answer": "15027.17"
+      },
+      {
+        "label": "2. Kiek pinigų gausite po 25 metų jei palūkanos bus skaičiuojamos kas pusę metų ?",
+        "answer": "15210.23"
+      },
+      {
+        "label": "4. Kiek pinigų gausite po 25 metų jei palūkanos bus skaičiuojamos kas mėnesį ?",
+        "answer": "15368.71"
+      },
+      {
+        "label": "6. Kiek pinigų gausite po 25 metų jei palūkanos bus skaičiuojamos kas dieną ?",
+        "answer": "15400.02"
+      }
+    ]
+  },
+  {
+    "id": "q_105",
+    "type": "numeric_group",
+    "topic": "Finansai ir palūkanos",
+    "prompt": "Jūs investavote 1 000 €. Vyraujančios rinkos palūkanos yra 10%\nPer 3 metus Jūs planuojate gauti tokius pinigų srautus.\n1 metai – 400 €\n2 metai – 500 €\n3 metai – 600 €",
+    "sourceFile": "Screenshot 2026-12-05 at 02.01.31.png",
+    "subQuestions": [
+      {
+        "label": "Ar buvo verta investuoti 1000 € ?",
+        "answer": "Taip"
+      }
+    ]
+  },
+  {
+    "id": "q_106",
+    "type": "numeric_group",
+    "topic": "Finansai ir palūkanos",
+    "prompt": "Jūs investavote 1 000 €. Vyraujančios rinkos palūkanos yra 15%\nPer 3 metus Jūs planuojate gauti tokius pinigų srautus.\n1 metai – 300 €\n2 metai – 400 €\n3 metai – 500 €",
+    "sourceFile": "Screenshot 2026-12-05 at 02.01.38.png",
+    "subQuestions": [
+      {
+        "label": "Ar buvo verta investuoti 1000 € ?",
+        "answer": "Ne"
+      }
+    ]
+  },
+  {
+    "id": "q_107",
+    "type": "mcq",
+    "topic": "Bendroji paklausa ir politika",
+    "prompt": "Jei JK piliečiai daugiau rūpinasi ateitimi ir taupo daugiau, esant kiekvienai realiajai palūkanų normai, realiosios palūkanų normos",
+    "sourceFile": "Screenshot 2026-12-05 at 18.26.58.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "didėja, o investicijos mažėja."
+      },
+      {
+        "label": "b",
+        "text": "mažėja, o investicijos didėja."
+      },
+      {
+        "label": "c",
+        "text": "mažėja ir investicijos mažėja."
+      },
+      {
+        "label": "d",
+        "text": "didėja, o investicijos auga."
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_108",
+    "type": "numeric_group",
+    "topic": "Finansai ir palūkanos",
+    "prompt": "Jūs padėjote į banką  terminuotą indėlį 7 metams už 2.5% metinių palūkanų, skaičiuojamų kartą per metus ir po 7 m. gavote 200 000 Eur.",
+    "sourceFile": "Screenshot 2026-12-05 at 18.26.58.png",
+    "subQuestions": [
+      {
+        "label": "1. Kiek pinigų padėjote į banką ?",
+        "answer": "168253.05"
+      }
+    ]
+  },
+  {
+    "id": "q_109",
+    "type": "numeric_group",
+    "topic": "Finansai ir palūkanos",
+    "prompt": "Jūs padėjote į banką  terminuotą indėlį 6 metams už 2% metinių palūkanų, skaičiuojamų kartą per metus ir po 6 m. gavote  30000 Eur.",
+    "sourceFile": "Screenshot 2026-12-05 at 18.27.09.png",
+    "subQuestions": [
+      {
+        "label": "1. Kiek pinigų padėjote į banką ?",
+        "answer": "26639.14"
+      },
+      {
+        "label": "2. Kiek pinigų padėjote į banką, jei palūkanos buvo skaičiuojamos kas pusę metų ?",
+        "answer": "26623.48"
+      },
+      {
+        "label": "3. Kiek pinigų padėjote į banką, jei palūkanos bus skaičiuojamos kas mėnesį ?",
+        "answer": "26610.27"
+      },
+      {
+        "label": "4.Kiek pinigų padėjote į banką, jei palūkanos bus skaičiuojamos kas dieną ?",
+        "answer": "26607.70"
+      }
+    ]
+  },
+  {
+    "id": "q_110",
+    "type": "numeric_group",
+    "topic": "Finansai ir palūkanos",
+    "prompt": "Jūs investavote 600 €. Vyraujančios rinkos palūkanos yra 5%\nPer 3 metus Jūs planuojate gauti tokius pinigų srautus.\n1 metai – 200 €\n2 metai – 200 €\n3 metai – 400 €",
+    "sourceFile": "Screenshot 2026-12-05 at 18.27.09.png",
+    "subQuestions": [
+      {
+        "label": "Kokia yra šios investicijos grynoji vertė?",
+        "answer": "117.43"
+      },
+      {
+        "label": "Ar buvo verta investuoti 600 € ?",
+        "answer": "Taip"
+      }
+    ]
+  },
+  {
+    "id": "q_111",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Nagrinėjame uždarą ekonomiką.\nBiudžeto pertekliaus padidėjimas perkelia",
+    "sourceFile": "Screenshot 2026-12-05 at 18.27.18.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "skolinamų lėšų paklausą į dešinę ir padidina realiąją palūkanų normą."
+      },
+      {
+        "label": "b",
+        "text": "skolinamų lėšų pasiūlą į dešinę ir sumažina realiąją palūkanų normą."
+      },
+      {
+        "label": "c",
+        "text": "skolinamų lėšų paklausą į kairę ir padidina realiąją palūkanų normą."
+      },
+      {
+        "label": "d",
+        "text": "skolinamų lėšų pasiūlą į kairę ir padidina realiąją palūkanų normą."
+      },
+      {
+        "label": "e",
+        "text": "skolinamų lėšų pasiūlą į kairę ir sumažina realiąją palūkanų normą."
+      },
+      {
+        "label": "f",
+        "text": "skolinamų lėšų pasiūlą į dešinę ir padidina realiąją palūkanų normą."
+      },
+      {
+        "label": "g",
+        "text": "skolinamų lėšų paklausą į kairę ir mažina realiąją palūkanų normą."
+      },
+      {
+        "label": "h",
+        "text": "skolinamų lėšų paklausą į dešinę ir sumažina realiąją palūkanų normą."
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_112",
+    "type": "mcq",
+    "topic": "Bendroji paklausa ir politika",
+    "prompt": "Jei skolinamų lėšų pasiūla yra labai neelastinga (steep), kuri politika greičiausiai nepaveiktų taupymo ir investicijų uždaroje ekonomikoje ?",
+    "sourceFile": "Screenshot 2026-12-05 at 18.27.18.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "Biudžeto deficito mažinimas."
+      },
+      {
+        "label": "b",
+        "text": "Nė vienas iš šių atsakymų."
+      },
+      {
+        "label": "c",
+        "text": "Investicijų mokesčių kreditas."
+      },
+      {
+        "label": "d",
+        "text": "Biudžeto deficito didinimas."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_113",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Jei žmonės nelinkę rizikuoti/ netoleruoja rizikos (risk averse), tuomet",
+    "sourceFile": "Screenshot 2026-12-05 at 18.27.18.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "visi šie atsakymai yra teisingi."
+      },
+      {
+        "label": "b",
+        "text": "jie labiau nemėgsta blogų dalykų nei panašių gerų dalykų."
+      },
+      {
+        "label": "c",
+        "text": "naudingumas, kurį jie prarastų pralaimėję 50 € statymą, viršytų naudingumą, kurį jie gautų laimėję 50 € statymą."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_114",
+    "type": "numeric_group",
+    "topic": "Finansai ir palūkanos",
+    "prompt": "Jūs padėjote į banką 9000 Eur terminuotą indėlį 3 metams už 2% metinių palūkanų, skaičiuojamų kartą per metus.\nPo to po 1 ir 2 metų  dar įnešate po 1000 Eur metų pabaigoje",
+    "sourceFile": "Screenshot 2026-12-05 at 18.27.28.png",
+    "subQuestions": [
+      {
+        "label": "Kiek pinigų gausite po 3 metų ?",
+        "answer": "11611.27"
+      }
+    ]
+  },
+  {
+    "id": "q_115",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Kuris iš šių pavyzdžių yra nuosavo kapitalo finansavimo pavyzdys?",
+    "sourceFile": "Screenshot 2026-12-05 at 18.27.28.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "Įmonės akcijos."
+      },
+      {
+        "label": "b",
+        "text": "Įmonių obligacijos"
+      },
+      {
+        "label": "c",
+        "text": "Banko paskola."
+      },
+      {
+        "label": "d",
+        "text": "Įmonės suteikta paskola darbuotojams"
+      },
+      {
+        "label": "e",
+        "text": "Įmonės indėlis banke"
+      },
+      {
+        "label": "f",
+        "text": "Visi šie atsakymai yra nuosavo kapitalo finansavimas."
+      },
+      {
+        "label": "g",
+        "text": "Vyriausybės obligacijos."
+      },
+      {
+        "label": "h",
+        "text": "MOkesčių atidėjimas"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_116",
+    "type": "numeric_group",
+    "topic": "Finansai ir palūkanos",
+    "prompt": "Jūs padėjote į banką  terminuotą indėlį 8 metams už 2.5% metinių palūkanų, skaičiuojamų kartą per metus ir po 8 m. gavote  30000 Eur.",
+    "sourceFile": "Screenshot 2026-12-05 at 18.27.38.png",
+    "subQuestions": [
+      {
+        "label": "1. Kiek pinigų padėjote į banką ?",
+        "answer": "24622.40"
+      }
+    ]
+  },
+  {
+    "id": "q_117",
+    "type": "numeric_group",
+    "topic": "Bendroji paklausa ir politika",
+    "prompt": "Vyriausybė padidino biudžeto deficitą.",
+    "sourceFile": "Screenshot 2026-12-05 at 18.27.38.png",
+    "subQuestions": [
+      {
+        "label": "Kaip tai paveiks investicijas",
+        "answer": "Sumažės"
+      },
+      {
+        "label": "ir pusiausvyros palūkanų normą",
+        "answer": "padidės"
+      }
+    ]
+  },
+  {
+    "id": "q_118",
+    "type": "numeric_group",
+    "topic": "Finansai ir palūkanos",
+    "prompt": "Jūs padėjote į banką 6000 Eur terminuotą indėlį 7 metams už 4% metinių palūkanų, skaičiuojamų kartą per metus.",
+    "sourceFile": "Screenshot 2026-12-05 at 18.27.38.png",
+    "subQuestions": [
+      {
+        "label": "1. Kiek pinigų gausite po 7 metų ?",
+        "answer": "7895.59"
+      }
+    ]
+  },
+  {
+    "id": "q_119",
+    "type": "numeric_group",
+    "topic": "Finansai ir palūkanos",
+    "prompt": "Jūs padėjote į banką 8000 Eur terminuotą indėlį 25 metams už 1.5% metinių palūkanų, skaičiuojamų kartą per metus.\nPo to kiekvienais metais dar įnešate po 1000 Eur metų pabaigoje",
+    "sourceFile": "Screenshot 2026-12-05 at 18.27.56.png",
+    "subQuestions": [
+      {
+        "label": "Kiek pinigų gausite po 25 metų ?",
+        "answer": "41670.59"
+      }
+    ]
+  },
+  {
+    "id": "q_120",
+    "type": "mcq",
+    "topic": "Bendroji paklausa ir politika",
+    "prompt": "Vyraujančios palūkanų normos sumažėjimas\n\nAngliškai:\nAn decrease in the prevailing interest rate\nincreases the present value of future returns from investment and increases investment.\ndecreases the present value of future returns from investment and decreases investment.\ndecreases the present value of future returns from investment and increases investment.\nincreases the present value of future returns from investment and decreases investment.",
+    "sourceFile": "Screenshot 2026-12-05 at 18.27.56.png",
+    "options": [
+      {
+        "label": "0",
+        "text": "didina būsimų investicijų grąžos dabartinę vertę ir didina investicijas."
+      },
+      {
+        "label": "1",
+        "text": "sumažina būsimų investicijų grąžos dabartinę vertę ir sumažina investicijas."
+      },
+      {
+        "label": "2",
+        "text": "mažina būsimų investicijų grąžos dabartinę vertę ir didina investicijas."
+      },
+      {
+        "label": "3",
+        "text": "didina būsimų investicijų dabartinę vertę ir mažina investicijas."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_121",
+    "type": "numeric_group",
+    "topic": "Finansai ir palūkanos",
+    "prompt": "Jūs investavote 800 €. Vyraujančios rinkos palūkanos yra 15%\nPer 3 metus Jūs planuojate gauti tokius pinigų srautus.\n1 metai – 200 €\n2 metai – 400 €\n3 metai – 400 €",
+    "sourceFile": "Screenshot 2026-12-05 at 18.28.00.png",
+    "subQuestions": [
+      {
+        "label": "Kokia yra šios investicijos grynoji vertė?",
+        "answer": "-60.62"
+      },
+      {
+        "label": "Ar buvo verta investuoti 800 € ?",
+        "answer": "Ne"
+      }
+    ]
+  },
+  {
+    "id": "q_122",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Jei pinigų rinkoje yra bendras likvidumo trūkumas, tada",
+    "sourceFile": "Screenshot 2026-12-05 at 18.30.14.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "trumpalaikės palūkanų normos, kuriomis komerciniai bankai skolina ir skolinasi vieni iš kitų, padidės, o centrinis bankas gali padidinti likvidumo tiekimą bankams."
+      },
+      {
+        "label": "b",
+        "text": "ilgalaikės palūkanų normos ekonomikoje pakils, o centrinis bankas, reaguodamas į tai, padidins savo palūkanų normas."
+      },
+      {
+        "label": "c",
+        "text": "ekonomikos bankų sistema skolins daugiau pinigų namų ūkiams ir įmonėms."
+      },
+      {
+        "label": "d",
+        "text": "trumpalaikės palūkanų normos, kuriomis ekonomikos komerciniai bankai skolina ir skolinasi vieni iš kitų, sumažės, o centrinis bankas gali sumažinti likvidumo tiekimą bankams."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_123",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Kaip vadinama politika, skirta riboti riziką finansų sektoriuje, sutelkiant dėmesį į finansinių įstaigų veiklos standartų, kurie didina stabilumą ir mažina riziką, įgyvendinimą ir tobulinimą?",
+    "sourceFile": "Screenshot 2026-12-05 at 18.30.14.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "Makroprudencinė politika."
+      },
+      {
+        "label": "b",
+        "text": "Geros valdysenos politika (Good Governance)"
+      },
+      {
+        "label": "c",
+        "text": "Atitikties politika (Compliance)."
+      },
+      {
+        "label": "d",
+        "text": "Sisteminė politika."
+      },
+      {
+        "label": "e",
+        "text": "Monetarinė politika"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_124",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Jei ekonomikos infliacijos lygis viršija tikslą, centrinis bankas greičiausiai:",
+    "sourceFile": "Screenshot 2026-12-05 at 18.30.14.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "apribos bankų skolinimą, padidindamas refinansavimo normą."
+      },
+      {
+        "label": "b",
+        "text": "skatins bankus teikti paskolas, sumažindamas refinansavimo normą."
+      },
+      {
+        "label": "c",
+        "text": "skatins bankus teikti paskolas, padidindamas refinansavimo normą."
+      },
+      {
+        "label": "d",
+        "text": "apribos bankų skolinimą, sumažindamas refinansavimo normą."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_125",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Ilgalaikėje perspektyvoje infliaciją sukelia:",
+    "sourceFile": "Screenshot 2026-12-05 at 18.30.21.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "Vyriausybės su centriniais bankais, kurie emituoja per daug pinigų;"
+      },
+      {
+        "label": "b",
+        "text": "Vyriausybės, kurios taip smarkiai padidina mokesčius, kad padidėja verslo išlaidos ir dėl to kyla kainos;"
+      },
+      {
+        "label": "c",
+        "text": "Bankai, kurie turi rinkos galią ir atsisako skolinti pinigus;"
+      },
+      {
+        "label": "d",
+        "text": "Nė vienas iš šių atsakymų;"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_126",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Kredito rizika – tai rizika, su kuria susiduria bankas dėl įsipareigojimų nevykdymo, susijusio su:",
+    "sourceFile": "Screenshot 2026-12-05 at 18.30.21.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "paskolomis."
+      },
+      {
+        "label": "b",
+        "text": "taupomaisiais indėliais."
+      },
+      {
+        "label": "c",
+        "text": "klientų praradimu."
+      },
+      {
+        "label": "d",
+        "text": "prekybos deficitu."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_127",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Kuris iš šių pavyzdžių NĖRA dekretinių pinigų pavyzdys?",
+    "sourceFile": "Screenshot 2026-12-05 at 18.30.21.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "euras"
+      },
+      {
+        "label": "b",
+        "text": "Japonijos jena"
+      },
+      {
+        "label": "c",
+        "text": "Didžiosios Britanijos svaras"
+      },
+      {
+        "label": "d",
+        "text": "JAV doleris"
+      },
+      {
+        "label": "e",
+        "text": "auksinės monetos"
+      }
+    ],
+    "correctIndex": 4
+  },
+  {
+    "id": "q_128",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Kuris iš šių teiginių NĖRA teisingas?",
+    "sourceFile": "Screenshot 2026-12-05 at 18.30.27.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "Jei centrinis bankas padidina refinansavimo normą, komerciniai bankai bandys padidinti skolinimą."
+      },
+      {
+        "label": "b",
+        "text": "Atpirkimo sandoris – tai nemonetarinių turto objektų pardavimas kartu su susitarimu juos atpirkti nustatytą datą ateityje."
+      },
+      {
+        "label": "c",
+        "text": "Skirtumas tarp kainos, už kurią komercinis bankas parduoda turtą centriniam bankui, ir kainos, už kurią jis sutinka jį atpirkti, gali būti išreikštas kaip metinė pardavimo kainos procentinė dalis, ir tai vadinama refinansavimo norma."
+      },
+      {
+        "label": "d",
+        "text": "Jungtinėje Karalystėje refinansavimo norma žinoma kaip repo norma."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_129",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Vienas iš pinigų tikslų - įvertinti/nustatyti kainų ir skolų dydžius. Ši pinigų funkcija vadinama:",
+    "sourceFile": "Screenshot 2026-12-05 at 18.30.27.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "infliacijos indeksas."
+      },
+      {
+        "label": "b",
+        "text": "mainų priemonė."
+      },
+      {
+        "label": "c",
+        "text": "vertės saugykla."
+      },
+      {
+        "label": "d",
+        "text": "apskaitos vienetas ir vertės matas"
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_130",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Kuris iš toliau išvardytų elementų yra M1 sudėtinė dalis?",
+    "sourceFile": "Screenshot 2026-12-05 at 18.30.27.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "indėliai iki pareikalavimo"
+      },
+      {
+        "label": "b",
+        "text": "taupomieji indėliai"
+      },
+      {
+        "label": "c",
+        "text": "gryni pinigai ir indėliai iki pareikalavimo"
+      },
+      {
+        "label": "d",
+        "text": "gryni pinigai"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_131",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "M2 neapima:",
+    "sourceFile": "Screenshot 2026-12-05 at 18.30.35.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "ilgalaikių vyriausybės obligacijų"
+      },
+      {
+        "label": "b",
+        "text": "terminuotų indėlių"
+      },
+      {
+        "label": "c",
+        "text": "indėlių iki pareikalavimo"
+      },
+      {
+        "label": "d",
+        "text": "grynų pinigų"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_132",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Jei CB padidins diskonto normą, kurią jis taiko teikdamas paskolas bankams, pinigų bazė:",
+    "sourceFile": "Screenshot 2026-12-05 at 18.30.35.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "didės, o pinigų pasiūla augs."
+      },
+      {
+        "label": "b",
+        "text": "sumažės, o pinigų pasiūla padidės."
+      },
+      {
+        "label": "c",
+        "text": "sumažės ir pinigų pasiūla sumažės."
+      },
+      {
+        "label": "d",
+        "text": "didės, o pinigų pasiūla mažės."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_133",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Kuris iš šių variantų nėra centrinio banko naudojama pinigų politikos priemonė?",
+    "sourceFile": "Screenshot 2026-12-05 at 18.30.35.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "tarpbankinė palūkanų norma"
+      },
+      {
+        "label": "b",
+        "text": "privalomųjų atsargų reikalavimai"
+      },
+      {
+        "label": "c",
+        "text": "CB palūkanų norma"
+      },
+      {
+        "label": "d",
+        "text": "atviros rinkos operacijos"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_134",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Bendras kainų lygio padidėjimas vadinamas:",
+    "sourceFile": "Screenshot 2026-12-05 at 18.31.02.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "hiperinfliacija."
+      },
+      {
+        "label": "b",
+        "text": "devalvacija."
+      },
+      {
+        "label": "c",
+        "text": "dezinfliacija"
+      },
+      {
+        "label": "d",
+        "text": "defliacija."
+      },
+      {
+        "label": "e",
+        "text": "infliacija."
+      }
+    ],
+    "correctIndex": 4
+  },
+  {
+    "id": "q_135",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Kiekio lygtyje MV = PT V yra:",
+    "sourceFile": "Screenshot 2026-12-05 at 18.31.02.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "pinigų pajamų greitis (income velocity of money)"
+      },
+      {
+        "label": "b",
+        "text": "pinigų apyvartumo greitis"
+      },
+      {
+        "label": "c",
+        "text": "pinigų pasiūlos vertė"
+      },
+      {
+        "label": "d",
+        "text": "infliacijos lygis."
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_136",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Kaip komercinis bankas „sukuria“ pinigus?\nHow does a commercial bank \"create\" money?",
+    "sourceFile": "Screenshot 2026-12-05 at 18.31.11.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "spausdinant dolerio banknotus ir monetas"
+      },
+      {
+        "label": "b",
+        "text": "priimant indėlius ir teikiant paskolas"
+      },
+      {
+        "label": "c",
+        "text": "imdamas palūkanas už visas suteiktas paskolas"
+      },
+      {
+        "label": "d",
+        "text": "laikant klientų indėlius bankų seifuose"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_137",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Jei pinigų pasiūla padidėja 12 procentų, greitis sumažėja 4 procentais, o kainų lygis padidėja 5 procentais, tai realiojo BVP pokytis turi būti ______ procentų.",
+    "sourceFile": "Screenshot 2026-12-05 at 18.31.11.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "3"
+      },
+      {
+        "label": "b",
+        "text": "4"
+      },
+      {
+        "label": "c",
+        "text": "16"
+      },
+      {
+        "label": "d",
+        "text": "9"
+      },
+      {
+        "label": "e",
+        "text": "11"
+      },
+      {
+        "label": "f",
+        "text": "12"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_138",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "According to the book, what is an excess reserve?\nKas, pasak knygos, yra pertekliniai rezervai?",
+    "sourceFile": "Screenshot 2026-12-05 at 18.31.22.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "Tai palūkanos, kurias bankai gauna už lėšų laikymą centrinio banko sistemos saugyklose."
+      },
+      {
+        "label": "b",
+        "text": "Tai lėšų suma, kurią bankai laiko kaip atsargas ir kuri viršija privalomųjų atsargų reikalavimą."
+      },
+      {
+        "label": "c",
+        "text": "Tai pelnas, kurį bankai gauna priimdami indėlius ir teikdami paskolas."
+      },
+      {
+        "label": "d",
+        "text": "Tai lėšų suma, kurią bankai kaip atsargas laiko centriniame banke."
+      },
+      {
+        "label": "e",
+        "text": "Tai situacija, kai bankai turi daugiau indėlių, negu yra paklausa paskoloms"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_139",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Vienas iš pinigų tikslų - perkelti perkamąją galią iš dabarties į ateitį. Ši pinigų funkcija vadinama:",
+    "sourceFile": "Screenshot 2026-12-05 at 18.31.36.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "mainų priemonė."
+      },
+      {
+        "label": "b",
+        "text": "apsauga nuo infliacijos"
+      },
+      {
+        "label": "c",
+        "text": "apskaitos vienetas."
+      },
+      {
+        "label": "d",
+        "text": "vertės saugykla."
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_140",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "\"Infliacijos mokestis\" reiškia, kad:",
+    "sourceFile": "Screenshot 2026-12-05 at 18.31.36.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "kylant kainų lygiui, mokesčių mokėtojai patenka į aukštesnes mokesčių mokėtojų grupes."
+      },
+      {
+        "label": "b",
+        "text": "kylant kainų lygiui, realioji visuomenės turimų pinigų vertė mažėja."
+      },
+      {
+        "label": "c",
+        "text": "didėjant mokesčiams, didėja ir infliacija."
+      },
+      {
+        "label": "d",
+        "text": "hiperinfliacijos sąlygomis pagrindinis mokestinių pajamų šaltinis dažnai yra pinigų spausdinimas."
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_141",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Ex ante realioji palūkanų norma grindžiama _____ infliacija, o ex post realioji palūkanų norma - _____ infliacija.",
+    "sourceFile": "Screenshot 2026-12-05 at 18.31.36.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "laukiama; faktine"
+      },
+      {
+        "label": "b",
+        "text": "faktine; laukiama"
+      },
+      {
+        "label": "c",
+        "text": "pagrindine (core); faktine"
+      },
+      {
+        "label": "d",
+        "text": "laukiama ; pagrindine (core)"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_142",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Banko balansas susideda iš jo:",
+    "sourceFile": "Screenshot 2026-12-05 at 18.31.47.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "turto ir įsipareigojimų."
+      },
+      {
+        "label": "b",
+        "text": "grynųjų pinigų ir indėlių."
+      },
+      {
+        "label": "c",
+        "text": "santaupų ir paskolų"
+      },
+      {
+        "label": "d",
+        "text": "likvidumo ir kapitalo"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_143",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Realūs ekonominiai kintamieji matuoja",
+    "sourceFile": "Screenshot 2026-12-05 at 18.31.47.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "vertę tam tikrų bazinių metų kainomis."
+      },
+      {
+        "label": "b",
+        "text": "vertę einamųjų metų kainomis."
+      },
+      {
+        "label": "c",
+        "text": "nominalias vertes, pakoreguotas pagal dabartinę palūkanų normą."
+      },
+      {
+        "label": "d",
+        "text": "nominalias vertes, pakoreguotas pagal dabartinę pinigų pasiūlą."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_144",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Pinigų kiekio teorijoje daroma prielaida, kad:",
+    "sourceFile": "Screenshot 2026-12-05 at 18.31.56.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "ekonominis aktyvumas yra pastovus"
+      },
+      {
+        "label": "b",
+        "text": "pinigų politika yra pastovi."
+      },
+      {
+        "label": "c",
+        "text": "pinigų pasiūla yra pastovi."
+      },
+      {
+        "label": "d",
+        "text": "pajamos yra pastovios."
+      },
+      {
+        "label": "e",
+        "text": "palūkanų norma yra pastovi."
+      },
+      {
+        "label": "f",
+        "text": "kainos yra pastovios."
+      },
+      {
+        "label": "g",
+        "text": "pinigų apyvartumo greitis yra pastovus."
+      }
+    ],
+    "correctIndex": 6
+  },
+  {
+    "id": "q_145",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Kuris iš toliau išvardytų dalykų yra laikomas pinigais?",
+    "sourceFile": "Screenshot 2026-12-05 at 18.31.56.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "popierinės sąskaitos"
+      },
+      {
+        "label": "b",
+        "text": "kredito kortelės"
+      },
+      {
+        "label": "c",
+        "text": "monetos"
+      },
+      {
+        "label": "d",
+        "text": "pretenzijos"
+      },
+      {
+        "label": "e",
+        "text": "auksas"
+      },
+      {
+        "label": "f",
+        "text": "monetos ir popieriniai banknotai."
+      }
+    ],
+    "correctIndex": 5
+  },
+  {
+    "id": "q_146",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Procentinis P pokytis yra apytiksliai lygus procentiniam ........... pokyčiui:\nPercentage change in P is approximately equal to the percentage change in:",
+    "sourceFile": "Screenshot 2026-12-05 at 18.32.05.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "M."
+      },
+      {
+        "label": "b",
+        "text": "M pokyčiui minus Y pokyčiui minus pinigų apyvartumo greičio pokytis."
+      },
+      {
+        "label": "c",
+        "text": "M pokyčiui atėmus Y pokytį."
+      },
+      {
+        "label": "d",
+        "text": "M pokičiui minus Y pokyčiui plius pinigų apyvartumo greičio pokyčiui."
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_147",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Fišerio efektas teigia, kad 1 proc. padidėjus infliacijos tempui, 1 proc:",
+    "sourceFile": "Screenshot 2026-12-05 at 18.32.05.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "sandorių skaičius"
+      },
+      {
+        "label": "b",
+        "text": "pinigų pasiūla."
+      },
+      {
+        "label": "c",
+        "text": "padidės nominalioji palūkanų norma."
+      },
+      {
+        "label": "d",
+        "text": "padidės realioji palūkanų norma."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_148",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Trys pagrindinės pinigų politikos priemonės yra:",
+    "sourceFile": "Screenshot 2026-12-05 at 18.32.05.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "atviros rinkos operacijos, privalomieji atsargų reikalavimai ir nuolatinės skolinimo ir indėlių galimybės, nustatant refinansavimo normą"
+      },
+      {
+        "label": "b",
+        "text": "dekretiniai, prekiniai ir indėlių pinigai."
+      },
+      {
+        "label": "c",
+        "text": "pinigų pasiūla, vyriausybės pirkimai ir mokesčiai."
+      },
+      {
+        "label": "d",
+        "text": "vyriausybės išlaidos, mokesčiai ir privalomieji atsargų reikalavimai."
+      },
+      {
+        "label": "e",
+        "text": "monetos, valiuta ir pareikalavimo indėliai."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_149",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Pagal pinigų kiekio lygtį, jei M padidėja 2 procentais, o V padidėja 1 procentu, tai:",
+    "sourceFile": "Screenshot 2026-12-05 at 18.32.14.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "kainų lygis sumažėja maždaug 2 proc."
+      },
+      {
+        "label": "b",
+        "text": "realiosios pajamos padidėja maždaug 3 proc."
+      },
+      {
+        "label": "c",
+        "text": "nominalioji palūkanų norma padidėja maždaug 2 proc."
+      },
+      {
+        "label": "d",
+        "text": "nominaliosios pajamos padidėja maždaug 3 proc."
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_150",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Jei realiųjų pinigų paklausa yra proporcinga realiosioms pajamoms, pinigų apyvartumo greitis:\nIf the demand for real money balances is proportional to real income, velocity will:",
+    "sourceFile": "Screenshot 2026-12-05 at 18.32.14.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "išlieka pastovus."
+      },
+      {
+        "label": "b",
+        "text": "tiesiogiai priklauso nuo palūkanų normos."
+      },
+      {
+        "label": "c",
+        "text": "didėjant pajamoms didėja"
+      },
+      {
+        "label": "d",
+        "text": "mažėjant pajamoms didėja."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_151",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Pajamos, gautos spausdinant pinigus, vadinamos:",
+    "sourceFile": "Screenshot 2026-12-05 at 18.32.14.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "apyvartumas"
+      },
+      {
+        "label": "b",
+        "text": "nominalios pajamos."
+      },
+      {
+        "label": "c",
+        "text": "palūkanų normos."
+      },
+      {
+        "label": "d",
+        "text": "senjoražas"
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_152",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Remiantis pinigų kiekio teorija, jei pinigų kiekis auga 10 %, o realioji gamyba - 3 %, tačiau dėl finansinių naujovių pinigų apyvartos greitis ilgainiui auga vis sparčiau, infliacijos tempas turi būti toks:",
+    "sourceFile": "Screenshot 2026-12-05 at 18.32.19.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "mažėjantis"
+      },
+      {
+        "label": "b",
+        "text": "didėjantis"
+      },
+      {
+        "label": "c",
+        "text": "7 %"
+      },
+      {
+        "label": "d",
+        "text": "pastovus."
+      },
+      {
+        "label": "e",
+        "text": "10 %"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_153",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Vienas iš nalauktai padidėjusios infliacijos padarinių yra tas, kad turtas perskirstomas iš:",
+    "sourceFile": "Screenshot 2026-12-05 at 19.20.40.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "iš jaunų žmonių seniems žmonėms"
+      },
+      {
+        "label": "b",
+        "text": "iš kreditorių/skolintojų - skolininkams."
+      },
+      {
+        "label": "c",
+        "text": "paskolų gavėjai - skolintojams."
+      },
+      {
+        "label": "d",
+        "text": "iš senų žmonių jauniems žmonėms"
+      },
+      {
+        "label": "e",
+        "text": "iš vyriausybės į įmonėms."
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_154",
+    "type": "fill_in",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Tarkime, kad V yra pastovus, M auga 4 % per metus, Y auga 2 % per metus, o r = 3.\nRaskite i (nominalioji palūkanų norma)",
+    "sourceFile": "Screenshot 2026-12-05 at 19.20.40.png",
+    "answer": "5"
+  },
+  {
+    "id": "q_155",
+    "type": "fill_in",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Tarkime, kad V yra pastovus, M auga 4 % per metus, Y auga 2 % per metus, o r = 1. Tarkime, kad Y auga 3 % per metus. Raskite Δπ",
+    "sourceFile": "Screenshot 2026-12-05 at 19.20.50.png",
+    "answer": "-1"
+  },
+  {
+    "id": "q_156",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Taigiama, kad realių pinigų likučų paklausa:\nThe demand for real money balances is generally assumed to:",
+    "sourceFile": "Screenshot 2026-12-05 at 19.20.50.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "decrease as real income increases."
+      },
+      {
+        "label": "b",
+        "text": "be constant."
+      },
+      {
+        "label": "c",
+        "text": "be exogenous."
+      },
+      {
+        "label": "d",
+        "text": "increase as real income increases."
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_157",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Pastarųjų 40 metų JAV duomenys patvirtina Fišerio efektą ir rodo, kad kai infliacijos lygis yra aukštas, _____ palūkanų norma yra linkusi būti _____.",
+    "sourceFile": "Screenshot 2026-12-05 at 19.20.50.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "nominali; didelė"
+      },
+      {
+        "label": "b",
+        "text": "reali; maža"
+      },
+      {
+        "label": "c",
+        "text": "reali; didelė"
+      },
+      {
+        "label": "d",
+        "text": "nominali; maža"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_158",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Pinigų laikymo alternatyviosios sąnaudos yra:",
+    "sourceFile": "Screenshot 2026-12-05 at 19.20.57.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "realioji palūkanų norma."
+      },
+      {
+        "label": "b",
+        "text": "atviros rinkos operacijų palūkanų norma"
+      },
+      {
+        "label": "c",
+        "text": "nominali palūkanų norma."
+      },
+      {
+        "label": "d",
+        "text": "iždo vekselių palūkanų norma."
+      },
+      {
+        "label": "e",
+        "text": "tarpbankinės palūkanos"
+      },
+      {
+        "label": "f",
+        "text": "ECB palūkanų norma už priimamus indėlius"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_159",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Jei kainų lygis padvigubėja,",
+    "sourceFile": "Screenshot 2026-12-05 at 19.20.57.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "pinigų vertė sumažėja perpus."
+      },
+      {
+        "label": "b",
+        "text": "pinigų paklausa sumažėja perpus."
+      },
+      {
+        "label": "c",
+        "text": "pinigų kiekis sumažėja perpus."
+      },
+      {
+        "label": "d",
+        "text": "nė vienas iš šių atsakymų"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_160",
+    "type": "fill_in",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Kiek pasikeitė realioji palūkanų norma nuo 1 iki 2 metų?\nAtsakymą išreikškite procentiniais punktais.",
+    "sourceFile": "Screenshot 2026-12-05 at 19.20.57.png",
+    "table": {
+      "headers": [
+        "Metai",
+        "Infliacija",
+        "Nominali palūkanų norma"
+      ],
+      "rows": [
+        [
+          "1",
+          "7%",
+          "8%"
+        ],
+        [
+          "2",
+          "4%",
+          "4%"
+        ]
+      ]
+    },
+    "answer": "-1"
+  },
+  {
+    "id": "q_161",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Jei pinigų paklausa priklauso nuo nominaliosios palūkanų normos, tai remiantis pinigų kiekio teorija ir Fišerio lygtimi kainų lygis priklauso nuo:",
+    "sourceFile": "Screenshot 2026-12-05 at 19.21.07.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "tik nuo dabartinės pinigų pasiūlos"
+      },
+      {
+        "label": "b",
+        "text": "tik nuo laukiamos būsimos pinigų pasiūlos"
+      },
+      {
+        "label": "c",
+        "text": "nepriklauso nei nuo dabartinės, nei nuo laukiamos būsimos pinigų pasiūlos."
+      },
+      {
+        "label": "d",
+        "text": "nuo dabartinės ir laukiamos būsimos pinigų pasiūlos."
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_162",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Kuris pinigų kiekio lygties komponentas laikomas pastoviu pagal pinigų kiekio teoriją?",
+    "sourceFile": "Screenshot 2026-12-05 at 19.21.07.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "pajamų lygis"
+      },
+      {
+        "label": "b",
+        "text": "pinigų greitis"
+      },
+      {
+        "label": "c",
+        "text": "pinigų pasiūla"
+      },
+      {
+        "label": "d",
+        "text": "kainų lygis"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_163",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Pinigų apyvartumo greitis:\nThe income velocity of money:",
+    "sourceFile": "Screenshot 2026-12-05 at 19.21.07.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "apibrėžiamas tapatybe MV = PT.\nis defined in the identity MV = PT."
+      },
+      {
+        "label": "b",
+        "text": "apibrėžiamas tapatybe MV = PY.\nis defined in the identity MV = PY."
+      },
+      {
+        "label": "c",
+        "text": "yra tas pats, kas pinigų sandorių greitis.\nis the same thing as the transactions velocity of money."
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_164",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Pinigų kiekio teorija teigia, kad jei pinigų pasiūla padvigubėja, o reali gamybos apimtis nekinta, kainos:",
+    "sourceFile": "Screenshot 2026-12-05 at 19.21.18.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "nesikeičia."
+      },
+      {
+        "label": "b",
+        "text": "sumažėja perpus."
+      },
+      {
+        "label": "c",
+        "text": "mažėja tik tada, kai apyvartumo greitis didėja."
+      },
+      {
+        "label": "d",
+        "text": "padidėja dvigubai."
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_165",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Kai pinigų paklausos parametras, k, yra didelis, pinigų apyvartumo greitis yra _____, o pinigai \"keičia rankas\" _____.\nWhen the demand for money parameter, k, is large, the velocity of money is _____ and money is changing hands _____",
+    "sourceFile": "Screenshot 2026-12-05 at 19.21.18.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "didelis; dažnai"
+      },
+      {
+        "label": "b",
+        "text": "didelis; retai"
+      },
+      {
+        "label": "c",
+        "text": "nedidelis; retai"
+      },
+      {
+        "label": "d",
+        "text": "mažas; dažnai"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_166",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Nepatogumai, susiję su laikomo grynais pinigų kiekio mažinimu siekiant išvengti infliacijos mokesčio, vadinami:",
+    "sourceFile": "Screenshot 2026-12-05 at 19.21.29.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "fiksuoti kaštai"
+      },
+      {
+        "label": "b",
+        "text": "batų nudėvėjimo kaštais (shoeleather costs)."
+      },
+      {
+        "label": "c",
+        "text": "kintamos kriterijų sąnaudos (variable yardstick costs)"
+      },
+      {
+        "label": "d",
+        "text": "meniu kaštais"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_167",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Pagal pinigų kiekio teoriją, galutinę kontrolę dėl infliacijos lygio Europos pinigų sąjungoje vykdo:",
+    "sourceFile": "Screenshot 2026-12-05 at 19.21.29.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "Valstybių kontrolė"
+      },
+      {
+        "label": "b",
+        "text": "privatūs piliečiai."
+      },
+      {
+        "label": "c",
+        "text": "Atviros rinkos operacijos"
+      },
+      {
+        "label": "d",
+        "text": "Europos iždas"
+      },
+      {
+        "label": "e",
+        "text": "Federalinė rezervų sistema"
+      },
+      {
+        "label": "f",
+        "text": "Europos parlamentas"
+      },
+      {
+        "label": "g",
+        "text": "ECB"
+      }
+    ],
+    "correctIndex": 6
+  },
+  {
+    "id": "q_168",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Panagrinėkime ekonomiką, kurioje pinigų pasiūla didėja 7 proc. per metus, o apyvartumas yra pastovus.\nKuris iš toliau pateiktų teiginių apie realiojo BVP augimą ir infliacijos lygį galėtų būti teisingas, jei galioja pinigų kiekio teorija?",
+    "sourceFile": "Screenshot 2026-12-05 at 19.21.38.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "Realusis BVP auga 2 proc., o infliacija - 5 proc."
+      },
+      {
+        "label": "b",
+        "text": "Realusis BVP auga 2 proc., o infliacija - 9 proc."
+      },
+      {
+        "label": "c",
+        "text": "Realusis BVP auga 7 proc., o infliacija - 7 proc."
+      },
+      {
+        "label": "d",
+        "text": "Realusis BVP auga 9 proc., o infliacija - 2 proc."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_169",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Pagal klasikinę dichotomiją, kuriam iš šių dydžių turi įtakos pinigų politika?",
+    "sourceFile": "Screenshot 2026-12-05 at 19.21.38.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "realiojo BVP augimo tempui"
+      },
+      {
+        "label": "b",
+        "text": "kainų lygiui"
+      },
+      {
+        "label": "c",
+        "text": "realiajam darbo užmokesčiui"
+      },
+      {
+        "label": "d",
+        "text": "realiai palūkanų normai"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_170",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Jei realioji palūkanų norma sumažėja 1 %, o infliacijos lygis padidėja 2 %, nominalioji palūkanų norma turi:",
+    "sourceFile": "Screenshot 2026-12-05 at 19.21.43.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "padidėja 1 proc."
+      },
+      {
+        "label": "b",
+        "text": "padidėja 3 proc."
+      },
+      {
+        "label": "c",
+        "text": "sumažėjo 2 proc."
+      },
+      {
+        "label": "d",
+        "text": "sumažėja 6 proc."
+      },
+      {
+        "label": "e",
+        "text": "sumažėja 5 proc."
+      },
+      {
+        "label": "f",
+        "text": "išlieka pastovus."
+      },
+      {
+        "label": "g",
+        "text": "sumažėjo 1 proc."
+      },
+      {
+        "label": "h",
+        "text": "sumažėja 3 proc."
+      },
+      {
+        "label": "i",
+        "text": "padidėja 2 proc."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_171",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Kuris iš šių variantų yra atviros rinkos operacijos?",
+    "sourceFile": "Screenshot 2026-12-05 at 20.40.07.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "Vyriausybė spausdina pinigus ir juos naudoja kariuomenės uniformoms pirkti."
+      },
+      {
+        "label": "b",
+        "text": "Centrinis bankas perka užsienio valiutą valiutų rinkoje"
+      },
+      {
+        "label": "c",
+        "text": "Vyriausybė parduoda iždo vekselius visuomenei."
+      },
+      {
+        "label": "d",
+        "text": "Centrinis bankas parduoda turimus iždo vekselius ir obligacijas."
+      },
+      {
+        "label": "e",
+        "text": "Komerciniai bankai perka ir parduoda vyriausybės vertybinius popierius viešai rinkoje."
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_172",
+    "type": "mcq",
+    "topic": "Bendroji paklausa ir politika",
+    "prompt": "Skirtumas tarp nominaliosios palūkanų normos ir realiosios palūkanų normos yra:",
+    "sourceFile": "Screenshot 2026-12-05 at 20.40.14.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "hiperinfliacija."
+      },
+      {
+        "label": "b",
+        "text": "infliacijos dydis"
+      },
+      {
+        "label": "c",
+        "text": "senjoražas"
+      },
+      {
+        "label": "d",
+        "text": "nusidėvėjimas"
+      },
+      {
+        "label": "e",
+        "text": "mokesčiai."
+      },
+      {
+        "label": "f",
+        "text": "biudžeto deficitas"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_173",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Jei centrinis bankas paskelbia, kad ateityje didins pinigų pasiūlą, tačiau šiandien pinigų pasiūlos nekeičia,",
+    "sourceFile": "Screenshot 2026-12-05 at 20.40.14.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "padidės ir nominalioji palūkanų norma, ir dabartinis kainų lygis."
+      },
+      {
+        "label": "b",
+        "text": "nominalioji palūkanų norma sumažės, o dabartinis kainų lygis padidės."
+      },
+      {
+        "label": "c",
+        "text": "nominalioji palūkanų norma padidės, o dabartinis kainų lygis sumažės."
+      },
+      {
+        "label": "d",
+        "text": "sumažės ir nominalioji palūkanų norma, ir dabartinis kainų lygis."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_174",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Viena iš pinigų funkcijų - būti turtu, kurį naudojame daiktams pirkti ir parduoti. Ši pinigų funkcija vadinama:",
+    "sourceFile": "Screenshot 2026-12-05 at 20.40.22.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "vertės matas"
+      },
+      {
+        "label": "b",
+        "text": "infliacijos indeksas."
+      },
+      {
+        "label": "c",
+        "text": "apskaitos vienetas."
+      },
+      {
+        "label": "d",
+        "text": "vertės saugykla"
+      },
+      {
+        "label": "e",
+        "text": "vertės saugykla."
+      },
+      {
+        "label": "f",
+        "text": "mainų priemonė."
+      }
+    ],
+    "correctIndex": 5
+  },
+  {
+    "id": "q_175",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Klasikiniame modelyje, remiantis pinigų kiekio teorija ir Fišerio lygtimi, pinigų augimas didina",
+    "sourceFile": "Screenshot 2026-12-05 at 20.40.22.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "realų produktą"
+      },
+      {
+        "label": "b",
+        "text": "apyvartumą"
+      },
+      {
+        "label": "c",
+        "text": "realiąją palūkanų normą."
+      },
+      {
+        "label": "d",
+        "text": "nominalią palūkanų normą"
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_176",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Daugelio dešimtmečių vidutiniai pinigų augimo ir infliacijos rodikliai Jungtinėse Amerikos Valstijose, patvirtino pinigų kiekio teoriją, kad spartaus pinigų augimo dešimtmečiais infliacija buvo ______, o mažo pinigų augimo dešimtmečiais infliacija  buvo ______.",
+    "sourceFile": "Screenshot 2026-12-05 at 20.40.33.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "didelė; didelė"
+      },
+      {
+        "label": "b",
+        "text": "žema; aukšta"
+      },
+      {
+        "label": "c",
+        "text": "žema; žema"
+      },
+      {
+        "label": "d",
+        "text": "aukšta; žema"
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_177",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Apsvarstykite ekonomiką, kurioje vienintelės prekės, kuriomis prekiaujama, yra kokosai ir ananasai.\nPraėjusiais metais 100 kokosų buvo parduota po 1 JAV dolerį už vienetą, o 200 ananasų - po 2,50 JAV dolerio už vienetą. Jei pinigų pasiūla buvo 100 USD, koks buvo pinigų apyvartumo greitis?",
+    "sourceFile": "Screenshot 2026-12-05 at 20.40.33.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "6"
+      },
+      {
+        "label": "b",
+        "text": "15"
+      },
+      {
+        "label": "c",
+        "text": "5"
+      },
+      {
+        "label": "d",
+        "text": "30"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_178",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": ". ____________ rizika gali atsirasti, kai bankas negali patenkinti pinigų išėmimo poreikio.",
+    "sourceFile": "Screenshot 2026-12-05 at 20.40.54.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "likvidumo"
+      },
+      {
+        "label": "b",
+        "text": "taupymo"
+      },
+      {
+        "label": "c",
+        "text": "indėlininko"
+      },
+      {
+        "label": "d",
+        "text": "sisteminė"
+      },
+      {
+        "label": "e",
+        "text": "nesisteminė"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_179",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Procentinis P pokytis yra apytiksliai lygus procentiniam ............ pokyčiui:\nPercentage change in P is approximately equal to the percentage change in:",
+    "sourceFile": "Screenshot 2026-12-05 at 20.40.54.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "M."
+      },
+      {
+        "label": "b",
+        "text": "M pokyčiui minus Y pokyčiui minus pinigų apyvartumo greičio pokytis."
+      },
+      {
+        "label": "c",
+        "text": "M pokičiui minus Y pokyčiui plius pinigų apyvartumo greičio pokyčiui"
+      },
+      {
+        "label": "d",
+        "text": "M pokyčiui atėmus Y pokytį."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_180",
+    "type": "mcq",
+    "topic": "Bendroji paklausa ir politika",
+    "prompt": "Tarkime, kad kainų lygis pakilo, tačiau vyriausybė nesurinko jokio seignioražo. Kas iš išvardintų atvejų galėjo atsitikti?",
+    "sourceFile": "Screenshot 2026-12-05 at 20.41.09.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "M didėjo, Y mažėjo, V buvo pastovus."
+      },
+      {
+        "label": "b",
+        "text": "M padidėjo, o Y ir V buvo pastovūs."
+      },
+      {
+        "label": "c",
+        "text": "V padidėjo, o M ir Y buvo pastovūs."
+      },
+      {
+        "label": "d",
+        "text": "Y padidėjo, o M ir V buvo pastovūs."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_181",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Kai pinigų paklausos parametras, k, yra didelis, pinigų apyvartumo greitis yra ______, o pinigai \"keičia rankas\" ______.\nWhen the demand for money parameter, k, is large, the velocity of money is ______ and money is changing hands ______",
+    "sourceFile": "Screenshot 2026-12-05 at 20.41.41.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "didelis; retai"
+      },
+      {
+        "label": "b",
+        "text": "didelis; dažnai"
+      },
+      {
+        "label": "c",
+        "text": "nedidelis; retai"
+      },
+      {
+        "label": "d",
+        "text": "mažas; dažnai"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_182",
+    "type": "fill_in",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Jei per metus atliekama 100 sandorių, o vidutinė kiekvieno sandorio vertė yra 10 USD, tai jei ekonomikoje yra 200 USD pinigų, pinigų apyvartumas yra ______ kartų per metus.",
+    "sourceFile": "Screenshot 2026-12-05 at 20.41.41.png",
+    "answer": "5",
+    "subQuestions": [
+      {
+        "label": "Ats",
+        "answer": "5"
+      }
+    ]
+  },
+  {
+    "id": "q_183",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Pagal klasikinę pinigų teoriją dėl infliacijos darbuotojai netampa skurdesni, nes didėja darbo užmokestis:",
+    "sourceFile": "Screenshot 2026-12-05 at 21.01.33.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "proporcingai bendro kainų lygio padidėjimui."
+      },
+      {
+        "label": "b",
+        "text": "lėčiau nei bendras kainų lygis."
+      },
+      {
+        "label": "c",
+        "text": "realiąja verte infliacijos laikotarpiais."
+      },
+      {
+        "label": "d",
+        "text": "greičiau nei bendras kainų lygis."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_184",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Kai vyriausybė didina pajamas spausdindama pinigus, ji taiko \"infliacijos mokestį\", nes:",
+    "sourceFile": "Screenshot 2026-12-05 at 21.01.49.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "mažėja turimų pinigų realioji vertė."
+      },
+      {
+        "label": "b",
+        "text": "palūkanų norma auga, o po to smunka"
+      },
+      {
+        "label": "c",
+        "text": "mažėja turimų pinigų nominalioji vertė."
+      },
+      {
+        "label": "d",
+        "text": "skirtumas tarp nominaliųjų ir realiųjų palūkanų normų tampa mažesnis."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_185",
+    "type": "fill_in",
+    "topic": "Bendroji paklausa ir politika",
+    "prompt": "Kiek pasikeitė realioji palūkanų norma nuo 1 iki 2 metų?\nAtsakymą išreikškite procentiniais punktais.",
+    "sourceFile": "Screenshot 2026-12-05 at 21.02.00.png",
+    "table": {
+      "headers": [
+        "Year",
+        "Inflation rate",
+        "Nominal interest rate"
+      ],
+      "rows": [
+        [
+          "1",
+          "7%",
+          "8%"
+        ],
+        [
+          "2",
+          "6%",
+          "7%"
+        ]
+      ]
+    },
+    "answer": "0"
+  },
+  {
+    "id": "q_186",
+    "type": "mcq",
+    "topic": "Bendroji makroekonomika",
+    "prompt": "Jei nominaliosios palūkanos didėja, tuomet:",
+    "sourceFile": "Screenshot 2026-12-05 at 21.02.00.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "mažėja pinigų pasiūla."
+      },
+      {
+        "label": "b",
+        "text": "didėja pinigų pasiūla."
+      },
+      {
+        "label": "c",
+        "text": "mažėja pinigų paklausa."
+      },
+      {
+        "label": "d",
+        "text": "didėja pinigų paklausa."
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "q_187",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": ". _________________ rizika gali atsirasti, kai bankas negali patenkinti pinigų išėmimo poreikio.",
+    "sourceFile": "Screenshot 2026-12-05 at 21.02.00.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "likvidumo"
+      },
+      {
+        "label": "b",
+        "text": "taupymo"
+      },
+      {
+        "label": "c",
+        "text": "indėlininko"
+      },
+      {
+        "label": "d",
+        "text": "sisteminė"
+      },
+      {
+        "label": "e",
+        "text": "nesisteminė"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_188",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Realių pinigų balansas rodo/yra lygus:\nReal money balances equal the:",
+    "sourceFile": "Screenshot 2026-12-05 at 21.02.51.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "monetų, valiutos ir einamųjų sąskaitų likučių suma.\nsum of coin, currency, and balances in checking accounts."
+      },
+      {
+        "label": "b",
+        "text": "Federalinės rezervų sistemos sukurtas pinigų kiekis.\nFederalinės rezervų sistemos sukurtas pinigų kiekis."
+      },
+      {
+        "label": "c",
+        "text": "kaip mainų priemonė naudojamų dolerių skaičius.\nnumber of dollars used as a medium of exchange."
+      },
+      {
+        "label": "d",
+        "text": "pinigų suma, išreikšta prekių ir paslaugų kiekiu, kurį galima už ją įsigyti.\namount of money expressed in terms of the quantity of goods and services it can purchase."
+      }
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "q_189",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Taigiama, kad realių pinigų likučių paklausa:\nThe demand for real money balances is generally assumed to:",
+    "sourceFile": "Screenshot 2026-12-05 at 21.02.51.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "increase as real income increases."
+      },
+      {
+        "label": "b",
+        "text": "decrease as real income increases."
+      },
+      {
+        "label": "c",
+        "text": "be constant."
+      },
+      {
+        "label": "d",
+        "text": "be exogenous."
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_190",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Ilguoju laikotarpiu, remiantis pinigų kiekio teorija ir klasikine makroekonomikos teorija, jei greitis yra pastovus, tai _____ lemia realųjį BVP, o _____ lemia nominalųjį BVP.\nIn the long run, according to the quantity theory of money and the classical macroeconomic theory, if velocity is constant, then _____ determines real GDP and _____ determines nominal GDP.",
+    "sourceFile": "Screenshot 2026-12-05 at 21.04.46.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "ekonomikos gamybiniai pajėgumai; pinigų pasiūla."
+      },
+      {
+        "label": "b",
+        "text": "pinigų apyvartumo greitis; pinigų pasiūla"
+      },
+      {
+        "label": "c",
+        "text": "pinigų pasiūla; ekonomikos gamybinis pajėgumas."
+      },
+      {
+        "label": "d",
+        "text": "pinigų pasiūla; apyvartumo greitis"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "q_191",
+    "type": "mcq",
+    "topic": "Pinigai ir infliacija",
+    "prompt": "Tikėtina būsima pinigų pasiūla neturi įtakos:",
+    "sourceFile": "Screenshot 2026-12-05 at 21.04.57.png",
+    "options": [
+      {
+        "label": "a",
+        "text": "būsimam kainų lygiui"
+      },
+      {
+        "label": "b",
+        "text": "dabartiniam kainų lygiui"
+      },
+      {
+        "label": "c",
+        "text": "dabartinei pinigų pasiūlai."
+      },
+      {
+        "label": "d",
+        "text": "tikėtinai būsimai infliacijai."
+      }
+    ],
+    "correctIndex": 2
+  }
+]

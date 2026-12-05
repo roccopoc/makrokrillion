@@ -1,0 +1,208 @@
+:root {
+  --sky-top: #9ecce0;
+  --sky-mid: #cbe5f0;
+  --sky-horizon: #e6f2f6;
+  --ocean-top: #0e2439;
+  --ocean-mid: #081624;
+  --ocean-deep: #030a12;
+  --panel-bg: rgba(11, 25, 41, 0.9);
+  --panel-solid: #0b1929;
+  --panel-hover: #11263d;
+  --cyan: #38d9f5;
+  --cyan-dim: rgba(56, 217, 245, 0.35);
+  --cyan-glow: rgba(56, 217, 245, 0.25);
+  --pink: #ff4b72;
+  --pink-dim: rgba(255, 75, 114, 0.35);
+  --emerald: #34d399;
+  --emerald-dim: rgba(52, 211, 153, 0.25);
+  --amber: #fbbf24;
+  --text-main: #edf6f9;
+  --text-muted: #8aa4b8;
+  --text-dim: #557086;
+  --font-pixel: 'Silkscreen', monospace;
+  --font-mono: 'Space Mono', monospace;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: var(--ocean-deep);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Subtle CRT scanline overlay matching Krillion aesthetic */
+.scanlines::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 50;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.025) 0px,
+    rgba(255, 255, 255, 0.025) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+}
+
+/* Krillion chromatic aberration pixel title */
+.krillion-title {
+  font-family: var(--font-pixel);
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.12em;
+  text-shadow:
+    -3px 0 0 var(--pink),
+    3px 0 0 var(--cyan),
+    0 3px 0 rgba(10, 26, 42, 0.45);
+  user-select: none;
+}
+
+.font-pixel {
+  font-family: var(--font-pixel);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Crisp Krillion rectangular panel */
+.krillion-box {
+  background: var(--panel-bg);
+  border: 1.5px solid var(--cyan);
+  box-shadow:
+    0 0 18px rgba(56, 217, 245, 0.12),
+    inset 0 0 24px rgba(56, 217, 245, 0.04);
+  backdrop-filter: blur(6px);
+}
+
+.krillion-box-subtle {
+  background: rgba(10, 22, 36, 0.82);
+  border: 1px solid rgba(138, 164, 184, 0.28);
+}
+
+.krillion-btn {
+  font-family: var(--font-mono);
+  background: var(--panel-solid);
+  border: 1.5px solid var(--cyan);
+  color: var(--text-main);
+  cursor: pointer;
+  transition: all 140ms ease;
+  box-shadow: 0 0 14px rgba(56, 217, 245, 0.14);
+}
+
+.krillion-btn:hover:not(:disabled) {
+  background: #122a44;
+  box-shadow: 0 0 22px rgba(56, 217, 245, 0.32);
+  transform: translateY(-1px);
+}
+
+.krillion-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.krillion-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.krillion-pill {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: rgba(11, 25, 41, 0.85);
+  border: 1px solid rgba(138, 164, 184, 0.35);
+  color: var(--text-muted);
+  padding: 7px 12px;
+  cursor: pointer;
+  transition: all 140ms ease;
+}
+
+.krillion-pill:hover {
+  border-color: var(--cyan);
+  color: var(--text-main);
+}
+
+.krillion-pill.active {
+  border-color: var(--cyan);
+  color: var(--cyan);
+  background: rgba(56, 217, 245, 0.08);
+}
+
+.krillion-icon-btn {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(25, 45, 65, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #e6f2f6;
+  cursor: pointer;
+  transition: all 120ms ease;
+}
+
+.krillion-icon-btn:hover {
+  border-color: var(--cyan);
+  color: var(--cyan);
+  background: rgba(15, 34, 54, 0.95);
+}
+
+/* Boat gentle bobbing animation */
+@keyframes bob {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(3px);
+  }
+}
+
+.animate-bob {
+  animation: bob 3.8s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 14px rgba(56, 217, 245, 0.16);
+  }
+  50% {
+    box-shadow: 0 0 24px rgba(56, 217, 245, 0.36);
+  }
+}
+
+.animate-cyan-pulse {
+  animation: pulse-glow 2.6s ease-in-out infinite;
+}
+
+/* Custom scrollbar for deep ocean theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ocean-deep);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(56, 217, 245, 0.3);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 217, 245, 0.55);
+}
