@@ -11,7 +11,6 @@ import { QuizPlay } from './components/QuizPlay';
 import { ResultsScreen } from './components/ResultsScreen';
 import { StudyBankModal } from './components/StudyBankModal';
 import { SettingsModal } from './components/SettingsModal';
-import { PasswordGate } from './components/PasswordGate';
 import './app-os.css';
 
 const QUESTIONS = rawQuestions as QuizQuestion[];
@@ -24,7 +23,6 @@ const STORAGE_KEYS = {
   bestStreak: 'makro_best_streak',
   mistakes: 'makro_mistake_ids',
   settings: 'makro_settings',
-  unlocked: 'makro_site_unlocked',
 };
 
 const DEFAULT_SETTINGS: QuizSettings = {
@@ -35,7 +33,6 @@ const DEFAULT_SETTINGS: QuizSettings = {
 };
 
 export function App() {
-  const [unlocked, setUnlocked] = useState<boolean>(() => localStorage.getItem(STORAGE_KEYS.unlocked) === '1');
   const [view, setView] = useState<View>('desktop');
 
   const [selectedMode, setSelectedMode] = useState<QuizMode>('daily');
@@ -170,173 +167,157 @@ export function App() {
 
   return (
     <div className="os-root">
-      {!unlocked && (
-        <PasswordGate
-          onUnlock={() => {
-            localStorage.setItem(STORAGE_KEYS.unlocked, '1');
-            setUnlocked(true);
-          }}
+      <div
+        className="font-mono"
+        style={{
+          position: 'fixed',
+          top: 0,
+          left: 0,
+          right: 0,
+          zIndex: 60,
+          background: 'rgba(7, 19, 32, 0.94)',
+          borderBottom: '1px solid rgba(56, 217, 245, 0.28)',
+          color: 'var(--text-main)',
+          fontSize: '11px',
+          letterSpacing: '0.04em',
+          textAlign: 'center',
+          padding: '7px 12px',
+        }}
+      >
+        parasykit i ig{' '}
+        <a
+          href="https://instagram.com/p.ocius"
+          target="_blank"
+          rel="noreferrer"
+          style={{ color: 'var(--cyan)', textDecoration: 'none', fontWeight: 700 }}
+        >
+          @p.ocius
+        </a>{' '}
+        jei iskils problemu
+      </div>
+
+      {view === 'desktop' && (
+        <div style={{ paddingTop: '30px' }}>
+          <GstaadPixelBackdrop />
+          <RetroDesktop
+            onOpenQuiz={() => setView('quiz-home')}
+            onLockSite={() => {}}
+          />
+        </div>
+      )}
+
+      {view !== 'desktop' && (
+        <div className="os-quiz-layer" style={{ paddingTop: '30px' }}>
+          <KrillionBackdrop
+            depthProgress={view === 'quiz-home' ? 0 : 1}
+            depthMeters={view === 'quiz-home' ? 0 : depthMeters}
+          />
+
+          {view === 'quiz-home' && (
+            <>
+              <button
+                type="button"
+                className="os-return-desktop-btn"
+                onClick={() => {
+                  sound.click();
+                  setView('desktop');
+                }}
+              >
+                ← DESKTOP
+              </button>
+              <HomeScreen
+                totalQuestions={QUESTIONS.length}
+                topics={topics}
+                selectedTopic={selectedTopic}
+                onSelectTopic={(t) => {
+                  sound.click();
+                  setSelectedTopic(t);
+                }}
+                selectedMode={selectedMode}
+                onSelectMode={(m) => {
+                  sound.click();
+                  setSelectedMode(m);
+                }}
+                mistakesCount={mistakeIds.length}
+                diveCount={diveCount}
+                bestStreak={bestStreak}
+                bestScore={bestScore}
+                settings={settings}
+                soundEnabled={soundEnabled}
+                onToggleSound={handleToggleSound}
+                onOpenSettings={() => {
+                  sound.click();
+                  setShowSettings(true);
+                }}
+                onOpenBank={() => {
+                  sound.click();
+                  setShowBank(true);
+                }}
+                onStartDive={handleStartDive}
+              />
+            </>
+          )}
+
+          {view === 'play' && (
+            <QuizPlay
+              questions={activeDeck}
+              timerSeconds={settings.timerSeconds}
+              onFinish={handleFinishDive}
+              onExit={() => {
+                setDepthMeters(0);
+                setView('quiz-home');
+              }}
+              onDepthChange={(_prog, meters) => {
+                setDepthMeters(meters);
+              }}
+            />
+          )}
+
+          {view === 'results' && (
+            <ResultsScreen
+              records={lastRecords}
+              questions={activeDeck}
+              finalScore={lastScore}
+              maxStreak={lastMaxStreak}
+              depthReached={lastDepth}
+              onDiveAgain={handleStartDive}
+              onPracticeMistakes={() => {
+                const wrongIds = new Set(
+                  lastRecords.filter((r) => !r.isCorrect).map((r) => r.questionId)
+                );
+                const pool = activeDeck.filter((q) => wrongIds.has(q.id));
+                launchDeck(pool);
+              }}
+              onReturnSurface={() => {
+                sound.click();
+                setDepthMeters(0);
+                setView('quiz-home');
+              }}
+            />
+          )}
+        </div>
+      )}
+
+      {showBank && (
+        <StudyBankModal
+          questions={QUESTIONS}
+          topics={topics}
+          onClose={() => { sound.click(); setShowBank(false); }}
         />
       )}
 
-      {unlocked && (
-        <>
-          <div
-            className="font-mono"
-            style={{
-              position: 'fixed',
-              top: 0,
-              left: 0,
-              right: 0,
-              zIndex: 60,
-              background: 'rgba(7, 19, 32, 0.94)',
-              borderBottom: '1px solid rgba(56, 217, 245, 0.28)',
-              color: 'var(--text-main)',
-              fontSize: '11px',
-              letterSpacing: '0.04em',
-              textAlign: 'center',
-              padding: '7px 12px',
-            }}
-          >
-            parasykit i ig{' '}
-            <a
-              href="https://instagram.com/p.ocius"
-              target="_blank"
-              rel="noreferrer"
-              style={{ color: 'var(--cyan)', textDecoration: 'none', fontWeight: 700 }}
-            >
-              @p.ocius
-            </a>{' '}
-            jei iskils problemu
-          </div>
-
-          {view === 'desktop' && (
-            <div style={{ paddingTop: '30px' }}>
-              <GstaadPixelBackdrop />
-              <RetroDesktop
-                onOpenQuiz={() => setView('quiz-home')}
-                onLockSite={() => {
-                  localStorage.removeItem(STORAGE_KEYS.unlocked);
-                  setUnlocked(false);
-                }}
-              />
-            </div>
-          )}
-
-          {view !== 'desktop' && (
-            <div className="os-quiz-layer" style={{ paddingTop: '30px' }}>
-              <KrillionBackdrop
-                depthProgress={view === 'quiz-home' ? 0 : 1}
-                depthMeters={view === 'quiz-home' ? 0 : depthMeters}
-              />
-
-              {view === 'quiz-home' && (
-                <>
-                  <button
-                    type="button"
-                    className="os-return-desktop-btn"
-                    onClick={() => {
-                      sound.click();
-                      setView('desktop');
-                    }}
-                  >
-                    ← DESKTOP
-                  </button>
-                  <HomeScreen
-                    totalQuestions={QUESTIONS.length}
-                    topics={topics}
-                    selectedTopic={selectedTopic}
-                    onSelectTopic={(t) => {
-                      sound.click();
-                      setSelectedTopic(t);
-                    }}
-                    selectedMode={selectedMode}
-                    onSelectMode={(m) => {
-                      sound.click();
-                      setSelectedMode(m);
-                    }}
-                    mistakesCount={mistakeIds.length}
-                    diveCount={diveCount}
-                    bestStreak={bestStreak}
-                    bestScore={bestScore}
-                    settings={settings}
-                    soundEnabled={soundEnabled}
-                    onToggleSound={handleToggleSound}
-                    onOpenSettings={() => {
-                      sound.click();
-                      setShowSettings(true);
-                    }}
-                    onOpenBank={() => {
-                      sound.click();
-                      setShowBank(true);
-                    }}
-                    onStartDive={handleStartDive}
-                  />
-                </>
-              )}
-
-              {view === 'play' && (
-                <QuizPlay
-                  questions={activeDeck}
-                  timerSeconds={settings.timerSeconds}
-                  onFinish={handleFinishDive}
-                  onExit={() => {
-                    setDepthMeters(0);
-                    setView('quiz-home');
-                  }}
-                  onDepthChange={(_prog, meters) => {
-                    setDepthMeters(meters);
-                  }}
-                />
-              )}
-
-              {view === 'results' && (
-                <ResultsScreen
-                  records={lastRecords}
-                  questions={activeDeck}
-                  finalScore={lastScore}
-                  maxStreak={lastMaxStreak}
-                  depthReached={lastDepth}
-                  onDiveAgain={handleStartDive}
-                  onPracticeMistakes={() => {
-                    const wrongIds = new Set(
-                      lastRecords.filter((r) => !r.isCorrect).map((r) => r.questionId)
-                    );
-                    const pool = activeDeck.filter((q) => wrongIds.has(q.id));
-                    launchDeck(pool);
-                  }}
-                  onReturnSurface={() => {
-                    sound.click();
-                    setDepthMeters(0);
-                    setView('quiz-home');
-                  }}
-                />
-              )}
-            </div>
-          )}
-
-          {showBank && (
-            <StudyBankModal
-              questions={QUESTIONS}
-              topics={topics}
-              onClose={() => { sound.click(); setShowBank(false); }}
-            />
-          )}
-
-          {showSettings && (
-            <SettingsModal
-              settings={settings}
-              onChange={(next) => { sound.click(); setSettings(next); }}
-              mistakesCount={mistakeIds.length}
-              onClearMistakes={() => {
-                sound.click();
-                setMistakeIds([]);
-                localStorage.removeItem(STORAGE_KEYS.mistakes);
-              }}
-              onClose={() => { sound.click(); setShowSettings(false); }}
-            />
-          )}
-        </>
+      {showSettings && (
+        <SettingsModal
+          settings={settings}
+          onChange={(next) => { sound.click(); setSettings(next); }}
+          mistakesCount={mistakeIds.length}
+          onClearMistakes={() => {
+            sound.click();
+            setMistakeIds([]);
+            localStorage.removeItem(STORAGE_KEYS.mistakes);
+          }}
+          onClose={() => { sound.click(); setShowSettings(false); }}
+        />
       )}
     </div>
   );

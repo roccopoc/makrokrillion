@@ -3,7 +3,7 @@ import { sound } from '../utils/sound';
 
 interface RetroDesktopProps {
   onOpenQuiz: () => void;
-  onLockSite: () => void;
+  onLockSite?: () => void;
 }
 
 type OpenWindowId = 'my-computer' | 'about-txt' | 'recycle-bin';
@@ -266,7 +266,7 @@ export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onLockSi
           <div className="xp-titlebar">
             <div className="xp-titlebar-left">
               <span className="xp-title-dot" />
-              <span>My Computer — Rokas Pocius (Freelance Developer)</span>
+              <span>My Computer — Rokas Pocius</span>
             </div>
             <div className="xp-titlebar-controls">
               <button
@@ -300,59 +300,9 @@ export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onLockSi
           </div>
 
           <div className="xp-explorer-body">
-            {/* Left XP Explorer Sidebar */}
-            <aside className="xp-explorer-sidebar">
-              <div className="xp-side-card">
-                <div className="xp-side-card-head">Developer Tasks</div>
-                <div className="xp-side-card-body">
-                  <button
-                    type="button"
-                    className="xp-side-link"
-                    onClick={() => openWindow('about-txt')}
-                  >
-                    📄 Read About_Me.txt
-                  </button>
-                  <button type="button" className="xp-side-link" onClick={onOpenQuiz}>
-                    🎮 Launch Makro_Quiz.exe
-                  </button>
-                  <a
-                    className="xp-side-link"
-                    href="https://instagram.com/p.ocius"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    💬 DM @p.ocius
-                  </a>
-                </div>
-              </div>
-
-              <div className="xp-side-card">
-                <div className="xp-side-card-head">Core Stack</div>
-                <div className="xp-side-card-body xp-stack-list">
-                  <span>TypeScript / React</span>
-                  <span>Node.js / Next.js</span>
-                  <span>Python / Automation</span>
-                  <span>UI Systems &amp; Web Apps</span>
-                </div>
-              </div>
-            </aside>
-
-            {/* Right XP Explorer Content */}
-            <div className="xp-explorer-main">
-              <div className="xp-section-title">Available Services &amp; Builds</div>
+            <div className="xp-explorer-main" style={{ width: '100%' }}>
+              <div className="xp-section-title">Build</div>
               <div className="xp-drive-grid">
-                <button
-                  type="button"
-                  className="xp-drive-item"
-                  onClick={() => openWindow('about-txt')}
-                >
-                  <IconNotepad />
-                  <div>
-                    <div className="xp-drive-name">Full-Stack Web Apps</div>
-                    <div className="xp-drive-meta">React, TypeScript, APIs</div>
-                  </div>
-                </button>
-
                 <button type="button" className="xp-drive-item" onClick={onOpenQuiz}>
                   <IconQuizApp />
                   <div>
@@ -363,7 +313,7 @@ export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onLockSi
               </div>
 
               <div className="xp-section-title" style={{ marginTop: '14px' }}>
-                Network Places (External Links)
+                Network Places
               </div>
               <div className="xp-drive-grid">
                 <a
@@ -375,7 +325,7 @@ export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onLockSi
                   <IconGitHub />
                   <div>
                     <div className="xp-drive-name">GitHub (roccopoc)</div>
-                    <div className="xp-drive-meta">Open-source &amp; client code</div>
+                    <div className="xp-drive-meta">Open-source &amp; code</div>
                   </div>
                 </a>
 
@@ -388,7 +338,7 @@ export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onLockSi
                   <IconLinkedIn />
                   <div>
                     <div className="xp-drive-name">LinkedIn Profile</div>
-                    <div className="xp-drive-meta">Experience &amp; freelance inquiries</div>
+                    <div className="xp-drive-meta">Profile</div>
                   </div>
                 </a>
               </div>
@@ -572,17 +522,19 @@ Ping me on IG (@p.ocius) or LinkedIn.`}</pre>
           </div>
 
           <div className="xp-start-footer">
-            <button
-              type="button"
-              className="xp-logoff-btn"
-              onClick={() => {
-                sound.click();
-                setStartOpen(false);
-                onLockSite();
-              }}
-            >
-              Lock Session
-            </button>
+            {onLockSite && (
+              <button
+                type="button"
+                className="xp-logoff-btn"
+                onClick={() => {
+                  sound.click();
+                  setStartOpen(false);
+                  onLockSite();
+                }}
+              >
+                Lock Session
+              </button>
+            )}
           </div>
         </div>
       )}
