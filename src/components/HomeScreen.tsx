@@ -42,19 +42,19 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
     selectedMode === 'daily'
       ? Math.min(settings.questionCount || 10, totalQuestions)
       : selectedMode === 'mistakes'
-      ? mistakesCount
-      : selectedMode === 'topic'
-      ? topics.find((t) => t.name === selectedTopic)?.count ?? 0
-      : totalQuestions;
+        ? mistakesCount
+        : selectedMode === 'topic'
+          ? topics.find((t) => t.name === selectedTopic)?.count ?? 0
+          : totalQuestions;
 
-  const timerLabel = 'no timer';
+  const timerLabel = settings.timerSeconds > 0 ? `${settings.timerSeconds}s each` : 'no timer';
 
   return (
     <div
       style={{
         position: 'relative',
         zIndex: 10,
-        minHeight: '100vh',
+        minHeight: 'calc(100vh - 32px)',
         display: 'flex',
         flexDirection: 'column',
         justifyContent: 'space-between',
@@ -179,10 +179,10 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             {selectedMode === 'daily'
               ? 'QUICK DIVE'
               : selectedMode === 'topic'
-              ? 'TOPIC FILTER'
-              : selectedMode === 'mistakes'
-              ? 'REVIEW MODE'
-              : 'ENDLESS BANK'}
+                ? 'TOPIC FILTER'
+                : selectedMode === 'mistakes'
+                  ? 'REVIEW MODE'
+                  : 'ENDLESS BANK'}
           </div>
 
           <div
@@ -216,10 +216,10 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                   {selectedMode === 'daily'
                     ? 'MACRO SPRINT'
                     : selectedMode === 'topic'
-                    ? 'BY TOPIC'
-                    : selectedMode === 'mistakes'
-                    ? 'MISTAKES LOG'
-                    : 'ALL QUESTIONS'}
+                      ? 'BY TOPIC'
+                      : selectedMode === 'mistakes'
+                        ? 'MISTAKES LOG'
+                        : 'ALL QUESTIONS'}
                 </span>
               </div>
               <span
@@ -317,18 +317,6 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               onClick={() => onSelectMode('topic')}
             >
               TOPICS
-            </button>
-            <button
-              className={`krillion-pill ${selectedMode === 'mistakes' ? 'active' : ''}`}
-              onClick={() => onSelectMode('mistakes')}
-            >
-              MISTAKES
-            </button>
-            <button
-              className={`krillion-pill ${selectedMode === 'all' ? 'active' : ''}`}
-              onClick={() => onSelectMode('all')}
-            >
-              ALL
             </button>
             <button
               className={`krillion-pill ${selectedMode === 'all' ? 'active' : ''}`}

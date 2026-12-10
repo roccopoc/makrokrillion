@@ -114,7 +114,8 @@
         "label": "e) Grynasis eksportas",
         "answer": "-22"
       }
-    ]
+    ],
+    "explanation": "Teisingas atsakymas (BVP ir nacionalinės sąskaitos): a) BVP = 7413, b) Vartojimas = 3361, c) Investicijos = 2049, d) Vyriausybės pirkimai = 2025, e) Grynasis eksportas = -22."
   },
   {
     "id": "q_002",
@@ -140,7 +141,8 @@
         "text": "Smithai nusiperka 1990 m. pastatytą namą."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Teisingas atsakymas (BVP ir nacionalinės sąskaitos): Jonkai nusiperka naują Vokietijoje pagamintą automobilį.."
   },
   {
     "id": "q_003",
@@ -166,7 +168,8 @@
         "text": "$20,900 atėmus visų trijų bendrovių pelną už parduotas prekes."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Į BVP įskaičiuojama tik galutinių prekių ir paslaugų rinkos vertė (arba sukurtų pridėtinių verčių suma), kad būtų išvengta dvigubo skaičiavimo. Teisingas atsakymas: $20,000.."
   },
   {
     "id": "q_004",
@@ -192,7 +195,8 @@
         "text": "$10,000."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Į BVP įskaičiuojama tik galutinių prekių ir paslaugų rinkos vertė (arba sukurtų pridėtinių verčių suma), kad būtų išvengta dvigubo skaičiavimo. Teisingas atsakymas: $12,000.."
   },
   {
     "id": "q_005",
@@ -222,7 +226,8 @@
         "text": "investicijos į atsargas."
       }
     ],
-    "correctIndex": 4
+    "correctIndex": 4,
+    "explanation": "Į BVP įskaičiuojama tik galutinių prekių ir paslaugų rinkos vertė (arba sukurtų pridėtinių verčių suma), kad būtų išvengta dvigubo skaičiavimo. Teisingas atsakymas: investicijos į atsargas.."
   },
   {
     "id": "q_006",
@@ -261,7 +266,8 @@
         ]
       ]
     },
-    "answer": "20000"
+    "answer": "20000",
+    "explanation": "Realusis BVP skaičiuojamas dauginant einamųjų metų kiekius iš bazinių metų kainų (pastoviomis kainomis), todėl atspindi tikrąjį gamybos apimties pokytį. Atsakymas: 20000."
   },
   {
     "id": "q_007",
@@ -287,7 +293,8 @@
         "text": "bazinio laikotarpio; per tam tikrą laikotarpį\nconstant; per unit of"
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Realusis BVP skaičiuojamas dauginant einamųjų metų kiekius iš bazinių metų kainų (pastoviomis kainomis), todėl atspindi tikrąjį gamybos apimties pokytį. Atsakymas: bazinio laikotarpio; per tam tikrą laikotarpį\nconstant; per unit of."
   },
   {
     "id": "q_008",
@@ -313,7 +320,8 @@
         "text": "neįtraukiama atsargų gamyba.."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (BVP ir nacionalinės sąskaitos): prekės ir paslaugos vertinamos rinkos kainomis.."
   },
   {
     "id": "q_009",
@@ -339,7 +347,8 @@
         "text": "galutinės prekės"
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (BVP ir nacionalinės sąskaitos): naudotos prekės."
   },
   {
     "id": "q_010",
@@ -378,7 +387,8 @@
         ]
       ]
     },
-    "answer": "46500"
+    "answer": "46500",
+    "explanation": "Realusis BVP skaičiuojamas dauginant einamųjų metų kiekius iš bazinių metų kainų (pastoviomis kainomis), todėl atspindi tikrąjį gamybos apimties pokytį. Atsakymas: 46500."
   },
   {
     "id": "q_011",
@@ -495,7 +505,8 @@
         "label": "e) Grynasis eksportas",
         "answer": "-32"
       }
-    ]
+    ],
+    "explanation": "Teisingas atsakymas (BVP ir nacionalinės sąskaitos): a) BVP = 7253, b) Vartojimas = 3311, c) Investicijos = 1999, d) Vyriausybės pirkimai = 1975, e) Grynasis eksportas = -32."
   },
   {
     "id": "q_012",
@@ -521,7 +532,8 @@
         "text": "Italijos BVP mažės, o JAV BVP didės."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): Italijos BNP sumažės, o JAV BNP padidės.."
   },
   {
     "id": "q_013",
@@ -535,7 +547,8 @@
         "label": "darbo jėga",
         "answer": "2"
       }
-    ]
+    ],
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: 2."
   },
   {
     "id": "q_014",
@@ -543,7 +556,8 @@
     "topic": "Bendroji makroekonomika",
     "prompt": "Kuri iš toliau išvardytų aplinkybių sumažintų tikimybę, kad užsienio verslo įmonės investuos šalyje?",
     "sourceFile": "Screenshot 2026-12-05 at 01.03.12.png",
-    "answer": "Politinis nestabilumas."
+    "answer": "Politinis nestabilumas.",
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): Politinis nestabilumas.."
   },
   {
     "id": "q_015",
@@ -569,7 +583,8 @@
         "text": "veiksnių paklausa ir produkcijos pasiūla"
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): veiksnių paklausa ir pasiūla."
   },
   {
     "id": "q_016",
@@ -595,7 +610,8 @@
         "text": "didina; didina"
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: didina; didina."
   },
   {
     "id": "q_017",
@@ -621,7 +637,8 @@
         "text": "didėja kapitalo kiekis."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): didėja darbo jėgos kiekis.."
   },
   {
     "id": "q_018",
@@ -629,7 +646,8 @@
     "topic": "Ekonomikos augimas (Solow)",
     "prompt": "Tarkime, kad vienam darbuotojui tenkanti produkcija yra 2,5, gamybos funkcija yra y = k^0.5, o visos kapitalo atsargos yra 1000. Kiokio dydžio yra darbo jėga?",
     "sourceFile": "Screenshot 2026-12-05 at 01.04.13.png",
-    "answer": "160"
+    "answer": "160",
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: 160."
   },
   {
     "id": "q_019",
@@ -659,7 +677,8 @@
         "text": "ji turi būti maža valstybė."
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (BVP ir nacionalinės sąskaitos): ji gali palyginti greitai augti dėl konvergencijos/pasivijimo efekto\"."
   },
   {
     "id": "q_020",
@@ -667,7 +686,8 @@
     "topic": "Ekonomikos augimas (Solow)",
     "prompt": "Tarkime, gamybos funkcija yra y = k^0.5, s = 0.15, ir nusidėvėjimo norma δ = 0.10. Koks yra stabilios būklės kapitalo lygis?",
     "sourceFile": "Screenshot 2026-12-05 at 01.04.38.png",
-    "answer": "2.25"
+    "answer": "2.25",
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: 2.25."
   },
   {
     "id": "q_021",
@@ -693,7 +713,8 @@
         "text": "produkcijos ir kapitalo."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: investicijų ir vartojimo.."
   },
   {
     "id": "q_022",
@@ -719,7 +740,8 @@
         "text": "public saving and private saving."
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Uždaroje ekonomikoje Y = C + I + G, todėl nacionalinis taupymas S = Y − C − G = I (privatus taupymas S_p = Y − T − C, viešasis S_g = T − G). Atsakymas: consumption, investment, and government spending.."
   },
   {
     "id": "q_023",
@@ -745,7 +767,8 @@
         "text": "investicijos viršija nusidėvėjimą."
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (Ekonomikos augimas (Solow)): kapitalo lygis nesikeičia.."
   },
   {
     "id": "q_024",
@@ -753,7 +776,8 @@
     "topic": "Ekonomikos augimas (Solow)",
     "prompt": "Tarkime, kad vienam darbuotojui tenkanti produkcija yra 10, gamybos funkcija yra y = k^0.5, o visos kapitalo atsargos yra 1 000. Kokio dydžio yra darbo jėga?",
     "sourceFile": "Screenshot 2026-12-05 at 01.04.46.png",
-    "answer": "10"
+    "answer": "10",
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: 10."
   },
   {
     "id": "q_025",
@@ -779,7 +803,8 @@
         "text": "A kapitalo ir darbo santykis bus 4, o B - 16."
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: A kapitalo ir darbo santykis bus 4, o B - 16.."
   },
   {
     "id": "q_026",
@@ -805,7 +830,8 @@
         "text": "mažėjančia masto grąža."
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: pastovia masto grąža.."
   },
   {
     "id": "q_027",
@@ -819,7 +845,8 @@
         "label": "Ats.: (metus)",
         "answer": "5"
       }
-    ]
+    ],
+    "explanation": "Teisingas atsakymas (Ekonomikos augimas (Solow)): 5."
   },
   {
     "id": "q_028",
@@ -845,7 +872,8 @@
         "text": "vienam darbuotojui tenkanti produkcija."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): ribinis kapitalo produktas (MPK).."
   },
   {
     "id": "q_029",
@@ -871,7 +899,8 @@
         "text": "padvigubėjus įrangos ir darbuotojų skaičiui, bus pagaminta dvigubai daugiau duonos."
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): padvigubėjus įrangos ir darbuotojų skaičiui, bus pagaminta dvigubai daugiau duonos.."
   },
   {
     "id": "q_030",
@@ -897,7 +926,8 @@
         "text": "the quantity of capital, quantity of labor, and production technology"
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Teisingas atsakymas (Bendroji paklausa ir politika): the quantity of capital, quantity of labor, and production technology."
   },
   {
     "id": "q_031",
@@ -923,7 +953,8 @@
         "text": "Jis bus didesnis."
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: Jis bus toks pat.."
   },
   {
     "id": "q_032",
@@ -931,7 +962,8 @@
     "topic": "Ekonomikos augimas (Solow)",
     "prompt": "Tarkime, gamybos funkcija yra y = k^0.5, s = 0.20, ir nusidėvėjimo norma δ = 0.10. Koks yra stabilios būklės kapitalo lygis?",
     "sourceFile": "Screenshot 2026-12-05 at 01.05.29.png",
-    "answer": "4"
+    "answer": "4",
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: 4."
   },
   {
     "id": "q_033",
@@ -957,7 +989,8 @@
         "text": "taupymo normai."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): 0."
   },
   {
     "id": "q_034",
@@ -983,7 +1016,8 @@
         "text": "statinį paskirstymą, gamybą, ekonomikos produkcijos paskirstymą."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: kaip taupymas, gyventojų skaičiaus augimas ir technologiniai pokyčiai veikia gamybos apimtis per tam tikrą laiką.."
   },
   {
     "id": "q_035",
@@ -997,7 +1031,8 @@
         "label": "Ats.:",
         "answer": "180"
       }
-    ]
+    ],
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: 180."
   },
   {
     "id": "q_036",
@@ -1023,7 +1058,8 @@
         "text": "consumption, investment, government purchases, and net exports."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Uždaroje ekonomikoje Y = C + I + G, todėl nacionalinis taupymas S = Y − C − G = I (privatus taupymas S_p = Y − T − C, viešasis S_g = T − G). Atsakymas: consumption, investment, and government purchases.."
   },
   {
     "id": "q_037",
@@ -1049,7 +1085,8 @@
         "text": "jų technologijos yra ne tokios modernios."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): jų darbo jėga yra per maža.."
   },
   {
     "id": "q_038",
@@ -1075,7 +1112,8 @@
         "text": "4"
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: 9."
   },
   {
     "id": "q_039",
@@ -1101,7 +1139,8 @@
         "text": "nominaliųjų ir realiųjų palūkanų normų skirtumą."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: kapitalo atsargų dalį, kuri kasmet nusidėvi.."
   },
   {
     "id": "q_040",
@@ -1127,7 +1166,8 @@
         "text": "vienam darbuotojui tenkančiai produkcijai."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Teisingas atsakymas (Ekonomikos augimas (Solow)): nusidėvėjimui.."
   },
   {
     "id": "q_041",
@@ -1153,7 +1193,8 @@
         "text": "0;n"
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: n;0."
   },
   {
     "id": "q_042",
@@ -1161,7 +1202,8 @@
     "topic": "Ekonomikos augimas (Solow)",
     "prompt": "Tarkime, gamybos funkcija yra y = k^0.5, s = 0.60, ir nusidėvėjimo norma δ = 0.10. Koks yra stabilios būklės kapitalo lygis?",
     "sourceFile": "Screenshot 2026-12-05 at 01.30.12.png",
-    "answer": "36"
+    "answer": "36",
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: 36."
   },
   {
     "id": "q_043",
@@ -1187,7 +1229,8 @@
         "text": "labiau Žemumų regione."
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): labiau Žemumų regione.."
   },
   {
     "id": "q_044",
@@ -1195,7 +1238,8 @@
     "topic": "Ekonomikos augimas (Solow)",
     "prompt": "Tarkime, kad vienam darbuotojui tenkanti produkcija yra 5, gamybos funkcija yra y = k^0.5, o visos kapitalo atsargos yra 1000. Kiokio dydžio yra darbo jėga?",
     "sourceFile": "Screenshot 2026-12-05 at 01.30.26.png",
-    "answer": "40"
+    "answer": "40",
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: 40."
   },
   {
     "id": "q_045",
@@ -1209,7 +1253,8 @@
         "label": "Ats. (%)",
         "answer": "1821.86"
       }
-    ]
+    ],
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): 1821.86."
   },
   {
     "id": "q_046",
@@ -1235,7 +1280,8 @@
         "text": "9"
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: 4."
   },
   {
     "id": "q_047",
@@ -1243,7 +1289,8 @@
     "topic": "Bendroji makroekonomika",
     "prompt": "Tarkime, kad visi, dirbantys žemę Exlande, žino, kaip naudinga investuoti į žemės drėkinimo sistemas. Žemę dirbantys asmenys gali nuspręsti neinvestuoti į šias pelningas drėkinimo sistemas tol, kol [___]",
     "sourceFile": "Screenshot 2026-12-05 at 01.30.36.png",
-    "answer": "jų žemės nuosavybės teisės nėra pilnai apsaugotos nuo ekspropriacijos"
+    "answer": "jų žemės nuosavybės teisės nėra pilnai apsaugotos nuo ekspropriacijos",
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): jų žemės nuosavybės teisės nėra pilnai apsaugotos nuo ekspropriacijos."
   },
   {
     "id": "q_048",
@@ -1257,7 +1304,8 @@
         "label": "Ats.",
         "answer": "63"
       }
-    ]
+    ],
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: 63."
   },
   {
     "id": "q_049",
@@ -1283,7 +1331,8 @@
         "text": "nepriklausomai nuo pradinio kapitalo lygio."
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: nepriklausomai nuo pradinio kapitalo lygio.."
   },
   {
     "id": "q_050",
@@ -1309,7 +1358,8 @@
         "text": "darbo jėgos aktyvumo lygį"
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: prekių ir paslaugų gamybą."
   },
   {
     "id": "q_051",
@@ -1335,7 +1385,8 @@
         "text": "ekonominis pelnas bus teigiamas."
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Solow modelyje nuostoviojoje būsenoje investicijos vienam darbuotojui lygios kapitalo nusidėvėjimui ir darbo jėgos/technologijų augimui: s·f(k*) = (δ + n + g)·k*. Auksinės taisyklės taupymo norma maksimizuoja vartojimą (MPK = δ + n + g). Atsakymas: darbuotojų realusis darbo užmokestis augs sparčiai.."
   },
   {
     "id": "q_052",
@@ -1343,7 +1394,8 @@
     "topic": "Nedarbas ir darbo rinka",
     "prompt": "Tarkime, kad kiekvieną mėnesį darbo netenka 3 proc. dirbančiųjų (s = 0,03), o 38 proc. bedarbių kiekvieną mėnesį randa darbą (f = 0,38). Tada nedarbo lygis nusistovėjusioje būsenoje (t.y. natūralus nedarbo lygis) yra: [___] %",
     "sourceFile": "Screenshot 2026-12-05 at 01.32.22.png",
-    "answer": "7.32"
+    "answer": "7.32",
+    "explanation": "Darbo jėga L = Užimtieji (E) + Bedarbiai (U). Nedarbo lygis u = (U / L) × 100%, o darbo jėgos dalyvavimo lygis = (L / Darbingo amžiaus gyventojai) × 100%. Atsakymas: 7.32."
   },
   {
     "id": "q_053",
@@ -1369,7 +1421,8 @@
         "text": "frikcinio (tekamojo) nedarbo dalis."
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): nebėra darbo jėgos dalimi.."
   },
   {
     "id": "q_054",
@@ -1395,7 +1448,8 @@
         "text": "žmonių, kurie randa darbą, skaičius yra lygus žmonių, kurie praranda darbą, skaičiui."
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): žmonių, kurie randa darbą, skaičius yra lygus žmonių, kurie praranda darbą, skaičiui.."
   },
   {
     "id": "q_055",
@@ -1403,7 +1457,8 @@
     "topic": "Nedarbas ir darbo rinka",
     "prompt": "Tarkime, kad 2 proc. dirbančiųjų kiekvieną mėnesį netenka darbo (s = 0,02), o 38 proc. bedarbių kiekvieną mėnesį randa darbą (f = 0,38). Tada nedarbo lygis nusistovėjusioje būsenoje (t.y. natūralus nedarbo lygis) yra [___] %",
     "sourceFile": "Screenshot 2026-12-05 at 01.32.31.png",
-    "answer": "5"
+    "answer": "5",
+    "explanation": "Darbo jėga L = Užimtieji (E) + Bedarbiai (U). Nedarbo lygis u = (U / L) × 100%, o darbo jėgos dalyvavimo lygis = (L / Darbingo amžiaus gyventojai) × 100%. Atsakymas: 5."
   },
   {
     "id": "q_056",
@@ -1431,7 +1486,8 @@
         ]
       ]
     },
-    "answer": "6.25"
+    "answer": "6.25",
+    "explanation": "Darbo jėga L = Užimtieji (E) + Bedarbiai (U). Nedarbo lygis u = (U / L) × 100%, o darbo jėgos dalyvavimo lygis = (L / Darbingo amžiaus gyventojai) × 100%. Atsakymas: 6.25."
   },
   {
     "id": "q_057",
@@ -1457,7 +1513,8 @@
         "text": "vidinių ir išorinių asmenų motyvų susidūrimai."
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Trumpuoju laikotarpiu Filipso kreivė rodo atvirkštinį ryšį tarp infliacijos ir nedarbo; ilguoju laikotarpiu nedarbas grįžta į natūralųjį lygį (frikcinis + struktūrinis nedarbas). Atsakymas: laikas, per kurį darbuotojai ieško darbo.."
   },
   {
     "id": "q_058",
@@ -1483,7 +1540,8 @@
         "text": "paauglių nedarbą."
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (Nedarbas ir darbo rinka): Frikcinį (tekamąjį) nedarbą.."
   },
   {
     "id": "q_059",
@@ -1511,7 +1569,8 @@
         ]
       ]
     },
-    "answer": "0.9"
+    "answer": "0.9",
+    "explanation": "Darbo jėga L = Užimtieji (E) + Bedarbiai (U). Nedarbo lygis u = (U / L) × 100%, o darbo jėgos dalyvavimo lygis = (L / Darbingo amžiaus gyventojai) × 100%. Atsakymas: 0.9."
   },
   {
     "id": "q_060",
@@ -1537,7 +1596,8 @@
         "text": "galimas darbo užmokesčio, mokamo kiekvienam darbuotojui, ir kiekvieno darbuotojo pagamintos produkcijos vienetų skaičiaus atitikimas."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Ekspansinė fiskalinė politika (↑G arba ↓T) kelia AD/IS kreivę dešinėn (didina Y ir palūkanų normą r), o ekspansinė pinigų politika kelia LM/AD dešinėn (didina Y, mažina r). Atsakymas: skatinti mažiau prižiūrimus darbuotojus išlaikyti aukštą produktyvumo lygį.."
   },
   {
     "id": "q_061",
@@ -1563,7 +1623,8 @@
         "text": "pagerinti įmonės darbo jėgos kokybę."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Ekspansinė fiskalinė politika (↑G arba ↓T) kelia AD/IS kreivę dešinėn (didina Y ir palūkanų normą r), o ekspansinė pinigų politika kelia LM/AD dešinėn (didina Y, mažina r). Atsakymas: sumažinti įmonės darbo užmokesčio sąnaudas.."
   },
   {
     "id": "q_062",
@@ -1589,7 +1650,8 @@
         "text": "kai kurie asmenys teigia esantys bedarbiai, nors darbo rimtai neieško."
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (Nedarbas ir darbo rinka): kai kurie asmenys gali norėti darbo, bet nusivylė ir nustojo jo ieškoti.."
   },
   {
     "id": "q_063",
@@ -1615,7 +1677,8 @@
         "text": "išvengti profsąjungos grėsmės."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Ekspansinė fiskalinė politika (↑G arba ↓T) kelia AD/IS kreivę dešinėn (didina Y ir palūkanų normą r), o ekspansinė pinigų politika kelia LM/AD dešinėn (didina Y, mažina r). Atsakymas: padidinti darbuotojų produktyvumą.."
   },
   {
     "id": "q_064",
@@ -1641,7 +1704,8 @@
         "text": "padidėjęs dirbančių darbuotojų skaičius ir nepasikeitęs bedarbių skaičius."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Darbo jėga L = Užimtieji (E) + Bedarbiai (U). Nedarbo lygis u = (U / L) × 100%, o darbo jėgos dalyvavimo lygis = (L / Darbingo amžiaus gyventojai) × 100%. Atsakymas: darbo jėgos padidėjimas, nesikeičiant dirbančiųjų skaičiui.."
   },
   {
     "id": "q_065",
@@ -1655,7 +1719,8 @@
         "label": "Kokio dydžio turi būti darbo susiradimo lygis, kad nedarbo lygis išliktų pastovus? (%)",
         "answer": "54"
       }
-    ]
+    ],
+    "explanation": "Darbo jėga L = Užimtieji (E) + Bedarbiai (U). Nedarbo lygis u = (U / L) × 100%, o darbo jėgos dalyvavimo lygis = (L / Darbingo amžiaus gyventojai) × 100%. Atsakymas: 54."
   },
   {
     "id": "q_066",
@@ -1681,7 +1746,8 @@
         "text": "minimalaus darbo užmokesčio įstatymai"
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Ekspansinė fiskalinė politika (↑G arba ↓T) kelia AD/IS kreivę dešinėn (didina Y ir palūkanų normą r), o ekspansinė pinigų politika kelia LM/AD dešinėn (didina Y, mažina r). Atsakymas: nedarbo draudimas."
   },
   {
     "id": "q_067",
@@ -1707,7 +1773,8 @@
         "text": "sumažėtų."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Darbo jėga L = Užimtieji (E) + Bedarbiai (U). Nedarbo lygis u = (U / L) × 100%, o darbo jėgos dalyvavimo lygis = (L / Darbingo amžiaus gyventojai) × 100%. Atsakymas: didėtų.."
   },
   {
     "id": "q_068",
@@ -1721,7 +1788,8 @@
         "label": "Kokią procentinę visų nedarbo mėnesių dalį sudaro ilgalaikiai bedarbiai? (%)",
         "answer": "88.24"
       }
-    ]
+    ],
+    "explanation": "Darbo jėga L = Užimtieji (E) + Bedarbiai (U). Nedarbo lygis u = (U / L) × 100%, o darbo jėgos dalyvavimo lygis = (L / Darbingo amžiaus gyventojai) × 100%. Atsakymas: 88.24."
   },
   {
     "id": "q_069",
@@ -1747,7 +1815,8 @@
         "text": "darbo užmokesčio nelankstumu."
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (Nedarbas ir darbo rinka): frikciniu (tekamuoju) nedarbu.."
   },
   {
     "id": "q_070",
@@ -1773,7 +1842,8 @@
         "text": "mažesnio įmonės pelno."
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Teisingas atsakymas (Bendroji paklausa ir politika): mažesnio įmonės pelno.."
   },
   {
     "id": "q_071",
@@ -1799,7 +1869,8 @@
         "text": "mažėja."
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Darbo jėga L = Užimtieji (E) + Bedarbiai (U). Nedarbo lygis u = (U / L) × 100%, o darbo jėgos dalyvavimo lygis = (L / Darbingo amžiaus gyventojai) × 100%. Atsakymas: mažėja.."
   },
   {
     "id": "q_072",
@@ -1825,7 +1896,8 @@
         "text": "įsitraukia į darbo rinką."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Darbo jėga L = Užimtieji (E) + Bedarbiai (U). Nedarbo lygis u = (U / L) × 100%, o darbo jėgos dalyvavimo lygis = (L / Darbingo amžiaus gyventojai) × 100%. Atsakymas: pasitraukia iš darbo jėgos.."
   },
   {
     "id": "q_073",
@@ -1851,7 +1923,8 @@
         "text": "2 mln. bedarbių palieka darbo jėgą"
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Darbo jėga L = Užimtieji (E) + Bedarbiai (U). Nedarbo lygis u = (U / L) × 100%, o darbo jėgos dalyvavimo lygis = (L / Darbingo amžiaus gyventojai) × 100%. Atsakymas: 2 mln. bedarbių palieka darbo jėgą."
   },
   {
     "id": "q_074",
@@ -1865,7 +1938,8 @@
         "label": "Tada nedarbo lygis nusistovėjusioje būsenoje (t.y. natūralus nedarbo lygis) yra: (%)",
         "answer": "4.26"
       }
-    ]
+    ],
+    "explanation": "Darbo jėga L = Užimtieji (E) + Bedarbiai (U). Nedarbo lygis u = (U / L) × 100%, o darbo jėgos dalyvavimo lygis = (L / Darbingo amžiaus gyventojai) × 100%. Atsakymas: 4.26."
   },
   {
     "id": "q_075",
@@ -1891,7 +1965,8 @@
         "text": "(s + f)/s."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Darbo jėga L = Užimtieji (E) + Bedarbiai (U). Nedarbo lygis u = (U / L) × 100%, o darbo jėgos dalyvavimo lygis = (L / Darbingo amžiaus gyventojai) × 100%. Atsakymas: s/(s + f).."
   },
   {
     "id": "q_076",
@@ -1917,7 +1992,8 @@
         "text": "pelno mokesčių sumažinimas"
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (Nedarbas ir darbo rinka): valstybinės perkvalifikavimo programos."
   },
   {
     "id": "q_077",
@@ -1943,7 +2019,8 @@
         "text": "skatina geriausios kvalifikacijos darbuotojus likti dirbti įmonėje."
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Ekspansinė fiskalinė politika (↑G arba ↓T) kelia AD/IS kreivę dešinėn (didina Y ir palūkanų normą r), o ekspansinė pinigų politika kelia LM/AD dešinėn (didina Y, mažina r). Atsakymas: skatina geriausios kvalifikacijos darbuotojus likti dirbti įmonėje.."
   },
   {
     "id": "q_078",
@@ -1969,7 +2046,8 @@
         "text": "sumažinti; sumažinti"
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Darbo jėga L = Užimtieji (E) + Bedarbiai (U). Nedarbo lygis u = (U / L) × 100%, o darbo jėgos dalyvavimo lygis = (L / Darbingo amžiaus gyventojai) × 100%. Atsakymas: sumažinti; padidinti."
   },
   {
     "id": "q_079",
@@ -1983,7 +2061,8 @@
         "label": "Kokio dydžio turi būti darbo susiradimo lygis, kad nedarbo lygis išliktų pastovus? (%)",
         "answer": "45"
       }
-    ]
+    ],
+    "explanation": "Darbo jėga L = Užimtieji (E) + Bedarbiai (U). Nedarbo lygis u = (U / L) × 100%, o darbo jėgos dalyvavimo lygis = (L / Darbingo amžiaus gyventojai) × 100%. Atsakymas: 45."
   },
   {
     "id": "q_080",
@@ -2009,7 +2088,8 @@
         "text": "frikcinis (tekamasis)"
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Teisingas atsakymas (Nedarbas ir darbo rinka): frikcinis (tekamasis)."
   },
   {
     "id": "q_081",
@@ -2035,7 +2115,8 @@
         "text": "visi darbai yra vienodi."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Teisingas atsakymas (Nedarbas ir darbo rinka): darbuotojų ir darbo vietų suderinimas užtrunka.."
   },
   {
     "id": "q_082",
@@ -2061,7 +2142,8 @@
         "text": "ekonominė nelygybė."
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (Nedarbas ir darbo rinka): dosnios bedarbio pašalpos.."
   },
   {
     "id": "q_083",
@@ -2087,7 +2169,8 @@
         "text": "bedarbių skaičius"
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): bedarbių skaičius."
   },
   {
     "id": "q_084",
@@ -2113,7 +2196,8 @@
         "text": "minimalus darbo užmokestis artimiausiu metu bus padidintas."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Trumpuoju laikotarpiu Filipso kreivė rodo atvirkštinį ryšį tarp infliacijos ir nedarbo; ilguoju laikotarpiu nedarbas grįžta į natūralųjį lygį (frikcinis + struktūrinis nedarbas). Atsakymas: realusis darbo užmokestis viršija rinkos pusiausvyros lygį.."
   },
   {
     "id": "q_085",
@@ -2146,7 +2230,8 @@
         "label": "Atsakymas",
         "answer": "64"
       }
-    ]
+    ],
+    "explanation": "Darbo jėga L = Užimtieji (E) + Bedarbiai (U). Nedarbo lygis u = (U / L) × 100%, o darbo jėgos dalyvavimo lygis = (L / Darbingo amžiaus gyventojai) × 100%. Atsakymas: Atsakymas = 64."
   },
   {
     "id": "q_086",
@@ -2172,7 +2257,8 @@
         "text": "Dauguma nedarbo laikotarpių yra ilgi."
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (Nedarbas ir darbo rinka): Didžiąją dalį nedarbo laiko sudaro ilgalaikiai bedarbiai.."
   },
   {
     "id": "q_087",
@@ -2201,7 +2287,8 @@
           "neturės įtakos"
         ]
       }
-    ]
+    ],
+    "explanation": "Ekspansinė fiskalinė politika (↑G arba ↓T) kelia AD/IS kreivę dešinėn (didina Y ir palūkanų normą r), o ekspansinė pinigų politika kelia LM/AD dešinėn (didina Y, mažina r). Atsakymas: Kaip tai paveiks taupymą = sumažės, ir pusiausvyros palūkanų normą ? = padidės."
   },
   {
     "id": "q_088",
@@ -2214,7 +2301,8 @@
         "label": "Obligacijų rinkos leidžia įmonėms vykdyti tokias veiklas:",
         "answer": "skolinto kapitalo finansavimas."
       }
-    ]
+    ],
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): Obligacijų rinkos leidžia įmonėms vykdyti tokias veiklas: = skolinto kapitalo finansavimas.."
   },
   {
     "id": "q_089",
@@ -2244,7 +2332,8 @@
         "text": "dividendai"
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): įsipareigojimų nevykdymo tikimybė."
   },
   {
     "id": "q_090",
@@ -2278,7 +2367,8 @@
         "text": "Akcijos vertė grindžiama būsimų dividendų mokėjimų dabartine verte ir galutine pardavimo kaina."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): Diversifikacija negali pašalinti idiosinkrazinės (nesisteminės ) rizikos, kuri yra susijusi su konkrečiomis įmonėmis.."
   },
   {
     "id": "q_091",
@@ -2308,7 +2398,8 @@
         "text": "rodo, kad vyriausybė išlaidauja taupiai."
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Uždaroje ekonomikoje Y = C + I + G, todėl nacionalinis taupymas S = Y − C − G = I (privatus taupymas S_p = Y − T − C, viešasis S_g = T − G). Atsakymas: valstybės santaupų mažėjimas.."
   },
   {
     "id": "q_092",
@@ -2329,7 +2420,8 @@
         "label": "6. Kiek pinigų gausite po 6 metų jei palūkanos bus skaičiuojamos kas dieną ?",
         "answer": "8898.63"
       }
-    ]
+    ],
+    "explanation": "Sudėtinių palūkanų formulė: FV = PV · (1 + r / m)^(m · t), kur m – priskaičiavimo dažnumas per metus (1 = kasmet, 2 = kas pusę metų, 4 = kas ketvirtį, 12 = kas mėnesį). Atsakymas: 1. Kiek pinigų gausite po 6 metų ? = 8857.23, 2. Kiek pinigų gausite po 6 metų jei palūkanos bus skaičiuojamos kas pusę metų ? = 8877.69, 6. Kiek pinigų gausite po 6 metų jei palūkanos bus skaičiuojamos kas dieną ? = 8898.63."
   },
   {
     "id": "q_093",
@@ -2342,7 +2434,8 @@
         "label": "Ats. (€)",
         "answer": "3960468"
       }
-    ]
+    ],
+    "explanation": "Teisingas atsakymas (Bendroji paklausa ir politika): Ats. (€) = 3960468."
   },
   {
     "id": "q_094",
@@ -2355,7 +2448,8 @@
         "label": "1. Kiek pinigų gausite po 5 metų ?",
         "answer": "6955.64"
       }
-    ]
+    ],
+    "explanation": "Sudėtinių palūkanų formulė: FV = PV · (1 + r / m)^(m · t), kur m – priskaičiavimo dažnumas per metus (1 = kasmet, 2 = kas pusę metų, 4 = kas ketvirtį, 12 = kas mėnesį). Atsakymas: 1. Kiek pinigų gausite po 5 metų ? = 6955.64."
   },
   {
     "id": "q_095",
@@ -2380,7 +2474,8 @@
         "label": "6. Kiek pinigų gausite po 7 metų jei palūkanos bus skaičiuojamos kas dieną ?",
         "answer": "7938.66"
       }
-    ]
+    ],
+    "explanation": "Sudėtinių palūkanų formulė: FV = PV · (1 + r / m)^(m · t), kur m – priskaičiavimo dažnumas per metus (1 = kasmet, 2 = kas pusę metų, 4 = kas ketvirtį, 12 = kas mėnesį). Atsakymas: 1. Kiek pinigų gausite po 7 metų ? = 7895.59, 2. Kiek pinigų gausite po 7 metų jei palūkanos bus skaičiuojamos kas pusę metų ? = 7916.87, 4. Kiek pinigų gausite po 7 metų jei palūkanos bus skaičiuojamos kas mėnesį ? = 7935.08, 6. Kiek pinigų gausite po 7 metų jei palūkanos bus skaičiuojamos kas dieną ? = 7938.66."
   },
   {
     "id": "q_096",
@@ -2393,7 +2488,8 @@
         "label": "Vyraujančios palūkanų normos padidėjimas",
         "answer": "sumažina būsimų investicijų grąžos dabartinę vertę ir sumažina investicijas."
       }
-    ]
+    ],
+    "explanation": "Teisingas atsakymas (Bendroji paklausa ir politika): Vyraujančios palūkanų normos padidėjimas = sumažina būsimų investicijų grąžos dabartinę vertę ir sumažina investicijas.."
   },
   {
     "id": "q_097",
@@ -2418,7 +2514,8 @@
         "label": "4.Kiek pinigų padėjte į banką, jei palūkanos bus skaičiuojamos kas dieną ?",
         "answer": "16789.24"
       }
-    ]
+    ],
+    "explanation": "Sudėtinių palūkanų formulė: FV = PV · (1 + r / m)^(m · t), kur m – priskaičiavimo dažnumas per metus (1 = kasmet, 2 = kas pusę metų, 4 = kas ketvirtį, 12 = kas mėnesį). Atsakymas: 1. Kiek pinigų padėjte į banką ? = 16825.30, 2. Kiek pinigų padėjte į banką, jei palūkanos buvo skaičiuojamos kas pusę metų ? = 16807.36, 3. Kiek pinigų padėjte į banką, jei palūkanos bus skaičiuojamos kas mėnesį ? = 16792.20, 4.Kiek pinigų padėjte į banką, jei palūkanos bus skaičiuojamos kas dieną ? = 16789.24."
   },
   {
     "id": "q_098",
@@ -2431,7 +2528,8 @@
         "label": "Kiek pinigų gausite po 35 metų ?",
         "answer": "67993.48"
       }
-    ]
+    ],
+    "explanation": "Sudėtinių palūkanų formulė: FV = PV · (1 + r / m)^(m · t), kur m – priskaičiavimo dažnumas per metus (1 = kasmet, 2 = kas pusę metų, 4 = kas ketvirtį, 12 = kas mėnesį). Atsakymas: Kiek pinigų gausite po 35 metų ? = 67993.48."
   },
   {
     "id": "q_099",
@@ -2444,7 +2542,8 @@
         "label": "1. Kiek pinigų padėjte į banką ?",
         "answer": "246223.97"
       }
-    ]
+    ],
+    "explanation": "Sudėtinių palūkanų formulė: FV = PV · (1 + r / m)^(m · t), kur m – priskaičiavimo dažnumas per metus (1 = kasmet, 2 = kas pusę metų, 4 = kas ketvirtį, 12 = kas mėnesį). Atsakymas: 1. Kiek pinigų padėjte į banką ? = 246223.97."
   },
   {
     "id": "q_100",
@@ -2461,7 +2560,8 @@
         "label": "ir pusiausvyros palūkanų normą",
         "answer": "padidės"
       }
-    ]
+    ],
+    "explanation": "Ekspansinė fiskalinė politika (↑G arba ↓T) kelia AD/IS kreivę dešinėn (didina Y ir palūkanų normą r), o ekspansinė pinigų politika kelia LM/AD dešinėn (didina Y, mažina r). Atsakymas: Kaip tai paveiks investicijas = padidės, ir pusiausvyros palūkanų normą = padidės."
   },
   {
     "id": "q_101",
@@ -2487,7 +2587,8 @@
         "text": "nuosavo kapitalo finansavimas."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Teisingas atsakymas (Bendroji paklausa ir politika): išstūmimo efektas."
   },
   {
     "id": "q_102",
@@ -2516,7 +2617,8 @@
           "neturės įtakos"
         ]
       }
-    ]
+    ],
+    "explanation": "Teisingas atsakymas (Finansai ir palūkanos): Kaip tai paveiks investicijas = sumažės, ir pusiausvyros palūkanų normą ? = padidės."
   },
   {
     "id": "q_103",
@@ -2550,7 +2652,8 @@
         "text": "BVP - vartojimo išlaidos + valstybės pirkimai."
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): privačios santaupos + valstybės santaupos.."
   },
   {
     "id": "q_104",
@@ -2575,7 +2678,8 @@
         "label": "6. Kiek pinigų gausite po 25 metų jei palūkanos bus skaičiuojamos kas dieną ?",
         "answer": "15400.02"
       }
-    ]
+    ],
+    "explanation": "Sudėtinių palūkanų formulė: FV = PV · (1 + r / m)^(m · t), kur m – priskaičiavimo dažnumas per metus (1 = kasmet, 2 = kas pusę metų, 4 = kas ketvirtį, 12 = kas mėnesį). Atsakymas: 1. Kiek pinigų gausite po 25 metų ? = 15027.17, 2. Kiek pinigų gausite po 25 metų jei palūkanos bus skaičiuojamos kas pusę metų ? = 15210.23, 4. Kiek pinigų gausite po 25 metų jei palūkanos bus skaičiuojamos kas mėnesį ? = 15368.71, 6. Kiek pinigų gausite po 25 metų jei palūkanos bus skaičiuojamos kas dieną ? = 15400.02."
   },
   {
     "id": "q_105",
@@ -2588,7 +2692,8 @@
         "label": "Ar buvo verta investuoti 1000 € ?",
         "answer": "Taip"
       }
-    ]
+    ],
+    "explanation": "Dabartinė vertė PV = Σ CF_t / (1 + r)^t, o grynoji dabartinė vertė NPV = PV − pradinė investicija. Investuoti verta, kai NPV > 0 (t. y. PV viršija pradinę kainą). Atsakymas: Ar buvo verta investuoti 1000 € ? = Taip."
   },
   {
     "id": "q_106",
@@ -2601,7 +2706,8 @@
         "label": "Ar buvo verta investuoti 1000 € ?",
         "answer": "Ne"
       }
-    ]
+    ],
+    "explanation": "Dabartinė vertė PV = Σ CF_t / (1 + r)^t, o grynoji dabartinė vertė NPV = PV − pradinė investicija. Investuoti verta, kai NPV > 0 (t. y. PV viršija pradinę kainą). Atsakymas: Ar buvo verta investuoti 1000 € ? = Ne."
   },
   {
     "id": "q_107",
@@ -2627,7 +2733,8 @@
         "text": "didėja, o investicijos auga."
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (Bendroji paklausa ir politika): mažėja, o investicijos didėja.."
   },
   {
     "id": "q_108",
@@ -2640,7 +2747,8 @@
         "label": "1. Kiek pinigų padėjote į banką ?",
         "answer": "168253.05"
       }
-    ]
+    ],
+    "explanation": "Sudėtinių palūkanų formulė: FV = PV · (1 + r / m)^(m · t), kur m – priskaičiavimo dažnumas per metus (1 = kasmet, 2 = kas pusę metų, 4 = kas ketvirtį, 12 = kas mėnesį). Atsakymas: 1. Kiek pinigų padėjote į banką ? = 168253.05."
   },
   {
     "id": "q_109",
@@ -2665,7 +2773,8 @@
         "label": "4.Kiek pinigų padėjote į banką, jei palūkanos bus skaičiuojamos kas dieną ?",
         "answer": "26607.70"
       }
-    ]
+    ],
+    "explanation": "Sudėtinių palūkanų formulė: FV = PV · (1 + r / m)^(m · t), kur m – priskaičiavimo dažnumas per metus (1 = kasmet, 2 = kas pusę metų, 4 = kas ketvirtį, 12 = kas mėnesį). Atsakymas: 1. Kiek pinigų padėjote į banką ? = 26639.14, 2. Kiek pinigų padėjote į banką, jei palūkanos buvo skaičiuojamos kas pusę metų ? = 26623.48, 3. Kiek pinigų padėjote į banką, jei palūkanos bus skaičiuojamos kas mėnesį ? = 26610.27, 4.Kiek pinigų padėjote į banką, jei palūkanos bus skaičiuojamos kas dieną ? = 26607.70."
   },
   {
     "id": "q_110",
@@ -2682,7 +2791,8 @@
         "label": "Ar buvo verta investuoti 600 € ?",
         "answer": "Taip"
       }
-    ]
+    ],
+    "explanation": "Dabartinė vertė PV = Σ CF_t / (1 + r)^t, o grynoji dabartinė vertė NPV = PV − pradinė investicija. Investuoti verta, kai NPV > 0 (t. y. PV viršija pradinę kainą). Atsakymas: Kokia yra šios investicijos grynoji vertė? = 117.43, Ar buvo verta investuoti 600 € ? = Taip."
   },
   {
     "id": "q_111",
@@ -2724,7 +2834,8 @@
         "text": "skolinamų lėšų paklausą į dešinę ir sumažina realiąją palūkanų normą."
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): skolinamų lėšų pasiūlą į dešinę ir sumažina realiąją palūkanų normą.."
   },
   {
     "id": "q_112",
@@ -2750,7 +2861,8 @@
         "text": "Biudžeto deficito didinimas."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Uždaroje ekonomikoje Y = C + I + G, todėl nacionalinis taupymas S = Y − C − G = I (privatus taupymas S_p = Y − T − C, viešasis S_g = T − G). Atsakymas: Investicijų mokesčių kreditas.."
   },
   {
     "id": "q_113",
@@ -2772,7 +2884,8 @@
         "text": "naudingumas, kurį jie prarastų pralaimėję 50 € statymą, viršytų naudingumą, kurį jie gautų laimėję 50 € statymą."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): visi šie atsakymai yra teisingi.."
   },
   {
     "id": "q_114",
@@ -2785,7 +2898,8 @@
         "label": "Kiek pinigų gausite po 3 metų ?",
         "answer": "11611.27"
       }
-    ]
+    ],
+    "explanation": "Sudėtinių palūkanų formulė: FV = PV · (1 + r / m)^(m · t), kur m – priskaičiavimo dažnumas per metus (1 = kasmet, 2 = kas pusę metų, 4 = kas ketvirtį, 12 = kas mėnesį). Atsakymas: Kiek pinigų gausite po 3 metų ? = 11611.27."
   },
   {
     "id": "q_115",
@@ -2827,7 +2941,8 @@
         "text": "MOkesčių atidėjimas"
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): Įmonės akcijos.."
   },
   {
     "id": "q_116",
@@ -2840,7 +2955,8 @@
         "label": "1. Kiek pinigų padėjote į banką ?",
         "answer": "24622.40"
       }
-    ]
+    ],
+    "explanation": "Sudėtinių palūkanų formulė: FV = PV · (1 + r / m)^(m · t), kur m – priskaičiavimo dažnumas per metus (1 = kasmet, 2 = kas pusę metų, 4 = kas ketvirtį, 12 = kas mėnesį). Atsakymas: 1. Kiek pinigų padėjote į banką ? = 24622.40."
   },
   {
     "id": "q_117",
@@ -2857,7 +2973,8 @@
         "label": "ir pusiausvyros palūkanų normą",
         "answer": "padidės"
       }
-    ]
+    ],
+    "explanation": "Teisingas atsakymas (Bendroji paklausa ir politika): Kaip tai paveiks investicijas = Sumažės, ir pusiausvyros palūkanų normą = padidės."
   },
   {
     "id": "q_118",
@@ -2870,7 +2987,8 @@
         "label": "1. Kiek pinigų gausite po 7 metų ?",
         "answer": "7895.59"
       }
-    ]
+    ],
+    "explanation": "Sudėtinių palūkanų formulė: FV = PV · (1 + r / m)^(m · t), kur m – priskaičiavimo dažnumas per metus (1 = kasmet, 2 = kas pusę metų, 4 = kas ketvirtį, 12 = kas mėnesį). Atsakymas: 1. Kiek pinigų gausite po 7 metų ? = 7895.59."
   },
   {
     "id": "q_119",
@@ -2883,7 +3001,8 @@
         "label": "Kiek pinigų gausite po 25 metų ?",
         "answer": "41670.59"
       }
-    ]
+    ],
+    "explanation": "Sudėtinių palūkanų formulė: FV = PV · (1 + r / m)^(m · t), kur m – priskaičiavimo dažnumas per metus (1 = kasmet, 2 = kas pusę metų, 4 = kas ketvirtį, 12 = kas mėnesį). Atsakymas: Kiek pinigų gausite po 25 metų ? = 41670.59."
   },
   {
     "id": "q_120",
@@ -2909,7 +3028,8 @@
         "text": "didina būsimų investicijų dabartinę vertę ir mažina investicijas."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Bendroji paklausa ir politika): didina būsimų investicijų grąžos dabartinę vertę ir didina investicijas.."
   },
   {
     "id": "q_121",
@@ -2926,7 +3046,8 @@
         "label": "Ar buvo verta investuoti 800 € ?",
         "answer": "Ne"
       }
-    ]
+    ],
+    "explanation": "Dabartinė vertė PV = Σ CF_t / (1 + r)^t, o grynoji dabartinė vertė NPV = PV − pradinė investicija. Investuoti verta, kai NPV > 0 (t. y. PV viršija pradinę kainą). Atsakymas: Kokia yra šios investicijos grynoji vertė? = -60.62, Ar buvo verta investuoti 800 € ? = Ne."
   },
   {
     "id": "q_122",
@@ -2952,7 +3073,8 @@
         "text": "trumpalaikės palūkanų normos, kuriomis ekonomikos komerciniai bankai skolina ir skolinasi vieni iš kitų, sumažės, o centrinis bankas gali sumažinti likvidumo tiekimą bankams."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Pinigų multiplikatorius m = 1 / rr (arba (1+cr)/(rr+cr)). Centrinis bankas didina pinigų pasiūlą pirkdamas obligacijas, mažindamas privalomųjų rezervų normą arba bazinę palūkanų normą. Atsakymas: trumpalaikės palūkanų normos, kuriomis komerciniai bankai skolina ir skolinasi vieni iš kitų, padidės, o centrinis bankas gali padidinti likvidumo tiekimą bankams.."
   },
   {
     "id": "q_123",
@@ -2982,7 +3104,8 @@
         "text": "Monetarinė politika"
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): Makroprudencinė politika.."
   },
   {
     "id": "q_124",
@@ -3008,7 +3131,8 @@
         "text": "apribos bankų skolinimą, sumažindamas refinansavimo normą."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Pinigų multiplikatorius m = 1 / rr (arba (1+cr)/(rr+cr)). Centrinis bankas didina pinigų pasiūlą pirkdamas obligacijas, mažindamas privalomųjų rezervų normą arba bazinę palūkanų normą. Atsakymas: apribos bankų skolinimą, padidindamas refinansavimo normą.."
   },
   {
     "id": "q_125",
@@ -3034,7 +3158,8 @@
         "text": "Nė vienas iš šių atsakymų;"
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): Vyriausybės su centriniais bankais, kurie emituoja per daug pinigų;."
   },
   {
     "id": "q_126",
@@ -3060,7 +3185,8 @@
         "text": "prekybos deficitu."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): paskolomis.."
   },
   {
     "id": "q_127",
@@ -3090,7 +3216,8 @@
         "text": "auksinės monetos"
       }
     ],
-    "correctIndex": 4
+    "correctIndex": 4,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): auksinės monetos."
   },
   {
     "id": "q_128",
@@ -3116,7 +3243,8 @@
         "text": "Jungtinėje Karalystėje refinansavimo norma žinoma kaip repo norma."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): Jei centrinis bankas padidina refinansavimo normą, komerciniai bankai bandys padidinti skolinimą.."
   },
   {
     "id": "q_129",
@@ -3142,7 +3270,8 @@
         "text": "apskaitos vienetas ir vertės matas"
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Trys pagrindinės pinigų funkcijos: mainų priemonė (atsiskaitymams), apskaitos vienetas (kainų ir skolų matavimui) ir vertės saugykla (perkamosios galios perkėlimui į ateitį). Atsakymas: apskaitos vienetas ir vertės matas."
   },
   {
     "id": "q_130",
@@ -3168,7 +3297,8 @@
         "text": "gryni pinigai"
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): gryni pinigai ir indėliai iki pareikalavimo."
   },
   {
     "id": "q_131",
@@ -3194,7 +3324,8 @@
         "text": "grynų pinigų"
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): ilgalaikių vyriausybės obligacijų."
   },
   {
     "id": "q_132",
@@ -3220,7 +3351,8 @@
         "text": "didės, o pinigų pasiūla mažės."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): sumažės ir pinigų pasiūla sumažės.."
   },
   {
     "id": "q_133",
@@ -3246,7 +3378,8 @@
         "text": "atviros rinkos operacijos"
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): tarpbankinė palūkanų norma."
   },
   {
     "id": "q_134",
@@ -3276,7 +3409,8 @@
         "text": "infliacija."
       }
     ],
-    "correctIndex": 4
+    "correctIndex": 4,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): infliacija.."
   },
   {
     "id": "q_135",
@@ -3302,7 +3436,8 @@
         "text": "infliacijos lygis."
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): pinigų apyvartumo greitis."
   },
   {
     "id": "q_136",
@@ -3328,7 +3463,8 @@
         "text": "laikant klientų indėlius bankų seifuose"
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): priimant indėlius ir teikiant paskolas."
   },
   {
     "id": "q_137",
@@ -3362,7 +3498,8 @@
         "text": "12"
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): 3."
   },
   {
     "id": "q_138",
@@ -3392,7 +3529,8 @@
         "text": "Tai situacija, kai bankai turi daugiau indėlių, negu yra paklausa paskoloms"
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Pinigų multiplikatorius m = 1 / rr (arba (1+cr)/(rr+cr)). Centrinis bankas didina pinigų pasiūlą pirkdamas obligacijas, mažindamas privalomųjų rezervų normą arba bazinę palūkanų normą. Atsakymas: Tai lėšų suma, kurią bankai laiko kaip atsargas ir kuri viršija privalomųjų atsargų reikalavimą.."
   },
   {
     "id": "q_139",
@@ -3418,7 +3556,8 @@
         "text": "vertės saugykla."
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Trys pagrindinės pinigų funkcijos: mainų priemonė (atsiskaitymams), apskaitos vienetas (kainų ir skolų matavimui) ir vertės saugykla (perkamosios galios perkėlimui į ateitį). Atsakymas: vertės saugykla.."
   },
   {
     "id": "q_140",
@@ -3444,7 +3583,8 @@
         "text": "hiperinfliacijos sąlygomis pagrindinis mokestinių pajamų šaltinis dažnai yra pinigų spausdinimas."
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): kylant kainų lygiui, realioji visuomenės turimų pinigų vertė mažėja.."
   },
   {
     "id": "q_141",
@@ -3470,7 +3610,8 @@
         "text": "laukiama ; pagrindine (core)"
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): laukiama; faktine."
   },
   {
     "id": "q_142",
@@ -3496,7 +3637,8 @@
         "text": "likvidumo ir kapitalo"
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): turto ir įsipareigojimų.."
   },
   {
     "id": "q_143",
@@ -3522,7 +3664,8 @@
         "text": "nominalias vertes, pakoreguotas pagal dabartinę pinigų pasiūlą."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): vertę tam tikrų bazinių metų kainomis.."
   },
   {
     "id": "q_144",
@@ -3560,7 +3703,8 @@
         "text": "pinigų apyvartumo greitis yra pastovus."
       }
     ],
-    "correctIndex": 6
+    "correctIndex": 6,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): pinigų apyvartumo greitis yra pastovus.."
   },
   {
     "id": "q_145",
@@ -3594,7 +3738,8 @@
         "text": "monetos ir popieriniai banknotai."
       }
     ],
-    "correctIndex": 5
+    "correctIndex": 5,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): monetos ir popieriniai banknotai.."
   },
   {
     "id": "q_146",
@@ -3620,7 +3765,8 @@
         "text": "M pokičiui minus Y pokyčiui plius pinigų apyvartumo greičio pokyčiui."
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): M pokičiui minus Y pokyčiui plius pinigų apyvartumo greičio pokyčiui.."
   },
   {
     "id": "q_147",
@@ -3646,7 +3792,8 @@
         "text": "padidės realioji palūkanų norma."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Pagal pinigų kiekio teoriją (M·V = P·Y), kai V pastovus, infliacija π = ΔM/M − ΔY/Y. Pagal Fišerio lygtį nominalioji palūkanų norma i = r + π. Atsakymas: padidės nominalioji palūkanų norma.."
   },
   {
     "id": "q_148",
@@ -3676,7 +3823,8 @@
         "text": "monetos, valiuta ir pareikalavimo indėliai."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): atviros rinkos operacijos, privalomieji atsargų reikalavimai ir nuolatinės skolinimo ir indėlių galimybės, nustatant refinansavimo normą."
   },
   {
     "id": "q_149",
@@ -3702,7 +3850,8 @@
         "text": "nominaliosios pajamos padidėja maždaug 3 proc."
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): nominaliosios pajamos padidėja maždaug 3 proc.."
   },
   {
     "id": "q_150",
@@ -3728,7 +3877,8 @@
         "text": "mažėjant pajamoms didėja."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): išlieka pastovus.."
   },
   {
     "id": "q_151",
@@ -3754,7 +3904,8 @@
         "text": "senjoražas"
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): senjoražas."
   },
   {
     "id": "q_152",
@@ -3784,7 +3935,8 @@
         "text": "10 %"
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): didėjantis."
   },
   {
     "id": "q_153",
@@ -3814,7 +3966,8 @@
         "text": "iš vyriausybės į įmonėms."
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): iš kreditorių/skolintojų - skolininkams.."
   },
   {
     "id": "q_154",
@@ -3822,7 +3975,8 @@
     "topic": "Pinigai ir infliacija",
     "prompt": "Tarkime, kad V yra pastovus, M auga 4 % per metus, Y auga 2 % per metus, o r = 3.\nRaskite i (nominalioji palūkanų norma)",
     "sourceFile": "Screenshot 2026-12-05 at 19.20.40.png",
-    "answer": "5"
+    "answer": "5",
+    "explanation": "Pagal pinigų kiekio teoriją (M·V = P·Y), kai V pastovus, infliacija π = ΔM/M − ΔY/Y. Pagal Fišerio lygtį nominalioji palūkanų norma i = r + π. Atsakymas: 5."
   },
   {
     "id": "q_155",
@@ -3830,7 +3984,8 @@
     "topic": "Pinigai ir infliacija",
     "prompt": "Tarkime, kad V yra pastovus, M auga 4 % per metus, Y auga 2 % per metus, o r = 1. Tarkime, kad Y auga 3 % per metus. Raskite Δπ",
     "sourceFile": "Screenshot 2026-12-05 at 19.20.50.png",
-    "answer": "-1"
+    "answer": "-1",
+    "explanation": "Pagal pinigų kiekio teoriją (M·V = P·Y), kai V pastovus, infliacija π = ΔM/M − ΔY/Y. Pagal Fišerio lygtį nominalioji palūkanų norma i = r + π. Atsakymas: -1."
   },
   {
     "id": "q_156",
@@ -3856,7 +4011,8 @@
         "text": "increase as real income increases."
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): increase as real income increases.."
   },
   {
     "id": "q_157",
@@ -3882,7 +4038,8 @@
         "text": "nominali; maža"
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Pagal pinigų kiekio teoriją (M·V = P·Y), kai V pastovus, infliacija π = ΔM/M − ΔY/Y. Pagal Fišerio lygtį nominalioji palūkanų norma i = r + π. Atsakymas: nominali; didelė."
   },
   {
     "id": "q_158",
@@ -3916,7 +4073,8 @@
         "text": "ECB palūkanų norma už priimamus indėlius"
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): nominali palūkanų norma.."
   },
   {
     "id": "q_159",
@@ -3942,7 +4100,8 @@
         "text": "nė vienas iš šių atsakymų"
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): pinigų vertė sumažėja perpus.."
   },
   {
     "id": "q_160",
@@ -3969,7 +4128,8 @@
         ]
       ]
     },
-    "answer": "-1"
+    "answer": "-1",
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): -1."
   },
   {
     "id": "q_161",
@@ -3995,7 +4155,8 @@
         "text": "nuo dabartinės ir laukiamos būsimos pinigų pasiūlos."
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Pagal pinigų kiekio teoriją (M·V = P·Y), kai V pastovus, infliacija π = ΔM/M − ΔY/Y. Pagal Fišerio lygtį nominalioji palūkanų norma i = r + π. Atsakymas: nuo dabartinės ir laukiamos būsimos pinigų pasiūlos.."
   },
   {
     "id": "q_162",
@@ -4021,7 +4182,8 @@
         "text": "kainų lygis"
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): pinigų greitis."
   },
   {
     "id": "q_163",
@@ -4043,7 +4205,8 @@
         "text": "yra tas pats, kas pinigų sandorių greitis.\nis the same thing as the transactions velocity of money."
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): apibrėžiamas tapatybe MV = PY.\nis defined in the identity MV = PY.."
   },
   {
     "id": "q_164",
@@ -4069,7 +4232,8 @@
         "text": "padidėja dvigubai."
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): padidėja dvigubai.."
   },
   {
     "id": "q_165",
@@ -4095,7 +4259,8 @@
         "text": "mažas; dažnai"
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): nedidelis; retai."
   },
   {
     "id": "q_166",
@@ -4121,7 +4286,8 @@
         "text": "meniu kaštais"
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Ekspansinė fiskalinė politika (↑G arba ↓T) kelia AD/IS kreivę dešinėn (didina Y ir palūkanų normą r), o ekspansinė pinigų politika kelia LM/AD dešinėn (didina Y, mažina r). Atsakymas: batų nudėvėjimo kaštais (shoeleather costs).."
   },
   {
     "id": "q_167",
@@ -4159,7 +4325,8 @@
         "text": "ECB"
       }
     ],
-    "correctIndex": 6
+    "correctIndex": 6,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): ECB."
   },
   {
     "id": "q_168",
@@ -4185,7 +4352,8 @@
         "text": "Realusis BVP auga 9 proc., o infliacija - 2 proc."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): Realusis BVP auga 2 proc., o infliacija - 5 proc.."
   },
   {
     "id": "q_169",
@@ -4211,7 +4379,8 @@
         "text": "realiai palūkanų normai"
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): kainų lygiui."
   },
   {
     "id": "q_170",
@@ -4257,7 +4426,8 @@
         "text": "padidėja 2 proc."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): padidėja 1 proc.."
   },
   {
     "id": "q_171",
@@ -4287,7 +4457,8 @@
         "text": "Komerciniai bankai perka ir parduoda vyriausybės vertybinius popierius viešai rinkoje."
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Pinigų multiplikatorius m = 1 / rr (arba (1+cr)/(rr+cr)). Centrinis bankas didina pinigų pasiūlą pirkdamas obligacijas, mažindamas privalomųjų rezervų normą arba bazinę palūkanų normą. Atsakymas: Centrinis bankas parduoda turimus iždo vekselius ir obligacijas.."
   },
   {
     "id": "q_172",
@@ -4321,7 +4492,8 @@
         "text": "biudžeto deficitas"
       }
     ],
-    "correctIndex": 1
+    "correctIndex": 1,
+    "explanation": "Teisingas atsakymas (Bendroji paklausa ir politika): infliacijos dydis."
   },
   {
     "id": "q_173",
@@ -4347,7 +4519,8 @@
         "text": "sumažės ir nominalioji palūkanų norma, ir dabartinis kainų lygis."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Pinigų multiplikatorius m = 1 / rr (arba (1+cr)/(rr+cr)). Centrinis bankas didina pinigų pasiūlą pirkdamas obligacijas, mažindamas privalomųjų rezervų normą arba bazinę palūkanų normą. Atsakymas: padidės ir nominalioji palūkanų norma, ir dabartinis kainų lygis.."
   },
   {
     "id": "q_174",
@@ -4381,7 +4554,8 @@
         "text": "mainų priemonė."
       }
     ],
-    "correctIndex": 5
+    "correctIndex": 5,
+    "explanation": "Trys pagrindinės pinigų funkcijos: mainų priemonė (atsiskaitymams), apskaitos vienetas (kainų ir skolų matavimui) ir vertės saugykla (perkamosios galios perkėlimui į ateitį). Atsakymas: mainų priemonė.."
   },
   {
     "id": "q_175",
@@ -4407,7 +4581,8 @@
         "text": "nominalią palūkanų normą"
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Pagal pinigų kiekio teoriją (M·V = P·Y), kai V pastovus, infliacija π = ΔM/M − ΔY/Y. Pagal Fišerio lygtį nominalioji palūkanų norma i = r + π. Atsakymas: nominalią palūkanų normą."
   },
   {
     "id": "q_176",
@@ -4433,7 +4608,8 @@
         "text": "aukšta; žema"
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): aukšta; žema."
   },
   {
     "id": "q_177",
@@ -4459,7 +4635,8 @@
         "text": "30"
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): 6."
   },
   {
     "id": "q_178",
@@ -4489,7 +4666,8 @@
         "text": "nesisteminė"
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): likvidumo."
   },
   {
     "id": "q_179",
@@ -4515,7 +4693,8 @@
         "text": "M pokyčiui atėmus Y pokytį."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): M pokičiui minus Y pokyčiui plius pinigų apyvartumo greičio pokyčiui."
   },
   {
     "id": "q_180",
@@ -4541,7 +4720,8 @@
         "text": "Y padidėjo, o M ir V buvo pastovūs."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Teisingas atsakymas (Bendroji paklausa ir politika): V padidėjo, o M ir Y buvo pastovūs.."
   },
   {
     "id": "q_181",
@@ -4567,7 +4747,8 @@
         "text": "mažas; dažnai"
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): nedidelis; retai."
   },
   {
     "id": "q_182",
@@ -4581,7 +4762,8 @@
         "label": "Ats",
         "answer": "5"
       }
-    ]
+    ],
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): 5."
   },
   {
     "id": "q_183",
@@ -4607,7 +4789,8 @@
         "text": "greičiau nei bendras kainų lygis."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): proporcingai bendro kainų lygio padidėjimui.."
   },
   {
     "id": "q_184",
@@ -4633,7 +4816,8 @@
         "text": "skirtumas tarp nominaliųjų ir realiųjų palūkanų normų tampa mažesnis."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): mažėja turimų pinigų realioji vertė.."
   },
   {
     "id": "q_185",
@@ -4660,7 +4844,8 @@
         ]
       ]
     },
-    "answer": "0"
+    "answer": "0",
+    "explanation": "Teisingas atsakymas (Bendroji paklausa ir politika): 0."
   },
   {
     "id": "q_186",
@@ -4686,7 +4871,8 @@
         "text": "didėja pinigų paklausa."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Teisingas atsakymas (Bendroji makroekonomika): mažėja pinigų paklausa.."
   },
   {
     "id": "q_187",
@@ -4716,7 +4902,8 @@
         "text": "nesisteminė"
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): likvidumo."
   },
   {
     "id": "q_188",
@@ -4742,7 +4929,8 @@
         "text": "pinigų suma, išreikšta prekių ir paslaugų kiekiu, kurį galima už ją įsigyti.\namount of money expressed in terms of the quantity of goods and services it can purchase."
       }
     ],
-    "correctIndex": 3
+    "correctIndex": 3,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): pinigų suma, išreikšta prekių ir paslaugų kiekiu, kurį galima už ją įsigyti.\namount of money expressed in terms of the quantity of goods and services it can purchase.."
   },
   {
     "id": "q_189",
@@ -4768,7 +4956,8 @@
         "text": "be exogenous."
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): increase as real income increases.."
   },
   {
     "id": "q_190",
@@ -4794,7 +4983,8 @@
         "text": "pinigų pasiūla; apyvartumo greitis"
       }
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "explanation": "Realusis BVP skaičiuojamas dauginant einamųjų metų kiekius iš bazinių metų kainų (pastoviomis kainomis), todėl atspindi tikrąjį gamybos apimties pokytį. Atsakymas: ekonomikos gamybiniai pajėgumai; pinigų pasiūla.."
   },
   {
     "id": "q_191",
@@ -4820,6 +5010,7 @@
         "text": "tikėtinai būsimai infliacijai."
       }
     ],
-    "correctIndex": 2
+    "correctIndex": 2,
+    "explanation": "Teisingas atsakymas (Pinigai ir infliacija): dabartinei pinigų pasiūlai.."
   }
 ]

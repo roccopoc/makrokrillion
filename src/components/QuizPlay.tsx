@@ -62,7 +62,7 @@ export const QuizPlay: React.FC<QuizPlayProps> = ({
     }
   }, [index, current, timerSeconds, questions.length]);
 
-  // Countdown timer (disabled when timerSeconds is 0)
+  // Countdown timer
   useEffect(() => {
     if (timerSeconds <= 0 || revealed) return;
     if (timeLeft <= 0) {
@@ -206,10 +206,6 @@ export const QuizPlay: React.FC<QuizPlayProps> = ({
           gap: '12px',
           marginBottom: '10px',
           flexWrap: 'wrap',
-          padding: '10px 12px',
-          background: 'rgba(7, 19, 32, 0.72)',
-          border: '1px solid rgba(56, 217, 245, 0.18)',
-          backdropFilter: 'blur(6px)',
         }}
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
@@ -482,13 +478,12 @@ export const QuizPlay: React.FC<QuizPlayProps> = ({
               minWidth: '220px',
               padding: '14px 16px',
               background: '#071320',
-              border: `1.5px solid ${
-                revealed
-                  ? lastCorrect
-                    ? 'var(--emerald)'
-                    : 'var(--pink)'
-                  : 'var(--cyan)'
-              }`,
+              border: `1.5px solid ${revealed
+                ? lastCorrect
+                  ? 'var(--emerald)'
+                  : 'var(--pink)'
+                : 'var(--cyan)'
+                }`,
               color: '#ffffff',
               fontSize: '15px',
               outline: 'none',
@@ -533,8 +528,8 @@ export const QuizPlay: React.FC<QuizPlayProps> = ({
                     fieldOk === true
                       ? 'var(--emerald)'
                       : fieldOk === false
-                      ? 'var(--pink)'
-                      : 'rgba(138, 164, 184, 0.28)',
+                        ? 'var(--pink)'
+                        : 'rgba(138, 164, 184, 0.28)',
                 }}
               >
                 <span style={{ fontSize: '13.5px', color: 'var(--text-main)', flex: '1 1 240px' }}>
