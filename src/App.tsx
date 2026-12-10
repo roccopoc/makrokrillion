@@ -209,7 +209,17 @@ export function App() {
           {/* Top OS Navbar (Win98/XP mix): shows only @p.ocius + icons */}
           <header className="os-taskbar">
             <div className="os-taskbar-left">
-              <span className="os-start-btn" aria-hidden="true">⊞</span>
+              <button
+                className="os-start-btn"
+                type="button"
+                onClick={() => {
+                  sound.click();
+                  setView('desktop');
+                }}
+                title="Home"
+              >
+                ⊞
+              </button>
               <span className="os-ig-tag">@p.ocius</span>
             </div>
             <div className="os-taskbar-right">
@@ -250,7 +260,7 @@ export function App() {
             {view === 'desktop' && (
               <section className="os-window os-window-main">
                 <div className="os-titlebar">
-                  <span className="os-titlebar-text">p.ocius — operational system</span>
+                  <span className="os-titlebar-text">p.ocius</span>
                   <div className="os-titlebar-controls">
                     <button className="os-titlebar-btn" type="button" aria-label="Minimize">_</button>
                     <button className="os-titlebar-btn" type="button" aria-label="Maximize">□</button>
@@ -259,8 +269,8 @@ export function App() {
                 </div>
                 <div className="os-window-body">
                   <p className="os-kicker">WELCOME</p>
-                  <h1 className="os-hero-title">operational system</h1>
-                  <p className="os-subtitle">personal workspace of <span className="os-mono">@p.ocius</span></p>
+                  <h1 className="os-hero-title">@p.ocius</h1>
+                  <p className="os-subtitle">desktop</p>
 
                   <div className="os-desktop-icons">
                     <button className="os-desktop-item" onClick={() => { sound.click(); setView('quiz-home'); }} type="button">
@@ -275,10 +285,6 @@ export function App() {
                       <span className="os-desktop-item-icon"><LinkedInIcon /></span>
                       <span className="os-desktop-item-label">LinkedIn</span>
                     </a>
-                  </div>
-
-                  <div className="os-hint">
-                    Tip: click <b>Krillion / Quiz</b> to open the quiz app.
                   </div>
                 </div>
               </section>
