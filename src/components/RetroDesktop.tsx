@@ -6,7 +6,7 @@ interface RetroDesktopProps {
   onLockSite?: () => void;
 }
 
-type OpenWindowId = 'my-computer' | 'about-txt' | 'recycle-bin';
+type OpenWindowId = 'my-computer' | 'recycle-bin';
 
 /* Crisp retro pixel-styled SVG icons */
 const IconMyComputer = () => (
@@ -29,16 +29,7 @@ const IconQuizApp = () => (
   </svg>
 );
 
-const IconNotepad = () => (
-  <svg width="36" height="36" viewBox="0 0 24 24" style={{ imageRendering: 'pixelated' }}>
-    <rect x="4" y="2" width="16" height="20" fill="#ffffff" stroke="#000" strokeWidth="1" />
-    <rect x="4" y="2" width="16" height="4" fill="#3a7bd5" />
-    <rect x="7" y="9" width="10" height="1.5" fill="#444" />
-    <rect x="7" y="12" width="8" height="1.5" fill="#444" />
-    <rect x="7" y="15" width="10" height="1.5" fill="#444" />
-    <rect x="7" y="18" width="6" height="1.5" fill="#444" />
-  </svg>
-);
+
 
 const IconGitHub = () => (
   <svg width="36" height="36" viewBox="0 0 24 24">
@@ -169,19 +160,7 @@ export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onLockSi
           <span className="xp-shortcut-label">Makro_Quiz.exe</span>
         </button>
 
-        <button
-          type="button"
-          className={`xp-shortcut ${selectedIcon === 'about' ? 'selected' : ''}`}
-          onClick={() => {
-            setSelectedIcon('about');
-            openWindow('about-txt');
-          }}
-        >
-          <span className="xp-shortcut-icon">
-            <IconNotepad />
-          </span>
-          <span className="xp-shortcut-label">About_Me.txt</span>
-        </button>
+
 
         <a
           className={`xp-shortcut ${selectedIcon === 'github' ? 'selected' : ''}`}
@@ -347,53 +326,7 @@ export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onLockSi
         </section>
       )}
 
-      {/* About_Me.txt Notepad Window */}
-      {openWindows.includes('about-txt') && (
-        <section
-          className={`xp-window xp-window-notepad ${
-            activeWindow === 'about-txt' ? 'is-active' : ''
-          }`}
-          onClick={(e) => {
-            e.stopPropagation();
-            setActiveWindow('about-txt');
-          }}
-        >
-          <div className="xp-titlebar">
-            <div className="xp-titlebar-left">
-              <span>About_Me.txt — Notepad</span>
-            </div>
-            <div className="xp-titlebar-controls">
-              <button
-                type="button"
-                className="xp-win-btn xp-win-close"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  closeWindow('about-txt');
-                }}
-                aria-label="Close Notepad"
-              >
-                ×
-              </button>
-            </div>
-          </div>
-          <div className="xp-notepad-body">
-            <pre className="xp-notepad-text">{`ROKAS POCIUS (@p.ocius)
-Freelance Software & Web Developer
-==================================
 
-I design and build fast, minimal web applications,
-interactive tools, and custom automation workflows.
-
-Stack:
-- Frontend: React, TypeScript, Vite, Next.js
-- Backend:  Node.js, Python, REST/GraphQL, Firebase
-- Design:   Pixel-crisp retro & minimal interfaces
-
-Open for freelance projects & collaborations.
-Ping me on IG (@p.ocius) or LinkedIn.`}</pre>
-          </div>
-        </section>
-      )}
 
       {/* Recycle Bin Window */}
       {openWindows.includes('recycle-bin') && (
@@ -445,7 +378,7 @@ Ping me on IG (@p.ocius) or LinkedIn.`}</pre>
             <div className="xp-start-avatar">RP</div>
             <div>
               <div className="xp-start-name">Rokas Pocius</div>
-              <div className="xp-start-role">Freelance Developer</div>
+              <div className="xp-start-role">@p.ocius</div>
             </div>
           </div>
 
@@ -504,20 +437,6 @@ Ping me on IG (@p.ocius) or LinkedIn.`}</pre>
               >
                 My Computer
               </button>
-              <button
-                type="button"
-                className="xp-start-right-link"
-                onClick={() => openWindow('about-txt')}
-              >
-                About_Me.txt
-              </button>
-              <button
-                type="button"
-                className="xp-start-right-link"
-                onClick={() => openWindow('recycle-bin')}
-              >
-                Recycle Bin
-              </button>
             </div>
           </div>
 
@@ -561,11 +480,7 @@ Ping me on IG (@p.ocius) or LinkedIn.`}</pre>
         <div className="xp-taskbar-tasks">
           {openWindows.map((wId) => {
             const label =
-              wId === 'my-computer'
-                ? 'My Computer'
-                : wId === 'about-txt'
-                ? 'About_Me.txt'
-                : 'Recycle Bin';
+              wId === 'my-computer' ? 'My Computer' : 'Recycle Bin';
             return (
               <button
                 key={wId}
