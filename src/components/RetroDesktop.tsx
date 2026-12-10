@@ -1,12 +1,13 @@
 import React, { useEffect, useState } from 'react';
 import { sound } from '../utils/sound';
+import { MLFundWindow } from './MLFundWindow';
 
 interface RetroDesktopProps {
   onOpenQuiz: () => void;
   onLockSite?: () => void;
 }
 
-type OpenWindowId = 'my-computer' | 'recycle-bin';
+type OpenWindowId = 'my-computer' | 'recycle-bin' | 'ml-fund';
 
 /* Crisp retro pixel-styled SVG icons */
 const IconMyComputer = () => (
@@ -77,6 +78,15 @@ const IconRecycleBin = () => (
     <rect x="9" y="9" width="1.5" height="9" fill="#5b7a99" />
     <rect x="11.5" y="9" width="1.5" height="9" fill="#5b7a99" />
     <rect x="14" y="9" width="1.5" height="9" fill="#5b7a99" />
+  </svg>
+);
+
+const IconMLQuant = () => (
+  <svg width="36" height="36" viewBox="0 0 24 24" style={{ imageRendering: 'pixelated' }}>
+    <rect x="2" y="2" width="20" height="20" fill="#091d2c" stroke="#34d399" strokeWidth="1.4" />
+    <rect x="5" y="14" width="3" height="5" fill="#38d9f5" />
+    <rect x="10" y="10" width="3" height="9" fill="#34d399" />
+    <rect x="15" y="6" width="3" height="13" fill="#fbbf24" />
   </svg>
 );
 
@@ -158,6 +168,20 @@ export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onLockSi
             <ShortcutBadge />
           </span>
           <span className="xp-shortcut-label">Makro_Quiz.exe</span>
+        </button>
+
+        <button
+          type="button"
+          className={`xp-shortcut ${selectedIcon === 'ml-fund' ? 'selected' : ''}`}
+          onClick={() => {
+            setSelectedIcon('ml-fund');
+            openWindow('ml-fund');
+          }}
+        >
+          <span className="xp-shortcut-icon">
+            <IconMLQuant />
+          </span>
+          <span className="xp-shortcut-label">NNC_Quant_ML.exe</span>
         </button>
 
 
@@ -289,6 +313,18 @@ export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onLockSi
                     <div className="xp-drive-meta">191 Qs · Interactive Study Tool</div>
                   </div>
                 </button>
+
+                <button
+                  type="button"
+                  className="xp-drive-item"
+                  onClick={() => openWindow('ml-fund')}
+                >
+                  <IconMLQuant />
+                  <div>
+                    <div className="xp-drive-name">NNC_Quant_ML.exe</div>
+                    <div className="xp-drive-meta">Live ML Portfolio &amp; Signals</div>
+                  </div>
+                </button>
               </div>
 
               <div className="xp-section-title" style={{ marginTop: '14px' }}>
@@ -371,6 +407,15 @@ export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onLockSi
         </section>
       )}
 
+      {/* NNC Quant ML Dashboard Window */}
+      {openWindows.includes('ml-fund') && (
+        <MLFundWindow
+          isActive={activeWindow === 'ml-fund'}
+          onFocus={() => setActiveWindow('ml-fund')}
+          onClose={() => closeWindow('ml-fund')}
+        />
+      )}
+
       {/* Windows XP Start Menu Popup */}
       {startOpen && (
         <div className="xp-start-menu" onClick={(e) => e.stopPropagation()}>
@@ -389,6 +434,17 @@ export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onLockSi
                 <div>
                   <div className="xp-start-item-title">Makro_Quiz.exe</div>
                   <div className="xp-start-item-sub">191 Qs · Macroeconomics</div>
+                </div>
+              </button>
+              <button
+                type="button"
+                className="xp-start-item"
+                onClick={() => openWindow('ml-fund')}
+              >
+                <IconMLQuant />
+                <div>
+                  <div className="xp-start-item-title">NNC_Quant_ML.exe</div>
+                  <div className="xp-start-item-sub">Live Quant ML Fund</div>
                 </div>
               </button>
               <a
@@ -480,7 +536,11 @@ export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onLockSi
         <div className="xp-taskbar-tasks">
           {openWindows.map((wId) => {
             const label =
-              wId === 'my-computer' ? 'My Computer' : 'Recycle Bin';
+              wId === 'my-computer'
+                ? 'My Computer'
+                : wId === 'ml-fund'
+                ? 'NNC_Quant_ML.exe'
+                : 'Recycle Bin';
             return (
               <button
                 key={wId}
