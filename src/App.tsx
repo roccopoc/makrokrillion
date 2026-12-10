@@ -167,37 +167,10 @@ export function App() {
 
   return (
     <div className="os-root">
-      <div
-        className="font-mono"
-        style={{
-          position: 'fixed',
-          top: 0,
-          left: 0,
-          right: 0,
-          zIndex: 60,
-          background: 'rgba(7, 19, 32, 0.94)',
-          borderBottom: '1px solid rgba(56, 217, 245, 0.28)',
-          color: 'var(--text-main)',
-          fontSize: '11px',
-          letterSpacing: '0.04em',
-          textAlign: 'center',
-          padding: '7px 12px',
-        }}
-      >
-        parasykit i ig{' '}
-        <a
-          href="https://instagram.com/p.ocius"
-          target="_blank"
-          rel="noreferrer"
-          style={{ color: 'var(--cyan)', textDecoration: 'none', fontWeight: 700 }}
-        >
-          @p.ocius
-        </a>{' '}
-        jei iskils problemu
-      </div>
+
 
       {view === 'desktop' && (
-        <div style={{ paddingTop: '30px' }}>
+        <div>
           <GstaadPixelBackdrop />
           <RetroDesktop
             onOpenQuiz={() => setView('quiz-home')}
@@ -207,7 +180,7 @@ export function App() {
       )}
 
       {view !== 'desktop' && (
-        <div className="os-quiz-layer" style={{ paddingTop: '30px' }}>
+        <div className="os-quiz-layer">
           <KrillionBackdrop
             depthProgress={view === 'quiz-home' ? 0 : 1}
             depthMeters={view === 'quiz-home' ? 0 : depthMeters}
