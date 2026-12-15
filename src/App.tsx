@@ -6,6 +6,7 @@ import { sound } from './utils/sound';
 import { KrillionBackdrop } from './components/KrillionBackdrop';
 import { GstaadPixelBackdrop } from './components/GstaadPixelBackdrop';
 import { RetroDesktop } from './components/RetroDesktop';
+import { KetArcadeGame } from './components/KetArcadeGame';
 import { HomeScreen } from './components/HomeScreen';
 import { QuizPlay } from './components/QuizPlay';
 import { ResultsScreen } from './components/ResultsScreen';
@@ -15,7 +16,7 @@ import './app-os.css';
 
 const QUESTIONS = rawQuestions as QuizQuestion[];
 
-type View = 'desktop' | 'quiz-home' | 'play' | 'results';
+type View = 'desktop' | 'quiz-home' | 'play' | 'results' | 'ket-arcade';
 
 const STORAGE_KEYS = {
   dives: 'makro_dive_count',
@@ -174,12 +175,17 @@ export function App() {
           <GstaadPixelBackdrop />
           <RetroDesktop
             onOpenQuiz={() => setView('quiz-home')}
+            onOpenKet={() => setView('ket-arcade')}
             onLockSite={() => {}}
           />
         </div>
       )}
 
-      {view !== 'desktop' && (
+      {view === 'ket-arcade' && (
+        <KetArcadeGame onBackToDesktop={() => setView('desktop')} />
+      )}
+
+      {view !== 'desktop' && view !== 'ket-arcade' && (
         <div className="os-quiz-layer">
           <KrillionBackdrop
             depthProgress={view === 'quiz-home' ? 0 : 1}

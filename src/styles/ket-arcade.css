@@ -1,0 +1,274 @@
+/* 8-Bit Arcade Pixel-Art Theme for KET Traffic Rules Exam */
+.ket-arcade-root {
+  position: relative;
+  min-height: 100vh;
+  background-color: #0e1024;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(0, 229, 255, 0.08) 0%, transparent 45%),
+    radial-gradient(circle at 80% 75%, rgba(255, 59, 107, 0.08) 0%, transparent 45%),
+    linear-gradient(#1a1d3a 1px, transparent 1px),
+    linear-gradient(90deg, #1a1d3a 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 24px 24px, 24px 24px;
+  color: #f8fafc;
+  font-family: 'Space Mono', monospace;
+  padding: 46px 16px 36px;
+}
+
+.ket-container {
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ket-pixel-title {
+  font-family: 'Press Start 2P', 'Silkscreen', monospace;
+  color: #ffd93d;
+  text-shadow:
+    3px 3px 0 #ff3b6b,
+    -2px -2px 0 #00e5ff;
+  letter-spacing: 0.06em;
+  line-height: 1.35;
+}
+
+.ket-hud {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: #171a36;
+  border: 3px solid #00e5ff;
+  box-shadow: 4px 4px 0 #000000;
+  padding: 10px 14px;
+}
+
+.ket-hud-stats {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ket-stat-pill {
+  padding: 4px 8px;
+  background: #0e1024;
+  border: 2px solid #334155;
+}
+
+.ket-road-strip {
+  position: relative;
+  height: 36px;
+  background: #232742;
+  border: 3px solid #ffd93d;
+  box-shadow: 4px 4px 0 #000000;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.ket-road-dashes {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 3px;
+  transform: translateY(-50%);
+  background: repeating-linear-gradient(
+    90deg,
+    #ffd93d 0px,
+    #ffd93d 14px,
+    transparent 14px,
+    transparent 28px
+  );
+  opacity: 0.65;
+}
+
+.ket-road-car {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  transition: left 350ms cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 2;
+}
+
+.ket-road-flag {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  z-index: 2;
+}
+
+.ket-card {
+  background: #171a36;
+  border: 3px solid #a855f7;
+  box-shadow: 5px 5px 0 #000000;
+  padding: 18px 20px;
+}
+
+.ket-question-text {
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(16px, 2.2vw, 19px);
+  font-weight: 600;
+  line-height: 1.45;
+  color: #ffffff;
+  margin: 0;
+}
+
+.ket-image-frame {
+  margin-top: 14px;
+  background: #0b0d1e;
+  border: 3px solid #00e5ff;
+  padding: 6px;
+  display: flex;
+  justify-content: center;
+}
+
+.ket-image-frame img {
+  max-width: 100%;
+  max-height: 340px;
+  object-fit: contain;
+  display: block;
+}
+
+.ket-options-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ket-option-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  text-align: left;
+  padding: 13px 15px;
+  background: #171a36;
+  border: 3px solid #334155;
+  box-shadow: 4px 4px 0 #000000;
+  color: #f1f5f9;
+  font-family: 'Inter', sans-serif;
+  font-size: 14.5px;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: transform 90ms ease, border-color 120ms ease, background 120ms ease;
+}
+
+.ket-option-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  border-color: #00e5ff;
+  background: #1e2347;
+}
+
+.ket-option-btn.selected {
+  border-color: #ffd93d;
+  background: #252952;
+}
+
+.ket-option-btn.correct {
+  border-color: #2ee66b;
+  background: rgba(46, 230, 107, 0.16);
+}
+
+.ket-option-btn.wrong {
+  border-color: #ff3b6b;
+  background: rgba(255, 59, 107, 0.16);
+}
+
+.ket-option-btn.missed {
+  border-color: #2ee66b;
+  border-style: dashed;
+  background: rgba(46, 230, 107, 0.08);
+}
+
+.ket-checkbox-box {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #0e1024;
+  border: 2px solid currentColor;
+  font-family: 'Silkscreen', monospace;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.ket-btn {
+  font-family: 'Silkscreen', monospace;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 11px 18px;
+  background: #ffd93d;
+  color: #0e1024;
+  border: 3px solid #000000;
+  box-shadow: 4px 4px 0 #000000;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: transform 80ms ease;
+}
+
+.ket-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  background: #ffe36b;
+}
+
+.ket-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #000000;
+}
+
+.ket-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ket-btn-cyan {
+  background: #00e5ff;
+  color: #0e1024;
+}
+
+.ket-btn-cyan:hover:not(:disabled) {
+  background: #5eeeff;
+}
+
+.ket-btn-pink {
+  background: #ff3b6b;
+  color: #ffffff;
+}
+
+.ket-btn-pink:hover:not(:disabled) {
+  background: #ff6188;
+}
+
+.ket-btn-dark {
+  background: #171a36;
+  color: #00e5ff;
+  border: 2px solid #00e5ff;
+  box-shadow: 3px 3px 0 #000000;
+}
+
+.ket-btn-dark:hover:not(:disabled) {
+  background: #232852;
+}
+
+.ket-feedback-box {
+  background: #171a36;
+  border: 3px solid #2ee66b;
+  box-shadow: 4px 4px 0 #000000;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ket-feedback-box.is-wrong {
+  border-color: #ff3b6b;
+}

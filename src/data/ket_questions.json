@@ -1,0 +1,462 @@
+[
+  {
+    "id": "ket_001",
+    "prompt": "Transporto priemonės vairuotojui draudžiama:",
+    "options": [
+      "Staigiai stabdyti, jeigu tai nebūtina eismo saugumui",
+      "Viršyti leistiną didžiausią greitį, kuris nurodytas transporto priemonės techninėje charakteristikoje",
+      "Važiuoti be reikalo pernelyg lėtai, trukdant normalų kitų transporto priemonių eismą",
+      "Viršyti greitį, kuris nurodytas transporto priemonės skiriamajame ženkle"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Pagal KET, vairuotojui draudžiama staigiai stabdyti (jei tai nebūtina eismo saugumui), važiuoti be reikalo pernelyg lėtai ir trukdyti kitiems, taip pat viršyti transporto priemonės techninėje charakteristikoje ar skiriamajame ženkle nurodytą didžiausią leistiną greitį."
+  },
+  {
+    "id": "ket_002",
+    "prompt": "Nuo ko priklauso pavaros pasirinkimas, stabdant varikliu stačioje nuokalnėje?",
+    "options": [
+      "Kuo statesnė nuokalnė, tuo aukštesnė pavara",
+      "Pavaros pasirinkimas įtakos neturi",
+      "Kuo statesnė nuokalnė, tuo žemesnė pavara",
+      "Nuo stovėjimo stabdžio efektyvumo"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Stabdant varikliu stačioje nuokalnėje, kuo nuokalnė statesnė, tuo žemesnę pavarą reikia įjungti, nes žemesnė pavara užtikrina didesnį stabdymo varikliu efektyvumą."
+  },
+  {
+    "id": "ket_003",
+    "prompt": "Už sankryžos ketinate sustoti dešiniajame važiuojamosios dalies krašte. Kuriuo metu įjungsite dešinio posūkio signalą?",
+    "options": [
+      "Iš anksto prieš įvažiuojant į važiuojamųjų kelio dalių sankirtą, kad laiku įspėtumėte kitus eismo dalyvius apie sustojimą",
+      "Prieš sustojimą posūkio signalo rodymas nėra privalomas",
+      "Posūkio signalo įjungimo pradžia nėra svarbi, kadangi sankryžoje draudžiama pasukti į dešinę",
+      "Tik įvažiavę į važiuojamųjų kelio dalių sankirtą"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Kad nesuklaidintumėte kitų eismo dalyvių, ketindami sustoti iškart už sankryžos dešinio posūkio signalą turite įjungti tik įvažiavę į važiuojamųjų kelio dalių sankirtą.",
+    "image": "/ket-images/ket_003.jpg"
+  },
+  {
+    "id": "ket_004",
+    "prompt": "Jei pajudant iš vietos praslysta varantieji ratai:",
+    "options": [
+      "Sprogs nepraslydusi padanga",
+      "Praslydusi padanga sprogs",
+      "Bus sukeltas bereikalingas triukšmas",
+      "Padidės aplinkos tarša"
+    ],
+    "correctIndices": [
+      2,
+      3
+    ],
+    "explanation": "Praslystant varantiesiems ratams pajudant iš vietos, dėvisi padangos, sukeliamas bereikalingas triukšmas ir padidėja aplinkos tarša."
+  },
+  {
+    "id": "ket_005",
+    "prompt": "Jūs važiuojate „3“ automobiliu. Kam privalote duoti kelią?",
+    "options": [
+      "„2“ automobiliui",
+      "„1“ automobiliui",
+      "Turiu pirmumo teisę",
+      "Raudonam automobiliui"
+    ],
+    "correctIndices": [
+      0,
+      1
+    ],
+    "explanation": "Lygiareikšmių kelių sankryžoje „3“ automobilis privalo duoti kelią iš dešinės atvažiuojančiam „2“ automobiliui (dešinės rankos taisyklė), o sukdamas į kairę – ir priešpriešiais važiuojančiam „1“ automobiliui.",
+    "image": "/ket-images/ket_005.jpg"
+  },
+  {
+    "id": "ket_006",
+    "prompt": "Transporto priemonę su dygliuotomis padangomis eksploatuoti draudžiama:",
+    "options": [
+      "Nuo balandžio 10 d. iki spalio 31 d.",
+      "Esant sausai asfaltbetonio dangai",
+      "Nuo lapkričio 10 d. iki kovo 31 d.",
+      "Tik gruodžio – vasario mėnesiais"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Pagal KET, transporto priemones su dygliuotomis padangomis draudžiama eksploatuoti nuo balandžio 10 d. iki spalio 31 d."
+  },
+  {
+    "id": "ket_007",
+    "prompt": "Kam privalo duoti kelią motociklininkas? ('2' automobilyje įjungtas mėlynos spalvos švyturėlis ir specialus garso signalas)",
+    "options": [
+      "Niekam",
+      "'1' automobiliui",
+      "Autobusui",
+      "'2' automobiliui"
+    ],
+    "correctIndices": [
+      1,
+      3
+    ],
+    "explanation": "Motociklininkas privalo duoti kelią specialiajam automobiliui („2“) su įjungtais mėlynos spalvos švyturėliais ir specialiuoju garso signalu, taip pat „1“ automobiliui.",
+    "image": "/ket-images/ket_007.jpg"
+  },
+  {
+    "id": "ket_008",
+    "prompt": "Prieš pradėdamas važiuoti, prieš persirikiuodamas ar kitaip keisdamas važiavimo kryptį, vairuotojas privalo:",
+    "options": [
+      "Įjungti avarinę šviesos signalizaciją",
+      "Įsitikinti ar saugu pradėti manevrą",
+      "Įjungti posūkio signalą",
+      "Duoti kelią kitiems eismo dalyviams"
+    ],
+    "correctIndices": [
+      1,
+      2,
+      3
+    ],
+    "explanation": "Pagal KET, prieš pradėdamas važiuoti, persirikiuodamas ar kitaip keisdamas važiavimo kryptį, vairuotojas privalo įsitikinti, kad tai daryti saugu, duoti kelią kitiems eismo dalyviams ir įjungti posūkio signalą."
+  },
+  {
+    "id": "ket_009",
+    "prompt": "Reguliuojamose sankryžose lenkti:",
+    "options": [
+      "Leidžiama",
+      "Leidžiama jei lenkiamos transporto priemonės greitis ne didesnis kaip 30 km/h",
+      "Leidžiama keliuose, kuriuose yra pastatyti kelio ženklai „Pagrindinis kelias“",
+      "Draudžiama"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Pagal KET, reguliuojamose sankryžose lenkti draudžiama.",
+    "image": "/ket-images/ket_009.jpg"
+  },
+  {
+    "id": "ket_010",
+    "prompt": "Ką žymi kelių horizontaliojo ženklinimo siaura ištisinė linija?",
+    "options": [
+      "Transporto priemonių stovėjimo vietų ribas",
+      "Eismo juostų kraštus",
+      "Eismo juostas sankryžoje",
+      "Važiuojamosios dalies kraštus automagistralėse"
+    ],
+    "correctIndices": [
+      0,
+      1
+    ],
+    "explanation": "Kelių horizontaliojo ženklinimo siaura ištisinė linija žymi eismo juostų kraštus (ribas) bei transporto priemonių stovėjimo vietų ribas, o važiuojamosios dalies kraštus automagistralėse žymi plati ištisinė linija."
+  },
+  {
+    "id": "ket_011",
+    "prompt": "Vairuotojui, turinčiam B kategorijos vairuotojo pažymėjimą, leidžiama vairuoti:",
+    "options": [
+      "Lengvąjį automobilį",
+      "Motociklą",
+      "Galingąjį keturratį",
+      "Mopedą"
+    ],
+    "correctIndices": [
+      0,
+      3
+    ],
+    "explanation": "Turint B kategorijos vairuotojo pažymėjimą leidžiama vairuoti lengvuosius automobilius (B kategorija) bei mopedus (AM kategorija suteikiama automatiškai su bet kuria kita kategorija)."
+  },
+  {
+    "id": "ket_012",
+    "prompt": "Reguliuotojo rankos nuleistos. Sankryžoje įjungtas raudonas šviesoforo signalas. Ar leidžiama važiuoti tiesiai?",
+    "options": [
+      "Leidžiama tik jei reguliuotojas duoda įspėjamąjį signalą švilpuku",
+      "Leidžiama",
+      "Leidžiama tik įsijungus žaliam šviesoforo signalui",
+      "Draudžiama"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Reguliuotojo signalai yra viršesni už šviesoforo signalus. Kai reguliuotojas stovi šonu ir jo rankos nuleistos, iš kairės ir dešinės pusių leidžiama važiuoti tiesiai ir sukti į dešinę.",
+    "image": "/ket-images/ket_012.jpg"
+  },
+  {
+    "id": "ket_013",
+    "prompt": "Sankryžoje ketinate sukti į kairę. Šioje situacijoje:",
+    "options": [
+      "Geltonas automobilis privalo praleisti mane",
+      "Praleisiu geltoną automobilį",
+      "Sankryžą pravažiuosiu pirma(s)",
+      "Praleisiu motociklą"
+    ],
+    "correctIndices": [
+      0,
+      3
+    ],
+    "explanation": "Važiuojate pagrindiniu keliu, todėl iš šalutinio kelio išvažiuojantis geltonas automobilis privalo jus praleisti. Tačiau sukdamas į kairę privalote praleisti priešpriešiais pagrindiniu keliu važiuojantį motociklą.",
+    "image": "/ket-images/ket_013.jpg"
+  },
+  {
+    "id": "ket_014",
+    "prompt": "Kokiu didžiausiu greičiu kovo mėnesį leidžiama važiuoti automagistralėse krovininiais automobiliais, kurių didžiausioji leidžiamoji masė ne didesnė kaip 3,5 tonos?",
+    "options": [
+      "110 km/h",
+      "100 km/h",
+      "130 km/h",
+      "90 km/h"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Automagistralėse krovininiais automobiliais, kurių didžiausioji leidžiamoji masė ne didesnė kaip 3,5 t, nuo lapkričio 1 d. iki kovo 31 d. leidžiama važiuoti ne didesniu kaip 110 km/h greičiu."
+  },
+  {
+    "id": "ket_015",
+    "prompt": "Baltas mirksintis šviesoforo signalas geležinkelio pervažoje:",
+    "options": [
+      "Leidžia eismą įsitikinus, kad prie pervažos neartėja bėginė transporto priemonė",
+      "Įspėja, kad šviesoforo signalai pasikeis",
+      "Draudžia eismą",
+      "Įspėja, prie pervažos artėja bėginė transporto priemonė, kurią privaloma praleisti"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Baltas mirksintis šviesoforo signalas geležinkelio pervažoje leidžia eismą tik įsitikinus, kad prie pervažos neartėja bėginė transporto priemonė."
+  },
+  {
+    "id": "ket_016",
+    "prompt": "Kurio automobilio vairuotojas privalo duoti kelią?",
+    "options": [
+      "Abiem automobiliams važiuoti draudžiama",
+      "'1' automobiliui apsisukti draudžiama",
+      "'2' automobilio vairuotojas",
+      "'1' automobilio vairuotojas"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "1-asis automobilis važiuoja pagrindiniu keliu (apsisukimas leidžiamas), o 2-asis automobilis įvažiuoja iš šalutinio kelio (stovi ženklas „Duoti kelią“), todėl 2-ojo automobilio vairuotojas privalo duoti kelią.",
+    "image": "/ket-images/ket_016.jpg"
+  },
+  {
+    "id": "ket_017",
+    "prompt": "Kuris kelio ženklas nurodo priešpriešinio eismo pirmenybę?",
+    "options": [
+      "'2'",
+      "'3'",
+      "Nei vienas",
+      "'1'"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "1-asis kelio ženklas yra „Priešpriešinio eismo pirmenybė“ (draudžiama įvažiuoti į siaurą kelio ruožą, jei tai apsunkintų priešpriešinį eismą). 3-iasis ženklas nurodo jūsų pirmenybę priešpriešinio eismo atžvilgiu.",
+    "image": "/ket-images/ket_017.jpg"
+  },
+  {
+    "id": "ket_018",
+    "prompt": "Kuris manevras yra pavojingas, vežant didelių gabaritų krovinius ant lengvojo automobilio stogo?",
+    "options": [
+      "Staigus greitėjimas",
+      "Staigus vairo pasukimas",
+      "Nei vienas iš išvardytų",
+      "Staigus stabdymas"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Vežant didelių gabaritų krovinius ant automobilio stogo pakyla svorio centras ir padidėja krovinio pasislinkimo ar automobilio apvirtimo rizika, todėl pavojingi visi staigūs manevrai: greitėjimas, stabdymas ir vairo pasukimas.",
+    "image": "/ket-images/ket_018.jpg"
+  },
+  {
+    "id": "ket_019",
+    "prompt": "Kuris automobilis privalo duoti kelią?",
+    "options": [
+      "Baltas automobilis, nes mirksi geltonas šviesoforo signalas",
+      "Mėlynas automobilis, nes įvažiuoja iš šalutinio kelio",
+      "Baltas automobilis, nes važiuoja pagrindiniu keliu",
+      "Baltas automobilis, nes suka į kairę"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Mirksint geltonam šviesoforo signalui sankryža yra nereguliuojama ir reikia vadovautis pirmumo ženklais. Mėlynas automobilis įvažiuoja iš šalutinio kelio, todėl privalo duoti kelią pagrindiniu keliu važiuojančiam baltam automobiliui.",
+    "image": "/ket-images/ket_019.jpg"
+  },
+  {
+    "id": "ket_020",
+    "prompt": "Šie kelio ženklai leidžia važiuoti lengvuoju automobiliu:",
+    "options": [
+      "Į kairę",
+      "Tiesiai",
+      "Apsisukti",
+      "Į dešinę"
+    ],
+    "correctIndices": [
+      1,
+      2,
+      3
+    ],
+    "explanation": "Draudžiamasis ženklas „Motorinių transporto priemonių eismas draudžiamas“ su papildoma lentele „Galiojimo zona į kairę“ draudžia važiuoti į kairę, todėl lengvuoju automobiliu leidžiama važiuoti tiesiai, į dešinę ir apsisukti.",
+    "image": "/ket-images/ket_020.jpg"
+  },
+  {
+    "id": "ket_021",
+    "prompt": "Ar leidžiama dviratį motociklą vairuoti vairuotojui, turinčiam pažymėjimą, patvirtinantį teisę vairuoti tik B kategorijos transporto priemones?",
+    "options": [
+      "Leidžiama",
+      "Leidžiama jei motociklo variklio galia ne didesnė kaip 35 kW",
+      "Leidžiama jei motociklo variklio darbinis tūris ne didesnis kaip 125 kub. cm",
+      "Neleidžiama"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Turint tik B kategorijos vairuotojo pažymėjimą, vairuoti dviračio motociklo neleidžiama (reikalinga A1, A2 arba A kategorija)."
+  },
+  {
+    "id": "ket_022",
+    "prompt": "Kai automobilio vienos ašies ratai stabdys skirtingai:",
+    "options": [
+      "Automobilis gali nuslysti į šoną",
+      "Visi ratai vienu metu užsiblokuos",
+      "Stabdymo kelias sutrumpės",
+      "Stabdymo kelias pailgės"
+    ],
+    "correctIndices": [
+      0,
+      3
+    ],
+    "explanation": "Netolygiai stabdant vienos ašies ratams, automobilis tampa nestabilus, gali nuslysti į šoną, o jo stabdymo kelias pailgėja."
+  },
+  {
+    "id": "ket_023",
+    "prompt": "Reguliuotojo dešinė ranka ištiesta į priekį. Sankryžoje įjungtas raudonas šviesoforo signalas. Ar leidžiama važiuoti tiesiai?",
+    "options": [
+      "Leidžiama tik įsijungus žaliam šviesoforo signalui",
+      "Draudžiama",
+      "Leidžiama",
+      "Leidžiama tik šviesoforui išsijungus"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Reguliuotojo signalai yra viršesni už šviesoforo signalus. Kai reguliuotojas stovi kairiuoju šonu ir dešinė ranka ištiesta į priekį, važiuoti tiesiai leidžiama.",
+    "image": "/ket-images/ket_023.jpg"
+  },
+  {
+    "id": "ket_024",
+    "prompt": "Esant šiam kelio ženklui leidžiama važiuoti:",
+    "options": [
+      "Į kairę",
+      "Tiesiai",
+      "Į dešinę",
+      "Apsisukti"
+    ],
+    "correctIndices": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Nukreipiamasis ženklas „Važiuoti į dešinę arba į kairę“ leidžia sukti į dešinę, į kairę bei apsisukti, tačiau tiesiai važiuoti draudžiama.",
+    "image": "/ket-images/ket_024.jpg"
+  },
+  {
+    "id": "ket_025",
+    "prompt": "Jūs pradėjote lenkti automobilį, kada tikslingiausia duoti garso signalą?",
+    "options": [
+      "Kai lenkiamo automobilio vairuotojas įjungė dešiniojo posūkio signalą",
+      "Kai lenkiamo automobilio vairuotojas įjungė kairiojo posūkio signalą",
+      "Kai lenkiamo automobilio vairuotojas pradėjo stabdyti",
+      "Lenkiant naktį"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Jei pradėjus lenkti priekyje važiuojantis automobilis įjungia kairįjį posūkį, garso signalas padeda išvengti eismo įvykio ir įspėti vairuotoją apie pavojų.",
+    "image": "/ket-images/ket_025.jpg"
+  },
+  {
+    "id": "ket_026",
+    "prompt": "Kada privalote sustoti ir laukti prieš geležinkelio pervažą?",
+    "options": [
+      "Kai pervažos budėtojas laiko iškėlęs vėliavėlę",
+      "Kai nuleidžiamas pakeliamasis užtvaras",
+      "Kai mirksi vienas raudonos spalvos šviesoforo signalas",
+      "Visuomet tamsiuoju paros metu"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Prieš geležinkelio pervažą privaloma sustoti, kai budėtojas rodo draudžiamąjį signalą, užtvaras nuleistas arba leidžiamas žemyn, taip pat degant draudžiamajam raudonam šviesoforo signalui."
+  },
+  {
+    "id": "ket_027",
+    "prompt": "Kokiomis transporto priemonėmis draudžiama įvažiuoti į šiuo kelio ženklu pažymėtą teritoriją?",
+    "options": [
+      "Lengvaisiais keturračiais",
+      "Motociklais",
+      "Dviračiais",
+      "Mopedais"
+    ],
+    "correctIndices": [
+      0,
+      3
+    ],
+    "explanation": "Kelio ženklas „Mopedų eismas draudžiamas“ draudžia važiuoti mopedais ir lengvaisiais keturračiais.",
+    "image": "/ket-images/ket_027.jpg"
+  },
+  {
+    "id": "ket_028",
+    "prompt": "Kuris(-ie) automobilis(-iai) neteisingai sustojo prie šaligatvio?",
+    "options": [
+      "Automobilis '2'",
+      "Automobilis '1'",
+      "Abu sustojo teisingai",
+      "Automobilis '1' tik kai atstumas iki ženklinimo linijos mažesnis kaip 3 metrai"
+    ],
+    "correctIndices": [
+      0,
+      1
+    ],
+    "explanation": "Abiejose vietose sustoti draudžiama: automobilis '1' stovi ženklo „Sustoti draudžiama“ galiojimo zonoje, o automobilis '2' sustojo ten, kur tarp automobilio ir ištisinės horizontaliojo ženklinimo linijos lieka mažiau nei 3 m.",
+    "image": "/ket-images/ket_028.jpg"
+  },
+  {
+    "id": "ket_029",
+    "prompt": "Reguliuotojo dešinė ranka ištiesta į priekį. Ar leidžiama apsisukti?",
+    "options": [
+      "Draudžiama",
+      "Leidžiama jei nėra artėjančių transporto priemonių",
+      "Leidžiama",
+      "Leidžiama tik gyvenvietėje"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Kai reguliuotojas atsuktas į jus krūtine ir jo dešinė ranka ištiesta į priekį, leidžiama sukti tik į dešinę – apsisukti draudžiama.",
+    "image": "/ket-images/ket_029.jpg"
+  },
+  {
+    "id": "ket_030",
+    "prompt": "Važiuodami liūties metu pastebite, kad tapo labai lengva pasukti vairą. Kaip pasielgsite?",
+    "options": [
+      "Pasuksiu link kelio pakraščio",
+      "Paspausiu akseleratoriaus paminą",
+      "Staigiai stabdysiu",
+      "Lėtai atleisiu akseleratoriaus paminą"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Lengvas vairas per liūtį rodo akvaplanavimą. Tokiu atveju reikia laikyti vairą tiesiai ir lėtai atleisti akceleratoriaus pedalą, vengiant staigaus stabdymo ar sukimo.",
+    "image": "/ket-images/ket_030.jpg"
+  }
+]

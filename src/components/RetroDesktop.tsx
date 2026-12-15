@@ -4,6 +4,7 @@ import { MLFundWindow } from './MLFundWindow';
 
 interface RetroDesktopProps {
   onOpenQuiz: () => void;
+  onOpenKet: () => void;
   onLockSite?: () => void;
 }
 
@@ -90,13 +91,27 @@ const IconMLQuant = () => (
   </svg>
 );
 
+const IconKetCar = () => (
+  <svg width="36" height="36" viewBox="0 0 24 24" style={{ imageRendering: 'pixelated' }}>
+    <rect x="2" y="2" width="20" height="20" fill="#171a36" stroke="#ffd93d" strokeWidth="1.5" />
+    <rect x="7" y="6" width="10" height="4" fill="#ff3b6b" />
+    <rect x="8" y="7" width="3" height="2" fill="#00e5ff" />
+    <rect x="13" y="7" width="3" height="2" fill="#00e5ff" />
+    <rect x="4" y="10" width="16" height="5" fill="#ff3b6b" />
+    <rect x="5" y="11" width="2" height="2" fill="#ffd93d" />
+    <rect x="17" y="11" width="2" height="2" fill="#ffd93d" />
+    <rect x="6" y="15" width="3" height="3" fill="#0e1024" />
+    <rect x="15" y="15" width="3" height="3" fill="#0e1024" />
+  </svg>
+);
+
 const ShortcutBadge = () => (
   <span className="xp-shortcut-badge" aria-hidden="true">
     ↗
   </span>
 );
 
-export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onLockSite }) => {
+export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onOpenKet, onLockSite }) => {
   const [openWindows, setOpenWindows] = useState<OpenWindowId[]>(['my-computer']);
   const [activeWindow, setActiveWindow] = useState<OpenWindowId | null>('my-computer');
   const [startOpen, setStartOpen] = useState(false);
@@ -182,6 +197,22 @@ export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onLockSi
             <IconMLQuant />
           </span>
           <span className="xp-shortcut-label">NNC_Quant_ML.exe</span>
+        </button>
+
+        <button
+          type="button"
+          className={`xp-shortcut ${selectedIcon === 'ket-car' ? 'selected' : ''}`}
+          onClick={() => {
+            setSelectedIcon('ket-car');
+            sound.click();
+            onOpenKet();
+          }}
+        >
+          <span className="xp-shortcut-icon">
+            <IconKetCar />
+            <ShortcutBadge />
+          </span>
+          <span className="xp-shortcut-label">KET_Racer.exe</span>
         </button>
 
 
@@ -325,6 +356,21 @@ export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onLockSi
                     <div className="xp-drive-meta">Live ML Portfolio &amp; Signals</div>
                   </div>
                 </button>
+
+                <button
+                  type="button"
+                  className="xp-drive-item"
+                  onClick={() => {
+                    sound.click();
+                    onOpenKet();
+                  }}
+                >
+                  <IconKetCar />
+                  <div>
+                    <div className="xp-drive-name">KET_Racer.exe</div>
+                    <div className="xp-drive-meta">8-Bit Kelių Eismo Taisyklės</div>
+                  </div>
+                </button>
               </div>
 
               <div className="xp-section-title" style={{ marginTop: '14px' }}>
@@ -445,6 +491,21 @@ export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onLockSi
                 <div>
                   <div className="xp-start-item-title">NNC_Quant_ML.exe</div>
                   <div className="xp-start-item-sub">Live Quant ML Fund</div>
+                </div>
+              </button>
+              <button
+                type="button"
+                className="xp-start-item"
+                onClick={() => {
+                  sound.click();
+                  setStartOpen(false);
+                  onOpenKet();
+                }}
+              >
+                <IconKetCar />
+                <div>
+                  <div className="xp-start-item-title">KET_Racer.exe</div>
+                  <div className="xp-start-item-sub">8-Bit KET Egzaminas</div>
                 </div>
               </button>
               <a
