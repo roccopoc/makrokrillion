@@ -40,6 +40,12 @@ const PixelRoadCar = () => (
 );
 
 export const KetArcadeGame: React.FC<KetArcadeGameProps> = ({ onBackToDesktop }) => {
+  const [unlocked, setUnlocked] = useState<boolean>(
+    () => localStorage.getItem('ket_unlocked') === '1'
+  );
+  const [pwInput, setPwInput] = useState('');
+  const [pwError, setPwError] = useState(false);
+
   const [stage, setStage] = useState<'menu' | 'play' | 'results'>('menu');
   const [deck, setDeck] = useState<KetQuestion[]>([]);
   const [index, setIndex] = useState(0);
@@ -208,8 +214,65 @@ export const KetArcadeGame: React.FC<KetArcadeGameProps> = ({ onBackToDesktop })
           </div>
         </div>
 
+        {/* PASSWORD GATE */}
+        {!unlocked && (
+          <form
+            className="ket-card"
+            style={{ textAlign: 'center', padding: '32px 22px', maxWidth: '460px', margin: '24px auto 0', width: '100%' }}
+            onSubmit={(e) => {
+              e.preventDefault();
+              if (pwInput.trim() === 'pocius') {
+                sound.diveStart();
+                localStorage.setItem('ket_unlocked', '1');
+                setUnlocked(true);
+                setPwError(false);
+              } else {
+                sound.wrong();
+                setPwError(true);
+              }
+            }}
+          >
+            <h1 className="ket-pixel-title" style={{ fontSize: '20px', margin: '0 0 10px' }}>
+              KET ACCESS LOCKED
+            </h1>
+            <p style={{ color: '#cbd5e1', fontSize: '12.5px', margin: '0 0 18px' }}>
+              Įveskite slaptažodį, kad pradėtumėte KET egzaminą
+            </p>
+            <input
+              type="password"
+              autoFocus
+              value={pwInput}
+              onChange={(e) => {
+                setPwInput(e.target.value);
+                setPwError(false);
+              }}
+              placeholder="Slaptažodis..."
+              style={{
+                width: '100%',
+                padding: '11px 14px',
+                background: '#0e1024',
+                border: `3px solid ${pwError ? '#ff3b6b' : '#00e5ff'}`,
+                color: '#ffffff',
+                fontFamily: 'Space Mono, monospace',
+                fontSize: '14px',
+                outline: 'none',
+                marginBottom: '12px',
+                textAlign: 'center',
+              }}
+            />
+            {pwError && (
+              <p style={{ color: '#ff3b6b', fontSize: '12px', margin: '0 0 12px', fontWeight: 700 }}>
+                ✕ Neteisingas slaptažodis
+              </p>
+            )}
+            <button type="submit" className="ket-btn" style={{ width: '100%' }}>
+              ▶ ATRAKINTI KET
+            </button>
+          </form>
+        )}
+
         {/* STAGE 1: ARCADE MENU */}
-        {stage === 'menu' && (
+        {unlocked && stage === 'menu' && (
           <div className="ket-card" style={{ textAlign: 'center', padding: '28px 22px' }}>
             <h1 className="ket-pixel-title" style={{ fontSize: 'clamp(22px, 4vw, 34px)', margin: '0 0 12px' }}>
               KET EGZAMINAS
@@ -259,7 +322,7 @@ export const KetArcadeGame: React.FC<KetArcadeGameProps> = ({ onBackToDesktop })
         )}
 
         {/* STAGE 2: QUIZ GAMEPLAY */}
-        {stage === 'play' && current && (
+        {unlocked && stage === 'play' && current && (
           <>
             <div className="ket-road-strip">
               <div className="ket-road-dashes" />
@@ -370,7 +433,7 @@ export const KetArcadeGame: React.FC<KetArcadeGameProps> = ({ onBackToDesktop })
         )}
 
         {/* STAGE 3: RESULTS */}
-        {stage === 'results' && (
+        {unlocked && stage === 'results' && (
           <div className="ket-card" style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
             <div style={{ textAlign: 'center' }}>
               <h2 className="ket-pixel-title" style={{ fontSize: 'clamp(18px, 3.5vw, 26px)', margin: '0 0 8px' }}>

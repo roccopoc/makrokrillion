@@ -7,6 +7,7 @@ import { KrillionBackdrop } from './components/KrillionBackdrop';
 import { GstaadPixelBackdrop } from './components/GstaadPixelBackdrop';
 import { RetroDesktop } from './components/RetroDesktop';
 import { KetArcadeGame } from './components/KetArcadeGame';
+import { NasdaqPipelineView } from './components/NasdaqPipelineView';
 import { HomeScreen } from './components/HomeScreen';
 import { QuizPlay } from './components/QuizPlay';
 import { ResultsScreen } from './components/ResultsScreen';
@@ -16,7 +17,7 @@ import './app-os.css';
 
 const QUESTIONS = rawQuestions as QuizQuestion[];
 
-type View = 'desktop' | 'quiz-home' | 'play' | 'results' | 'ket-arcade';
+type View = 'desktop' | 'quiz-home' | 'play' | 'results' | 'ket-arcade' | 'nasdaq-ai';
 
 const STORAGE_KEYS = {
   dives: 'makro_dive_count',
@@ -176,6 +177,7 @@ export function App() {
           <RetroDesktop
             onOpenQuiz={() => setView('quiz-home')}
             onOpenKet={() => setView('ket-arcade')}
+            onOpenNasdaq={() => setView('nasdaq-ai')}
             onLockSite={() => {}}
           />
         </div>
@@ -185,7 +187,11 @@ export function App() {
         <KetArcadeGame onBackToDesktop={() => setView('desktop')} />
       )}
 
-      {view !== 'desktop' && view !== 'ket-arcade' && (
+      {view === 'nasdaq-ai' && (
+        <NasdaqPipelineView onBackToDesktop={() => setView('desktop')} />
+      )}
+
+      {view !== 'desktop' && view !== 'ket-arcade' && view !== 'nasdaq-ai' && (
         <div className="os-quiz-layer">
           <KrillionBackdrop
             depthProgress={view === 'quiz-home' ? 0 : 1}

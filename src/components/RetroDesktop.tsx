@@ -5,6 +5,7 @@ import { MLFundWindow } from './MLFundWindow';
 interface RetroDesktopProps {
   onOpenQuiz: () => void;
   onOpenKet: () => void;
+  onOpenNasdaq: () => void;
   onLockSite?: () => void;
 }
 
@@ -105,13 +106,26 @@ const IconKetCar = () => (
   </svg>
 );
 
+const IconNasdaqAI = () => (
+  <svg width="36" height="36" viewBox="0 0 24 24" style={{ imageRendering: 'pixelated' }}>
+    <rect x="2" y="2" width="20" height="20" fill="#090d14" stroke="#38bdf8" strokeWidth="1.5" />
+    <polyline
+      points="4,16 9,12 13,14 19,6"
+      fill="none"
+      stroke="#22c55e"
+      strokeWidth="2"
+    />
+    <rect x="17" y="5" width="3" height="3" fill="#38bdf8" />
+  </svg>
+);
+
 const ShortcutBadge = () => (
   <span className="xp-shortcut-badge" aria-hidden="true">
     ↗
   </span>
 );
 
-export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onOpenKet, onLockSite }) => {
+export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onOpenKet, onOpenNasdaq, onLockSite }) => {
   const [openWindows, setOpenWindows] = useState<OpenWindowId[]>(['my-computer']);
   const [activeWindow, setActiveWindow] = useState<OpenWindowId | null>('my-computer');
   const [startOpen, setStartOpen] = useState(false);
@@ -213,6 +227,22 @@ export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onOpenKe
             <ShortcutBadge />
           </span>
           <span className="xp-shortcut-label">KET_Racer.exe</span>
+        </button>
+
+        <button
+          type="button"
+          className={`xp-shortcut ${selectedIcon === 'nasdaq-ai' ? 'selected' : ''}`}
+          onClick={() => {
+            setSelectedIcon('nasdaq-ai');
+            sound.click();
+            onOpenNasdaq();
+          }}
+        >
+          <span className="xp-shortcut-icon">
+            <IconNasdaqAI />
+            <ShortcutBadge />
+          </span>
+          <span className="xp-shortcut-label">Nasdaq100_AI.exe</span>
         </button>
 
 
@@ -371,6 +401,21 @@ export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onOpenKe
                     <div className="xp-drive-meta">8-Bit Kelių Eismo Taisyklės</div>
                   </div>
                 </button>
+
+                <button
+                  type="button"
+                  className="xp-drive-item"
+                  onClick={() => {
+                    sound.click();
+                    onOpenNasdaq();
+                  }}
+                >
+                  <IconNasdaqAI />
+                  <div>
+                    <div className="xp-drive-name">Nasdaq100_AI.exe</div>
+                    <div className="xp-drive-meta">AI Research &amp; ML Pipeline</div>
+                  </div>
+                </button>
               </div>
 
               <div className="xp-section-title" style={{ marginTop: '14px' }}>
@@ -506,6 +551,21 @@ export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onOpenKe
                 <div>
                   <div className="xp-start-item-title">KET_Racer.exe</div>
                   <div className="xp-start-item-sub">8-Bit KET Egzaminas</div>
+                </div>
+              </button>
+              <button
+                type="button"
+                className="xp-start-item"
+                onClick={() => {
+                  sound.click();
+                  setStartOpen(false);
+                  onOpenNasdaq();
+                }}
+              >
+                <IconNasdaqAI />
+                <div>
+                  <div className="xp-start-item-title">Nasdaq100_AI.exe</div>
+                  <div className="xp-start-item-sub">ML Trading Pipeline</div>
                 </div>
               </button>
               <a
