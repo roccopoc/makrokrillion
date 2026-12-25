@@ -1,0 +1,125 @@
+/* Window frame around the "Don't Get Called On!" game */
+.lecture-game {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  background: #2a1e3a;
+}
+
+.lecture-game-frame {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  border: 0;
+  display: block;
+}
+
+/* Password prompt shown in front of the game, styled like a Windows XP dialog */
+.lecture-gate {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: linear-gradient(180deg, #2f5fae 0%, #1b3c75 100%);
+}
+
+.lecture-gate-box {
+  width: min(400px, 100%);
+  padding: 18px 20px 16px;
+  background: #ece9d8;
+  border: 1px solid #0046d5;
+  border-radius: 6px;
+  box-shadow: 4px 6px 18px rgba(0, 0, 0, 0.5);
+  font-family: Tahoma, "MS Sans Serif", "Inter", sans-serif;
+  font-size: 12px;
+  color: #000;
+}
+
+.lecture-gate-head {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin-bottom: 14px;
+}
+
+.lecture-gate-head img {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+}
+
+.lecture-gate-title {
+  margin: 0 0 4px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.lecture-gate-text {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.lecture-gate-field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.lecture-gate-field span {
+  width: 72px;
+  text-align: right;
+}
+
+.lecture-gate-field input {
+  flex: 1;
+  min-width: 0;
+  padding: 3px 4px;
+  font: inherit;
+  background: #fff;
+  border: 1px solid #7f9db9;
+}
+
+.lecture-gate-field input:focus {
+  outline: 1px solid #3b6fd1;
+}
+
+.lecture-gate-field input[aria-invalid='true'] {
+  border-color: #c4262e;
+}
+
+.lecture-gate-error {
+  margin: 8px 0 0 82px;
+  color: #c4262e;
+}
+
+.lecture-gate-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.lecture-gate-btn {
+  min-width: 80px;
+  padding: 4px 12px;
+  font: inherit;
+  color: #000;
+  background: linear-gradient(180deg, #ffffff 0%, #ece9d8 85%, #d6d0c0 100%);
+  border: 1px solid #003c74;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.lecture-gate-btn:focus-visible {
+  outline: 1px dotted #000;
+  outline-offset: -4px;
+}
+
+.lecture-gate-default {
+  box-shadow: inset 0 0 0 2px #7ea5e8;
+}
