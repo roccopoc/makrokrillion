@@ -6,6 +6,7 @@ interface RetroDesktopProps {
   onOpenQuiz: () => void;
   onOpenKet: () => void;
   onOpenNasdaq: () => void;
+  onOpenLecture: () => void;
   onLockSite?: () => void;
 }
 
@@ -119,13 +120,24 @@ const IconNasdaqAI = () => (
   </svg>
 );
 
+const IconLecture = () => (
+  <img
+    src={`${import.meta.env.BASE_URL}dont-get-called-on/look/app-icon.png`}
+    width={36}
+    height={36}
+    alt=""
+    draggable={false}
+    style={{ display: 'block', objectFit: 'contain' }}
+  />
+);
+
 const ShortcutBadge = () => (
   <span className="xp-shortcut-badge" aria-hidden="true">
     ↗
   </span>
 );
 
-export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onOpenKet, onOpenNasdaq, onLockSite }) => {
+export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onOpenKet, onOpenNasdaq, onOpenLecture, onLockSite }) => {
   const [openWindows, setOpenWindows] = useState<OpenWindowId[]>(['my-computer']);
   const [activeWindow, setActiveWindow] = useState<OpenWindowId | null>('my-computer');
   const [startOpen, setStartOpen] = useState(false);
@@ -243,6 +255,22 @@ export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onOpenKe
             <ShortcutBadge />
           </span>
           <span className="xp-shortcut-label">Nasdaq100_AI.exe</span>
+        </button>
+
+        <button
+          type="button"
+          className={`xp-shortcut ${selectedIcon === 'lecture' ? 'selected' : ''}`}
+          onClick={() => {
+            setSelectedIcon('lecture');
+            sound.click();
+            onOpenLecture();
+          }}
+        >
+          <span className="xp-shortcut-icon">
+            <IconLecture />
+            <ShortcutBadge />
+          </span>
+          <span className="xp-shortcut-label">Class_Escape.exe</span>
         </button>
 
 
@@ -416,6 +444,21 @@ export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onOpenKe
                     <div className="xp-drive-meta">AI Research &amp; ML Pipeline</div>
                   </div>
                 </button>
+
+                <button
+                  type="button"
+                  className="xp-drive-item"
+                  onClick={() => {
+                    sound.click();
+                    onOpenLecture();
+                  }}
+                >
+                  <IconLecture />
+                  <div>
+                    <div className="xp-drive-name">Class_Escape.exe</div>
+                    <div className="xp-drive-meta">3D Lecture Hall Chase</div>
+                  </div>
+                </button>
               </div>
 
               <div className="xp-section-title" style={{ marginTop: '14px' }}>
@@ -566,6 +609,21 @@ export const RetroDesktop: React.FC<RetroDesktopProps> = ({ onOpenQuiz, onOpenKe
                 <div>
                   <div className="xp-start-item-title">Nasdaq100_AI.exe</div>
                   <div className="xp-start-item-sub">ML Trading Pipeline</div>
+                </div>
+              </button>
+              <button
+                type="button"
+                className="xp-start-item"
+                onClick={() => {
+                  sound.click();
+                  setStartOpen(false);
+                  onOpenLecture();
+                }}
+              >
+                <IconLecture />
+                <div>
+                  <div className="xp-start-item-title">Class_Escape.exe</div>
+                  <div className="xp-start-item-sub">3D Lecture Hall Chase</div>
                 </div>
               </button>
               <a
